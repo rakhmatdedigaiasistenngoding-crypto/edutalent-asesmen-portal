@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-04T23:46:23.865922+00:00",
+  "built_at": "2026-12-04T23:58:38.805591+00:00",
   "engine_version": "v11.1.0",
   "ssot_version": "v12.0.0",
   "builds": [
@@ -9,8 +9,8 @@
       "profile_file": "kemitraan_uti_smk_budikarya.json",
       "output_file": "edutalent_lite_smk_budikarya.html",
       "target_pathway_type": "smp_to_smasmk",
-      "bytes": 586639,
-      "sha256": "5bd644cc7fc71268740920da567d4174092dadab180b5ff300ecf489d1bad421",
+      "bytes": 621767,
+      "sha256": "32489f46b9778aa10b7260730eee0f845448056f8f951b294db9e9478ee8f2d2",
       "campus_branding": true,
       "school_branding": true,
       "gsheet_enabled": false
@@ -21,8 +21,8 @@
       "profile_file": "sma_ke_kuliah_polos.json",
       "output_file": "edutalent_lite_kuliah.html",
       "target_pathway_type": "sma_to_kuliah",
-      "bytes": 393048,
-      "sha256": "89c7c6f0a093cafee9aca9f97929fadc7d3cb23b789b871a555372de03eb9308",
+      "bytes": 428176,
+      "sha256": "a2a607381087f1f37e07696b822d263ca2e8bd0a72689647347aa162d36756b7",
       "campus_branding": false,
       "school_branding": false,
       "gsheet_enabled": false
@@ -33,8 +33,8 @@
       "profile_file": "umum_polos.json",
       "output_file": "edutalent_lite_umum.html",
       "target_pathway_type": "smp_to_smasmk",
-      "bytes": 392998,
-      "sha256": "f4feded1ec2ea0606d9629454972d2b6c147c791aca2cc606be7f0299994cc80",
+      "bytes": 428126,
+      "sha256": "c2d900597dc189514af1f51c5d5f349cd9199db6a3ce68dee2e493e0dbd45b7f",
       "campus_branding": false,
       "school_branding": false,
       "gsheet_enabled": false
@@ -44,8 +44,8 @@
       "profile_id": "lite_studio_generator",
       "profile_file": "studio_template.html",
       "output_file": "edutalent_lite_studio.html",
-      "bytes": 624444,
-      "sha256": "2f240caaf13dd9f50ec82db67660430e8247604f869645a9c3bd3f9e0cb7f232",
+      "bytes": 670279,
+      "sha256": "540fde39129b3b385f272ab18bc322b550bbd712158131a43654ca5777642475",
       "campus_branding": true,
       "school_branding": true
     },
@@ -54,8 +54,8 @@
       "profile_id": "portal_index",
       "profile_file": "portal_index_template.html",
       "output_file": "index.html",
-      "bytes": 14147,
-      "sha256": "b2053e2df5f14e0553f7c4492c3e7c4d895db0a160a5394f35b7dc2d8c68d9ce",
+      "bytes": 14242,
+      "sha256": "be5a4ee7f7f51a68d14ae29346cb36927f3dad7d09ec33337f716dbc40b6644c",
       "campus_branding": true,
       "school_branding": true
     }

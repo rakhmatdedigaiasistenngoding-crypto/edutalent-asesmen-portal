@@ -8,7 +8,7 @@ Portal live demo resmi SPK Asesmen Karakter, Minat, & Jalur Pendidikan Nasional 
 - **Edisi Kemitraan (UTI + SMK Budi Karya):** https://rakhmatdedigaiasistenngoding-crypto.github.io/edutalent-asesmen-portal/edutalent_lite_smk_budikarya.html
 - **EduTalent Lite Studio (Frontend Generator):** https://rakhmatdedigaiasistenngoding-crypto.github.io/edutalent-asesmen-portal/edutalent_lite_studio.html
 
-**Engine:** `v11.1.0` | **SSoT:** `v12.0.0` | **Pembaruan Terakhir:** `2026-12-05 06:46 WIB`
+**Engine:** `v11.1.0` | **SSoT:** `v12.0.0` | **Pembaruan Terakhir:** `2026-12-05 06:58 WIB`
 
 > Dikembangkan oleh **Rakhmat Dedi Gunawan & Team** — **Bandar Lampung**.
 > Mengacu pada **UU PLP No. 23/2022** & **UU PDP No. 27/2022 Pasal 10** (*Human-in-the-Loop*).
