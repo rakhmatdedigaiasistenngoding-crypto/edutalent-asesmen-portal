@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal EduTalent Asesmen Mandiri &mdash; SPK &amp; Studio Generator</title>
+  <style>
+    :root {
+      --c-primary: #1e3a8a;
+      --c-secondary: #0284c7;
+      --c-accent: #d97706;
+      --bg-from: #f0f9ff;
+      --bg-to: #e0f2fe;
+      --surface: #ffffff;
+      --surface-soft: #f8fafc;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --border: #cbd5e1;
+      --radius: 16px;
+      --shadow: 0 10px 30px -10px rgba(15, 23, 42, 0.12);
+    }
+
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--text-main);
+      background: linear-gradient(135deg, var(--bg-from) 0%, var(--bg-to) 100%);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 24px 16px 48px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .topbar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 18px 22px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .app-mark {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--c-primary), var(--c-secondary));
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 20px;
+      letter-spacing: -0.03em;
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--c-primary);
+      margin: 0;
+    }
+
+    .brand-sub {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      margin: 2px 0 0;
+    }
+
+    .dev-pill {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: flex-end;
+      text-align: right;
+      font-size: 11.5px;
+      color: var(--text-muted);
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 12px;
+    }
+
+    .dev-pill strong {
+      color: var(--c-primary);
+      font-size: 12.5px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #1e3a8a 0%, #0369a1 100%);
+      color: #fff;
+      border-radius: 22px;
+      padding: 28px 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      margin-bottom: 10px;
+    }
+
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: clamp(22px, 3vw, 30px);
+      line-height: 1.25;
+      font-weight: 800;
+    }
+
+    .hero p {
+      margin: 0;
+      color: #e0f2fe;
+      max-width: 780px;
+      font-size: 14px;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .stat-box {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 14px;
+      padding: 12px 14px;
+    }
+
+    .stat-val {
+      font-size: 22px;
+      font-weight: 800;
+      line-height: 1.15;
+    }
+
+    .stat-lbl {
+      font-size: 11.5px;
+      color: #bae6fd;
+      margin-top: 2px;
+    }
+
+    .sec-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    .sec-head h2 {
+      margin: 0;
+      font-size: 18px;
+      color: var(--c-primary);
+      font-weight: 800;
+    }
+
+    .sec-head span {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      border-color: var(--c-secondary);
+    }
+
+    .card-studio {
+      border-color: #f59e0b;
+      background: linear-gradient(180deg, #fffbeb 0%, #ffffff 42%);
+    }
+
+    .card-badge {
+      display: inline-block;
+      font-size: 10.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: #e0f2fe;
+      color: #0369a1;
+      margin-bottom: 8px;
+    }
+
+    .card-studio .card-badge {
+      background: #fef3c7;
+      color: #92400e;
+    }
+
+    .card h3 {
+      margin: 0 0 6px;
+      font-size: 16.5px;
+      color: var(--c-primary);
+      line-height: 1.3;
+    }
+
+    .card p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .card-meta {
+      font-size: 11.5px;
+      color: #64748b;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      background: var(--surface-soft);
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 6px 9px;
+    }
+
+    .btn-launch {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 13.5px;
+      padding: 10px 14px;
+      border-radius: 11px;
+      background: var(--c-primary);
+      color: #fff;
+      transition: background 0.15s ease;
+    }
+
+    .btn-launch:hover { background: var(--c-secondary); }
+    .card-studio .btn-launch { background: var(--c-accent); }
+    .card-studio .btn-launch:hover { background: #b45309; }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .release-item {
+      padding: 12px 0;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .release-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .release-title {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--c-primary);
+      margin: 0 0 6px;
+    }
+
+    .release-list {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .release-list li {
+      margin-bottom: 4px;
+    }
+
+    .notice-box {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 14px;
+      padding: 14px 16px;
+      font-size: 12.5px;
+      color: #1e3a8a;
+    }
+
+    footer {
+      margin-top: auto;
+      text-align: center;
+      font-size: 12px;
+      color: var(--text-muted);
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+    }
+
+    footer strong {
+      color: var(--c-primary);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <div class="brand">
+        <div class="app-mark">ET</div>
+        <div>
+          <p class="brand-title">Portal Resmi EduTalent Asesmen Mandiri</p>
+          <p class="brand-sub">SPK Pemetaan Minat, Karakter, &amp; Jalur Pendidikan Nasional (Edisi Lite Zero-CDN)</p>
+        </div>
+      </div>
+      <div class="dev-pill">
+        <strong>Rakhmat Dedi Gunawan &amp; Team</strong>
+        <span>Bandar Lampung &bull; Engine v11.1.0 &bull; SSoT v12.0.0</span>
+      </div>
+    </header>
+
+    <section class="hero">
+      <span class="hero-badge">RILIS BERKELANJUTAN &bull; DIPERBARUI 05 Dec 2026 06:46 WIB</span>
+      <h1>Asesmen Mandiri Karakter, Minat Karier, &amp; Penjurusan Akademik</h1>
+      <p>
+        Pilih edisi siap pakai langsung di browser tanpa instalasi maupun koneksi CDN eksternal,
+        atau racik paket sekolah/kampus khusus dalam 1 file HTML melalui EduTalent Lite Studio.
+      </p>
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-val">196</div>
+          <div class="stat-lbl">Butir Soal Terkalibrasi (5 Gaya Bahasa)</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val">34</div>
+          <div class="stat-lbl">Konsentrasi SMK (10 Bidang 244/M/2024)</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val">6 + 3</div>
+          <div class="stat-lbl">Klaster SMA Fase F &amp; Jalur MA/MAK</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val">38</div>
+          <div class="stat-lbl">Prodi SNBP &amp; 132 Profesi</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="sec-head">
+      <h2>Edisi Siap Pakai &amp; Generator Studio</h2>
+      <span>Seluruh modul berjalan 100% di sisi klien (offline-ready)</span>
+    </div>
+    <section class="cards-grid">
+      <article class="card"><div><span class="card-badge">DEMO UMUM POLOS</span><h3>Edisi Umum (SMP → SMA/SMK)</h3><p>Pemetaan minat &amp; kesiapan penjurusan SMP Kelas IX ke SMA Fase F, 34 Konsentrasi SMK (10 Bidang), dan MA/MAK.</p></div><div style="display:flex; flex-direction:column; gap:10px;"><div class="card-meta">383.8 KB &bull; Offline Zero-CDN &bull; sha256:f4feded1ec</div><a class="btn-launch" href="./edutalent_lite_umum.html">Buka Asesmen SMP → SMA/SMK</a></div></article>
+      <article class="card"><div><span class="card-badge">PENJURUSAN KULIAH POLOS</span><h3>Edisi Kuliah (SMA/SMK/MA → SNBP)</h3><p>Pemetaan pemilihan Program Studi PTN/PTS (38 Prodi SNBP 345/M/2022) dan keselarasan 132 profesi lintas bidang.</p></div><div style="display:flex; flex-direction:column; gap:10px;"><div class="card-meta">383.8 KB &bull; Offline Zero-CDN &bull; sha256:89c7c6f0a0</div><a class="btn-launch" href="./edutalent_lite_kuliah.html">Buka Asesmen Pemilihan Kuliah</a></div></article>
+      <article class="card"><div><span class="card-badge">KEMITRAAN BERLOGO</span><h3>Edisi Kemitraan (UTI + SMK Budi Karya)</h3><p>Versi berlogo dual-slot Universitas Teknokrat Indonesia &amp; SMK Budi Karya Natar lengkap dengan persetujuan wali UU PDP.</p></div><div style="display:flex; flex-direction:column; gap:10px;"><div class="card-meta">572.9 KB &bull; Offline Zero-CDN &bull; sha256:5bd644cc7f</div><a class="btn-launch" href="./edutalent_lite_smk_budikarya.html">Buka Edisi Kemitraan</a></div></article>
+      <article class="card card-studio"><div><span class="card-badge">GENERATOR FE v2.1</span><h3>EduTalent Lite Studio (Frontend Generator)</h3><p>Racik 1 file HTML siap publish: pilih Polos atau Berlogo, aktifkan hingga 34 jurusan SMK, gaya bahasa, dan tema.</p></div><div style="display:flex; flex-direction:column; gap:10px;"><div class="card-meta">609.8 KB &bull; Offline Zero-CDN &bull; sha256:2f240caaf1</div><a class="btn-launch" href="./edutalent_lite_studio.html">Buka Studio Generator</a></div></article>
+    </section>
+
+    <section class="panel">
+      <div class="sec-head" style="margin-bottom: 10px;">
+        <h2>Catatan Pembaruan Terkini</h2>
+        <span>Disinkronkan otomatis dari rilis terverifikasi</span>
+      </div>
+      <div class="release-item"><div class="release-title">[2026-12-05] Portal GitHub Pages Berkelanjutan (edutalent-asesmen-portal) &amp; Perintah publish-pages</div><ul class="release-list"><li>Portal Web EduTalent Asesmen Mandiri (portal_index_template.html)</li><li>Otomatisasi Rilis Berkelanjutan (asesmen_cli.py v1.5 → publish-pages)</li><li>Aturan Permanen Sinkronisasi (.agents/AGENTS.md Bagian 16)</li></ul></div>
+      <div class="release-item"><div class="release-title">[2026-12-04] SSoT v12 (196 Soal Multi-Audiens &amp; Spektrum Nasional), SPK Engine v11.1, Studio FE v2.1, &amp; Diagnostik Hasil_Asesmen_RDG.json</div><ul class="release-list"><li>Diagnostik Empiris Hasil_Asesmen_RDG.json &amp; Root-Cause Calibration</li><li>Canonical SSoT v12 (platform_core/ssot/)</li><li>SPK Engine v11.1 (spk_engine_v11.js &amp; spk_engine_v11.py)</li><li>Studio FE v2.1, Lite v12 Build, &amp; Dokumentasi SIMRS</li></ul></div>
+      <div class="release-item"><div class="release-title">[2026-12-04] Relokasi ke Proyek_live, Lite Generator Studio FE, Permanent Bandar Lampung Footer, &amp; Dual-Link Browser Rule</div><ul class="release-list"><li>Relokasi Proyek Aktif &amp; Pemasangan Localhost Apache Junction</li><li>Adopsi SIMRS Rule #9 (Tautan Ganda) &amp; Memori Error [ERR-AMK-013]</li><li>Frontend Lite Studio Generator, Multi-Pathway, &amp; Footer Pengembang Terkunci</li></ul></div>
+    </section>
+
+    <section class="notice-box">
+      <strong>Tata Kelola Psikometrik &amp; Privasi Data:</strong> Seluruh pemrosesan jawaban berlangsung lokal pada peramban peserta kecuali bila pengelola sekolah mengaktifkan sinkronisasi opsional. Mengacu pada <strong>UU PLP No. 23/2022</strong> dan <strong>UU PDP No. 27/2022 Pasal 10</strong> (<em>Human-in-the-Loop</em>), hasil pemetaan berfungsi sebagai bahan refleksi diri dan diskusi bersama Guru BK/orang tua, bukan vonis psikologis klinis otomatis.
+    </section>
+
+    <footer>
+      Dikembangkan oleh <strong>Rakhmat Dedi Gunawan &amp; Team</strong> &bull; <strong>Bandar Lampung</strong> &bull;
+      Engine SPK v11.1.0 &bull; SSoT v12.0.0
+    </footer>
+  </div>
+</body>
+</html>

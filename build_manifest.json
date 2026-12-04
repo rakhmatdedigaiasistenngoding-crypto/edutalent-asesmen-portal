@@ -1,0 +1,63 @@
+{
+  "built_at": "2026-12-04T23:46:23.865922+00:00",
+  "engine_version": "v11.1.0",
+  "ssot_version": "v12.0.0",
+  "builds": [
+    {
+      "type": "lite_app",
+      "profile_id": "kemitraan_uti_smk_budikarya",
+      "profile_file": "kemitraan_uti_smk_budikarya.json",
+      "output_file": "edutalent_lite_smk_budikarya.html",
+      "target_pathway_type": "smp_to_smasmk",
+      "bytes": 586639,
+      "sha256": "5bd644cc7fc71268740920da567d4174092dadab180b5ff300ecf489d1bad421",
+      "campus_branding": true,
+      "school_branding": true,
+      "gsheet_enabled": false
+    },
+    {
+      "type": "lite_app",
+      "profile_id": "sma_ke_kuliah_polos",
+      "profile_file": "sma_ke_kuliah_polos.json",
+      "output_file": "edutalent_lite_kuliah.html",
+      "target_pathway_type": "sma_to_kuliah",
+      "bytes": 393048,
+      "sha256": "89c7c6f0a093cafee9aca9f97929fadc7d3cb23b789b871a555372de03eb9308",
+      "campus_branding": false,
+      "school_branding": false,
+      "gsheet_enabled": false
+    },
+    {
+      "type": "lite_app",
+      "profile_id": "umum_polos",
+      "profile_file": "umum_polos.json",
+      "output_file": "edutalent_lite_umum.html",
+      "target_pathway_type": "smp_to_smasmk",
+      "bytes": 392998,
+      "sha256": "f4feded1ec2ea0606d9629454972d2b6c147c791aca2cc606be7f0299994cc80",
+      "campus_branding": false,
+      "school_branding": false,
+      "gsheet_enabled": false
+    },
+    {
+      "type": "studio_generator",
+      "profile_id": "lite_studio_generator",
+      "profile_file": "studio_template.html",
+      "output_file": "edutalent_lite_studio.html",
+      "bytes": 624444,
+      "sha256": "2f240caaf13dd9f50ec82db67660430e8247604f869645a9c3bd3f9e0cb7f232",
+      "campus_branding": true,
+      "school_branding": true
+    },
+    {
+      "type": "portal_index",
+      "profile_id": "portal_index",
+      "profile_file": "portal_index_template.html",
+      "output_file": "index.html",
+      "bytes": 14147,
+      "sha256": "b2053e2df5f14e0553f7c4492c3e7c4d895db0a160a5394f35b7dc2d8c68d9ce",
+      "campus_branding": true,
+      "school_branding": true
+    }
+  ]
+}
