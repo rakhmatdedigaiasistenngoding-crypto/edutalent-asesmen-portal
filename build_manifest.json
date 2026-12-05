@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-05T00:59:02.864276+00:00",
+  "built_at": "2026-12-05T04:01:36.271151+00:00",
   "engine_version": "v11.1.0",
   "ssot_version": "v12.0.0",
   "builds": [
@@ -9,8 +9,8 @@
       "profile_file": "kemitraan_uti_smk_budikarya.json",
       "output_file": "edutalent_lite_smk_budikarya.html",
       "target_pathway_type": "smp_to_smasmk",
-      "bytes": 678727,
-      "sha256": "de2d3adf922b807d27540632da2c06c2524a4f1a70212d54f7940e0ed9b66fa0",
+      "bytes": 788393,
+      "sha256": "e1575fa53d97a10f48e8cc20211e3099fdd84b3b400d37d290994d3c09a596de",
       "campus_branding": true,
       "school_branding": true,
       "gsheet_enabled": false
@@ -21,8 +21,8 @@
       "profile_file": "semua_jenjang_polos.json",
       "output_file": "edutalent_lite_semua_jenjang.html",
       "target_pathway_type": "semua_jenjang",
-      "bytes": 485105,
-      "sha256": "63b710a096156c649b286e6f158c8e4d99926b7449a1f7331baffb1462105eed",
+      "bytes": 594771,
+      "sha256": "0fd4a2a2842e9aac70ce736ec12fa0c4b7944f10a774537658fd26a0e707bd8c",
       "campus_branding": false,
       "school_branding": false,
       "gsheet_enabled": false
@@ -33,8 +33,8 @@
       "profile_file": "sma_ke_kuliah_polos.json",
       "output_file": "edutalent_lite_kuliah.html",
       "target_pathway_type": "sma_to_kuliah",
-      "bytes": 485136,
-      "sha256": "c2cee6123a7dafc8edc17516b21a601d8b6bd949214c3c92e0ee9dfa9e96a865",
+      "bytes": 594802,
+      "sha256": "6eba6d23050104aab18deb5375051dc3d08c64ede09a134b4fb1dc70bfe3fc01",
       "campus_branding": false,
       "school_branding": false,
       "gsheet_enabled": false
@@ -45,8 +45,8 @@
       "profile_file": "umum_karir_polos.json",
       "output_file": "edutalent_lite_umum_karir.html",
       "target_pathway_type": "umum_karir",
-      "bytes": 485123,
-      "sha256": "287da1c0d57a83cef28fe680a5b2ac055aa5caf822b5da74ccefffd6751b3a43",
+      "bytes": 594789,
+      "sha256": "ebc638977065971e236bec71e26e9dfb805c8269941efc3452810ed8943bd08a",
       "campus_branding": false,
       "school_branding": false,
       "gsheet_enabled": false
@@ -57,8 +57,8 @@
       "profile_file": "umum_polos.json",
       "output_file": "edutalent_lite_umum.html",
       "target_pathway_type": "smp_to_smasmk",
-      "bytes": 485087,
-      "sha256": "b08446702a1dc6eb854ba564f9af671ba5981d667eb5b6ece9972a3f90b48b05",
+      "bytes": 594753,
+      "sha256": "b5461ec4c5adc33bce4d4e96fbc63dae6c551803054af038ac77fa81cae6681f",
       "campus_branding": false,
       "school_branding": false,
       "gsheet_enabled": false
@@ -68,8 +68,18 @@
       "profile_id": "lite_studio_generator",
       "profile_file": "studio_template.html",
       "output_file": "edutalent_lite_studio.html",
-      "bytes": 744133,
-      "sha256": "cddc5134bdc8a7b5236960e0deabe9063acb392af7287b40dabde825f2965902",
+      "bytes": 854787,
+      "sha256": "c7620979c948e6dc2bc78ac4dcdf7feea7d69c00a058cf9194c029276d24780c",
+      "campus_branding": true,
+      "school_branding": true
+    },
+    {
+      "type": "school_dashboard",
+      "profile_id": "school_dashboard",
+      "profile_file": "school_dashboard_template.html",
+      "output_file": "school_dashboard.html",
+      "bytes": 45633,
+      "sha256": "19836acaf9332b69c537d50ec802d23fccc19aaa9285f321b1f85e97ee18642c",
       "campus_branding": true,
       "school_branding": true
     },
@@ -78,8 +88,8 @@
       "profile_id": "owner_dashboard",
       "profile_file": "owner_dashboard_template.html",
       "output_file": "owner_dashboard.html",
-      "bytes": 37144,
-      "sha256": "fe275b1f08052386396121915063943cc15fe84fbe95040b45dba858ca9e0e2d",
+      "bytes": 37322,
+      "sha256": "aeaee148eed0c52b8990375b03b127e66096e242a93d3926dc57f6d27576f132",
       "campus_branding": true,
       "school_branding": true
     },
@@ -88,8 +98,8 @@
       "profile_id": "portal_index",
       "profile_file": "portal_index_template.html",
       "output_file": "index.html",
-      "bytes": 15616,
-      "sha256": "8e51cea57f5a1411acff1b2170b5171f4388b2d73d6e68ce0cb0fc25a612043e",
+      "bytes": 16121,
+      "sha256": "6fae08438186c23154b1c15c8e7073b2f21f058a39f79fca5e8431238cf063c1",
       "campus_branding": true,
       "school_branding": true
     }
