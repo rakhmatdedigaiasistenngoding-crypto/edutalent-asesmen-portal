@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>EduTalent Asesmen Pemilihan Jurusan Kuliah - Edisi Umum</title>
+  <title>EduTalent Asesmen Pemilihan Jurusan Kuliah - Edisi Mandiri</title>
   <style>
     :root {
       --c-primary: #0f766e;
@@ -2439,10 +2439,18 @@
           '</div>';
         }
         if (!campus.enabled && !school.enabled) {
+          var ptHdr = PROFILE_CONFIG.target_pathway_type || 'smp_to_smasmk';
+          var roleBadge = ptHdr === 'sma_to_kuliah'
+            ? 'Edisi SMA/SMK/MA &rarr; Kuliah (Lite v2)'
+            : (ptHdr === 'umum_karir'
+              ? 'Edisi Umum &amp; Karier (Lite v2)'
+              : (ptHdr === 'semua_jenjang'
+                ? 'Edisi Semua Jenjang (Lite v2)'
+                : 'Edisi SMP &rarr; SMA/SMK/MA (Lite v2)'));
           slotsHtml += '<div class="brand-slot">' +
             '<div class="app-mark">ET</div>' +
             '<div>' +
-              '<div class="brand-role">Edisi Demo Umum (Lite v2)</div>' +
+              '<div class="brand-role">' + roleBadge + '</div>' +
               '<div class="brand-name">' + escHtml(PROFILE_CONFIG.app_title) + '</div>' +
               '<div class="brand-tag">' + escHtml(PROFILE_CONFIG.target_stage_label || '') + '</div>' +
             '</div>' +
@@ -2615,10 +2623,10 @@
         var gradeOptions = pathwayType === 'sma_to_kuliah'
           ? ['Siswa Kelas XII SMA / SMK / MA', 'Siswa Kelas X-XI SMA / SMK / MA', 'Alumni / Gap Year (Persiapan Kuliah)', 'Mahasiswa (Evaluasi Minat Prodi)']
           : (pathwayType === 'umum_karir'
-            ? ['Karyawan / ASN / Profesional', 'Masyarakat Umum / Career Switcher', 'Mahasiswa Tingkat Akhir / Fresh Graduate', 'Pencari Kerja / Wirausaha']
+            ? ['Masyarakat Umum (Tentukan / Eksplorasi Karier)', 'Karyawan / ASN / Profesional (Ganti atau Tambah Karier)', 'Mahasiswa Tingkat Akhir / Fresh Graduate', 'Pencari Kerja / Wirausaha']
             : (pathwayType === 'semua_jenjang'
               ? ['Kelas IX SMP/MTs (Persiapan Lanjut SMA/SMK)', 'Calon Pendaftar PPDB/SPMB SMA/SMK', 'Siswa SMA / SMK / MA (Persiapan Kuliah/Kerja)', 'Mahasiswa (Perguruan Tinggi)', 'Karyawan / ASN / Profesional', 'Masyarakat Umum / Career Switcher']
-              : ['Kelas IX SMP/MTs (Persiapan Lanjut SMA/SMK)', 'Calon Pendaftar PPDB/SPMB SMA/SMK', 'Kelas VII-VIII SMP/MTs (Eksplorasi Awal)', 'Siswa SMA / SMK / MA']));
+              : ['Kelas IX SMP/MTs (Persiapan Lanjut SMA/SMK/MA)', 'Calon Pendaftar SPMB/PPDB SMA/SMK/MA', 'Kelas VIII SMP/MTs (Eksplorasi Minat)', 'Kelas VII SMP/MTs (Pengenalan Awal)']));
         if (gradeOptions.indexOf(p.grade) === -1) {
           p.grade = gradeOptions[0];
         }
