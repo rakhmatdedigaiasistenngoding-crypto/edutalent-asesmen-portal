@@ -749,9 +749,10 @@
     .sync-pill.ok { background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; }
     .sync-pill.warn { background: #fffbeb; color: #92400e; border: 1px solid #fde68a; }
     .sync-pill.local { background: #f8fafc; color: #475569; border: 1px solid #e2e8f0; }
+
   </style>
 </head>
-<body>
+<body class="">
   <div class="container">
     <div id="app-header"></div>
     <div id="app-main"></div>
@@ -2334,9 +2335,13 @@
         var chars = deriveProfessionCharacters(prof);
         var cName = campusShort || 'Kampus';
 
+        var campusObj = (PROFILE_CONFIG.branding && PROFILE_CONFIG.branding.campus) || {};
+        var schoolObj = (PROFILE_CONFIG.branding && PROFILE_CONFIG.branding.school) || {};
+        var isCampusOnly = !!(campusObj.enabled && !schoolObj.enabled);
         var prodiChips = prodis.map(function (pr) {
           var isp = isCampusPartnerProdi(pr);
-          return '<span class="chip ' + (isp ? 'partner' : 'blue') + '">' + escHtml(pr) + (isp ? ' &bull; Mitra ' + escHtml(cName) : '') + '</span>';
+          var badgeTxt = isp ? (' &bull; ' + (isCampusOnly ? 'Tersedia di ' : 'Mitra ') + escHtml(cName)) : '';
+          return '<span class="chip ' + (isp ? 'partner' : 'blue') + '">' + escHtml(pr) + badgeTxt + '</span>';
         }).join('');
 
         var skillUChips = skillU.map(function (s) {
@@ -2651,8 +2656,8 @@
                   '</select>' +
                 '</div>' +
                 '<div class="form-group">' +
-                  '<label class="form-label">' + (isSchool ? 'Asal Sekolah' : 'Asal Sekolah / Kampus / Instansi (Opsional)') + '</label>' +
-                  '<input class="form-control" id="inp-origin" type="text" placeholder="Contoh: SMAN / SMPN / Umum (opsional)" value="' + escHtml(p.originSchool) + '">' +
+                  '<label class="form-label">' + (isSchool ? 'Asal Sekolah' : (pathwayType === 'sma_to_kuliah' ? 'Asal Sekolah SMA / SMK / MA (Opsional)' : 'Asal Sekolah / Kampus / Instansi (Opsional)')) + '</label>' +
+                  '<input class="form-control" id="inp-origin" type="text" placeholder="' + (pathwayType === 'sma_to_kuliah' ? 'Contoh: SMAN 1 / SMKN 2 / MAN 1 (bebas diisi sekolah mana saja)' : 'Contoh: SMAN / SMPN / Umum (opsional)') + '" value="' + escHtml(p.originSchool) + '">' +
                 '</div>' +
               '</div>' +
               (isSchool ? (
@@ -3007,13 +3012,15 @@
         var showSmpSection = (pathwayType === 'smp_to_smasmk' || pathwayType === 'semua_jenjang');
         var showKuliahSection = (pathwayType === 'sma_to_kuliah' || pathwayType === 'semua_jenjang');
 
+        var isCampusOnlyMode = !!(campus.enabled && !(PROFILE_CONFIG.branding && PROFILE_CONFIG.branding.school && PROFILE_CONFIG.branding.school.enabled));
         var profHtml = res.top_professions.slice(0, 5).map(function (p, idx) {
           var fullProf = p.source || {};
           var akad = fullProf.akademik || {};
           var allProdis = akad.kuliah_prodi || [];
           var prodiBadges = allProdis.slice(0, 2).map(function (pr) {
             var isPartner = isCampusPartnerProdi(pr);
-            return '<span class="chip ' + (isPartner ? 'partner' : 'blue') + '">' + escHtml(pr) + (isPartner ? ' &bull; Mitra ' + escHtml(campus.short_name || 'Kampus') : '') + '</span>';
+            var tagTxt = isPartner ? (' &bull; ' + (isCampusOnlyMode ? 'Tersedia di ' : 'Mitra ') + escHtml(campus.short_name || 'Kampus')) : '';
+            return '<span class="chip ' + (isPartner ? 'partner' : 'blue') + '">' + escHtml(pr) + tagTxt + '</span>';
           }).join('') + (allProdis.length > 2 ? '<span class="chip more">+' + (allProdis.length - 2) + ' prodi lainnya</span>' : '');
           var bk = p.breakdown || {};
           var fmtXaiPart = function (label, key) {
@@ -3063,9 +3070,10 @@
             '<div class="grid-2">' +
               topProdisList.map(function (item, idx) {
                 var isP = isCampusPartnerProdi(item.name);
+                var partnerTag = isP ? (' &bull; ' + (isCampusOnlyMode ? ('Tersedia di ' + escHtml(campus.short_name || 'UTI')) : 'Mitra')) : '';
                 return '<div style="background:var(--surface-soft); padding:12px 14px; border-radius:12px; border:1px solid ' + (isP ? '#fcd34d' : 'var(--border)') + ';">' +
                   '<div style="display:flex; justify-content:space-between; font-weight:800; font-size:14px; color:var(--c-primary);">' +
-                    '<span>#' + (idx + 1) + ' ' + escHtml(item.name) + (isP ? ' &bull; Mitra' : '') + '</span>' +
+                    '<span>#' + (idx + 1) + ' ' + escHtml(item.name) + partnerTag + '</span>' +
                     '<span style="color:var(--c-secondary);">' + item.bestScore + '%</span>' +
                   '</div>' +
                   '<div style="font-size:11.5px; color:var(--text-muted); margin-top:2px;">Rumpun: ' + escHtml(item.rumpun) + '</div>' +
@@ -3385,6 +3393,7 @@
         });
 
         var campus = (PROFILE_CONFIG.branding && PROFILE_CONFIG.branding.campus) || {};
+        var isCampusOnlyExp = !!(campus.enabled && !(PROFILE_CONFIG.branding && PROFILE_CONFIG.branding.school && PROFILE_CONFIG.branding.school.enabled));
         var countEl = document.getElementById('exp-count');
         var gridEl = document.getElementById('exp-grid');
         var toggleBtn = document.getElementById('btn-exp-toggle-all');
@@ -3396,7 +3405,8 @@
           var allProdis = (p.akademik && p.akademik.kuliah_prodi) || [];
           var prodis = allProdis.slice(0, 2).map(function (pr) {
             var isp = isCampusPartnerProdi(pr);
-            return '<span class="chip ' + (isp ? 'partner' : 'blue') + '">' + escHtml(pr) + (isp ? ' (' + escHtml(campus.short_name || 'Mitra') + ')' : '') + '</span>';
+            var tag = isp ? (' (' + (isCampusOnlyExp ? ('Tersedia di ' + escHtml(campus.short_name || 'Kampus')) : escHtml(campus.short_name || 'Mitra')) + ')') : '';
+            return '<span class="chip ' + (isp ? 'partner' : 'blue') + '">' + escHtml(pr) + tag + '</span>';
           }).join('') + (allProdis.length > 2 ? '<span class="chip more">+' + (allProdis.length - 2) + ' prodi lainnya</span>' : '');
           return '<div class="prof-card">' +
             '<span class="tag-pill slate" style="margin-bottom:4px;">' + escHtml(p.domain) + '</span>' +
