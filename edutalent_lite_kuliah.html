@@ -2298,7 +2298,8 @@
         buildFeedbackCsvContent: buildFeedbackCsvContent,
         buildEvidenceBundle: buildEvidenceBundle,
         deriveProfessionCharacters: deriveProfessionCharacters,
-        renderProfessionAccordion: renderProfessionAccordion
+        renderProfessionAccordion: renderProfessionAccordion,
+        isCampusPartnerProdi: isCampusPartnerProdi
       };
 
       function deriveProfessionCharacters(prof) {
@@ -2408,12 +2409,63 @@
         try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
       }
 
+      function normProdiCore(s) {
+        var c = String(s || '').toLowerCase().replace(/\([^)]*\)/g, '').replace(/\s+/g, ' ').trim();
+        var aliases = {
+          'teknik informatika': 'informatika',
+          'pend. bahasa inggris': 'pendidikan bahasa inggris',
+          'pend. olahraga': 'pendidikan olahraga',
+          'teknik sipil & infrastruktur': 'teknik sipil'
+        };
+        return aliases[c] || c;
+      }
+
+      function parseProdiSpec(s) {
+        var m = String(s || '').trim().match(/^(d3|d4|s1|s2|s3|ppg)\s+(.+)$/i);
+        if (m) return { deg: m[1].toLowerCase(), core: normProdiCore(m[2]) };
+        return { deg: '', core: normProdiCore(s) };
+      }
+
       function isCampusPartnerProdi(prodiName) {
         var campus = PROFILE_CONFIG.branding && PROFILE_CONFIG.branding.campus;
         if (!campus || !campus.enabled) return false;
+        var raw = String(prodiName || '').trim();
+        if (!raw || raw.indexOf('+') !== -1) return false;
         var list = PROFILE_CONFIG.campus_partner_prodi || [];
-        var low = String(prodiName || '').toLowerCase();
-        return list.some(function (p) { return low.indexOf(String(p).toLowerCase()) !== -1; });
+        if (!list.length) return false;
+
+        var parts = raw.split('/').map(function (x) { return x.trim(); }).filter(Boolean);
+        if (!parts.length) return false;
+        var leadDeg = '';
+        var m0 = parts[0].match(/^(d3|d4|s1|s2|s3|ppg)\b/i);
+        if (m0) leadDeg = m0[1].toLowerCase();
+
+        var expanded = [];
+        for (var i = 0; i < parts.length; i++) {
+          var pt = parts[i];
+          if (/^(d3|d4|s1|s2|s3|ppg)$/i.test(pt)) {
+            leadDeg = pt.toLowerCase();
+            continue;
+          }
+          var pm = pt.match(/^(d3|d4|s1|s2|s3|ppg)\s+(.+)$/i);
+          if (pm) {
+            leadDeg = pm[1].toLowerCase();
+            expanded.push({ deg: leadDeg, core: normProdiCore(pm[2]) });
+          } else {
+            expanded.push({ deg: leadDeg, core: normProdiCore(pt) });
+          }
+        }
+
+        var targets = list.map(parseProdiSpec);
+        for (var j = 0; j < expanded.length; j++) {
+          var item = expanded[j];
+          for (var k = 0; k < targets.length; k++) {
+            var tgt = targets[k];
+            if (tgt.deg && item.deg && tgt.deg !== item.deg) continue;
+            if (item.core === tgt.core) return true;
+          }
+        }
+        return false;
       }
 
       function renderHeader() {
