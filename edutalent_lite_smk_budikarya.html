@@ -941,6 +941,224 @@
       border-color: #b45309;
       color: #fde68a;
     }
+
+    /* Dedicated Campus Showcase Card (Multi-Tab Summary + Source Links + Photo Gallery) */
+    .showcase-card {
+      margin-top: 20px;
+      margin-bottom: 20px;
+      border-top: 5px solid var(--c-primary);
+    }
+    .sc-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .sc-sub {
+      margin: 4px 0 0;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+    .sc-riasec-banner {
+      background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+      border: 1px solid #f59e0b;
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin-bottom: 14px;
+      font-size: 12.5px;
+      color: #78350f;
+    }
+    .sc-riasec-banner b { color: #92400e; }
+    .sc-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 12px;
+    }
+    .sc-tab {
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text-muted);
+      border-radius: 10px;
+      padding: 8px 13px;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all .15s;
+    }
+    .sc-tab:hover {
+      border-color: var(--c-primary);
+      color: var(--c-primary);
+    }
+    .sc-tab.active {
+      background: var(--c-primary);
+      border-color: var(--c-primary);
+      color: #fff;
+    }
+    .sc-panel { display: none; }
+    .sc-panel.active { display: block; }
+    .sc-gallery {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    @media (max-width: 900px) {
+      .sc-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 540px) {
+      .sc-gallery { grid-template-columns: 1fr; }
+    }
+    .sc-photo-card {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .sc-photo-card img {
+      width: 100%;
+      aspect-ratio: 3 / 2;
+      object-fit: cover;
+      display: block;
+    }
+    .sc-photo-cap {
+      padding: 8px 10px;
+      font-size: 11.5px;
+      color: var(--text-main);
+      line-height: 1.35;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      flex: 1;
+      justify-content: space-between;
+    }
+    .sc-kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    @media (max-width: 780px) {
+      .sc-kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 480px) {
+      .sc-kpi-grid { grid-template-columns: 1fr; }
+    }
+    .sc-kpi {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--c-accent);
+      border-radius: 11px;
+      padding: 10px 12px;
+    }
+    .sc-kpi-title {
+      font-size: 10.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+    }
+    .sc-kpi-val {
+      font-size: 13.5px;
+      font-weight: 800;
+      color: var(--c-primary);
+      margin-top: 2px;
+    }
+    .sc-kpi-sub {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+    .sc-prodi-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    @media (max-width: 720px) {
+      .sc-prodi-grid { grid-template-columns: 1fr; }
+    }
+    .sc-list-item {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 11px 13px;
+      font-size: 12.5px;
+    }
+    .sc-list-item.matched {
+      border-color: var(--c-accent);
+      box-shadow: 0 0 0 1px rgba(217, 119, 6, 0.25);
+    }
+    .sc-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      color: var(--c-secondary);
+      font-size: 11.5px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .sc-link:hover { text-decoration: underline; }
+    .sc-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .sc-cta-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 9px 14px;
+      border-radius: 10px;
+      font-size: 12.5px;
+      font-weight: 700;
+      text-decoration: none;
+      border: 1px solid var(--c-primary);
+      background: var(--c-primary);
+      color: #fff;
+      transition: opacity .15s;
+    }
+    .sc-cta-btn.alt {
+      background: var(--surface-soft);
+      color: var(--c-primary);
+    }
+    .sc-cta-btn:hover { opacity: 0.9; }
+    body.dark-mode .sc-riasec-banner {
+      background: rgba(217, 119, 6, 0.14);
+      border-color: #d97706;
+      color: #fde68a;
+    }
+    body.dark-mode .sc-riasec-banner b { color: #fbbf24; }
+    body.dark-mode .sc-tab {
+      background: #0f172a;
+      border-color: #334155;
+      color: #cbd5e1;
+    }
+    body.dark-mode .sc-tab.active {
+      background: var(--c-primary);
+      border-color: var(--c-primary);
+      color: #fff;
+    }
+    body.dark-mode .sc-photo-card,
+    body.dark-mode .sc-kpi,
+    body.dark-mode .sc-list-item {
+      background: #0f172a;
+      border-color: #334155;
+    }
+    body.dark-mode .sc-link { color: #60a5fa; }
+    body.dark-mode .sc-cta-btn.alt {
+      background: #0f172a;
+      color: #fde68a;
+      border-color: #f59e0b;
+    }
     body.dark-mode #inline-feedback-card {
       background: #1c1917 !important;
       border-color: #b45309 !important;
@@ -1952,7 +2170,36 @@
           sync_sending: 'Mengirim hasil secara otomatis ke Google Sheets Sekolah...',
           sync_queued: 'Perangkat offline / antrean sync aktif (tersimpan di antrean perangkat)',
           sync_retry: 'Kirim Ulang',
-          sync_try: 'Coba Kirim Sekarang'
+          sync_try: 'Coba Kirim Sekarang',
+          sc_badge: 'PENGENALAN KAMPUS &amp; PROGRAM STUDI',
+          sc_title_menu: 'Mengenal Lebih Dekat {name}',
+          sc_title_result: 'Arah Studi &amp; Pengembangan Diri di {name}',
+          sc_tab_overview: 'Ringkasan &amp; Akreditasi',
+          sc_tab_prodi: 'Program Studi ({n})',
+          sc_tab_rank: 'Peringkat &amp; Prestasi',
+          sc_tab_ukm: 'UKM &amp; Organisasi ({n})',
+          sc_tab_spmb: 'Jalur Masuk &amp; Beasiswa',
+          sc_read_source: 'Baca Sumber Resmi &#8599;',
+          sc_prodi_detail: 'Info &amp; Kurikulum Prodi &#8599;',
+          sc_visit_web: 'Website Resmi &#8599;',
+          sc_riasec_match: 'Rekomendasi Berdasarkan Minat Anda ({codes}):',
+          sc_prodi_match_lbl: 'Prodi Selaras:',
+          sc_ukm_match_lbl: 'UKM / Komunitas Disarankan:',
+          sc_vision: 'Visi &amp; Misi Kampus',
+          sc_usp: 'Keunggulan Utama untuk Masa Depan Anda',
+          sc_rank_title: 'Rekognisi &amp; Peringkat Nasional / Dunia (2025–2026)',
+          sc_ach_title: 'Sorotan Prestasi &amp; Inovasi Mahasiswa (2026)',
+          sc_orgs_title: 'Ekosistem Kemahasiswaan (BEM, HIMA, UKM &amp; Komunitas)',
+          sc_prog_title: 'Program Pengayaan Karier (Enrichment Track &amp; Global Connect)',
+          sc_fac_title: 'Fasilitas &amp; Ekosistem Digital Kampus',
+          sc_spmb_s1_title: 'Jalur Pendaftaran &amp; Beasiswa Sarjana (S1)',
+          sc_spmb_s2_title: 'Program Lanjut Pascasarjana (S2)',
+          sc_cta_spmb: 'Daftar SPMB S1 &#8599;',
+          sc_cta_beasiswa: 'Info Beasiswa KIP &amp; Yayasan &#8599;',
+          sc_cta_s2: 'Info Pascasarjana S2 &#8599;',
+          sc_cta_tour: 'Tur Virtual Kampus 360&deg; &#8599;',
+          sc_dir_kemahasiswaan: 'Direktori Kemahasiswaan &amp; Prestasi &#8599;',
+          sc_dir_akreditasi: 'Lihat Sertifikat Akreditasi &amp; Mutu &#8599;'
         },
         en: {
           dev_by: 'Developed by',
@@ -2081,7 +2328,36 @@
           sync_sending: 'Syncing results to School Google Sheets...',
           sync_queued: 'Offline / Sync queue active (saved locally on device)',
           sync_retry: 'Resend',
-          sync_try: 'Try Sync Now'
+          sync_try: 'Try Sync Now',
+          sc_badge: 'CAMPUS SHOWCASE &amp; STUDY PROGRAMS',
+          sc_title_menu: 'Explore {name}',
+          sc_title_result: 'Study &amp; Student Growth Pathways at {name}',
+          sc_tab_overview: 'Overview &amp; Accreditation',
+          sc_tab_prodi: 'Study Programs ({n})',
+          sc_tab_rank: 'Rankings &amp; Achievements',
+          sc_tab_ukm: 'Clubs &amp; Organizations ({n})',
+          sc_tab_spmb: 'Admissions &amp; Scholarships',
+          sc_read_source: 'Read Official Source &#8599;',
+          sc_prodi_detail: 'Program Details &#8599;',
+          sc_visit_web: 'Official Website &#8599;',
+          sc_riasec_match: 'Matched to Your RIASEC Profile ({codes}):',
+          sc_prodi_match_lbl: 'Aligned Programs:',
+          sc_ukm_match_lbl: 'Recommended Student Clubs:',
+          sc_vision: 'Campus Vision &amp; Mission',
+          sc_usp: 'Key Advantages for Your Future',
+          sc_rank_title: 'Global &amp; National Rankings (2025–2026)',
+          sc_ach_title: 'Recent Student Achievements &amp; Innovations (2026)',
+          sc_orgs_title: 'Student Ecosystem (Student Gov, Academic Societies, Clubs &amp; Communities)',
+          sc_prog_title: 'Career Readiness Programs (Enrichment Track &amp; Global Connect)',
+          sc_fac_title: 'Campus Facilities &amp; Digital Services',
+          sc_spmb_s1_title: 'Undergraduate (S1) Admissions &amp; Scholarships',
+          sc_spmb_s2_title: 'Postgraduate (S2) Pathways',
+          sc_cta_spmb: 'Apply Undergraduate (SPMB) &#8599;',
+          sc_cta_beasiswa: 'Scholarships (KIP &amp; Foundation) &#8599;',
+          sc_cta_s2: 'Postgraduate Admissions &#8599;',
+          sc_cta_tour: '360&deg; Virtual Campus Tour &#8599;',
+          sc_dir_kemahasiswaan: 'Student Affairs Directory &#8599;',
+          sc_dir_akreditasi: 'Official Accreditation &amp; Quality Page &#8599;'
         }
       };
 
@@ -2924,7 +3200,8 @@
         getUiText: t,
         getDimLabel: getDimLabel,
         getDevName: getDevName,
-        resolveAudienceWording: resolveAudienceWording
+        resolveAudienceWording: resolveAudienceWording,
+        renderCampusShowcaseCard: renderCampusShowcaseCard
       };
 
       function deriveProfessionCharacters(prof) {
@@ -3187,6 +3464,254 @@
           '</footer>';
       }
 
+      function renderCampusShowcaseCard(ctxId, topRiasecCodes) {
+        var sc = PROFILE_CONFIG.campus_showcase;
+        if (!sc || !sc.enabled || !sc.data) return '';
+        var d = sc.data;
+        var idt = d.identity || {};
+        var vm = d.vision_mission || {};
+        var acc = d.accreditation || {};
+        var instAcc = acc.institutional || {};
+        var isoAcc = acc.iso_quality || {};
+        var facs = Array.isArray(d.faculties_and_programs) ? d.faculties_and_programs : [];
+        var allProgs = [];
+        facs.forEach(function (f) {
+          (f.programs || []).forEach(function (p) {
+            allProgs.push(Object.assign({ faculty_code: f.faculty_code, faculty_name: f.faculty_name }, p));
+          });
+        });
+        var ranks = Array.isArray(d.rankings_and_recognition) ? d.rankings_and_recognition : [];
+        var achs = Array.isArray(d.student_achievements_highlights) ? d.student_achievements_highlights : [];
+        var orgs = d.student_organizations || {};
+        var bemList = Array.isArray(orgs.bem) ? orgs.bem : [];
+        var himaList = Array.isArray(orgs.hima) ? orgs.hima : [];
+        var ukmList = Array.isArray(orgs.ukm) ? orgs.ukm : [];
+        var comList = Array.isArray(orgs.communities) ? orgs.communities : [];
+        var orgTotal = bemList.length + himaList.length + ukmList.length + comList.length;
+        var devProg = d.development_and_international_programs || {};
+        var enrich = devProg.enrichment_track || {};
+        var tgc = devProg.global_program || {};
+        var facEco = d.facilities_and_digital_ecosystem || {};
+        var spmb = d.scholarships_and_admissions || {};
+        var usps = Array.isArray(d.marketing_value_propositions) ? d.marketing_value_propositions : [];
+        var gallery = Array.isArray(sc.gallery_photos) ? sc.gallery_photos : [];
+        var urls = idt.official_urls || {};
+
+        var rCodes = Array.isArray(topRiasecCodes) ? topRiasecCodes.filter(Boolean) : [];
+        var riasecBannerHtml = '';
+        var matchedProgsSet = {};
+        var matchedUkmSet = {};
+        if (rCodes.length) {
+          var scoreMatch = function (arr) {
+            if (!Array.isArray(arr) || !arr.length) return 0;
+            var s = 0;
+            for (var i = 0; i < rCodes.length; i++) {
+              if (arr.indexOf(rCodes[i]) !== -1) s += (3 - i);
+            }
+            return s;
+          };
+          var recProgs = allProgs.map(function (p) { return { p: p, s: scoreMatch(p.related_riasec) }; })
+            .filter(function (x) { return x.s > 0; })
+            .sort(function (a, b) { return b.s - a.s; })
+            .slice(0, 4);
+          recProgs.forEach(function (x) { matchedProgsSet[x.p.code] = true; });
+
+          var allClubs = ukmList.concat(comList);
+          var recUkms = allClubs.map(function (c) { return { c: c, s: scoreMatch(c.related_riasec) }; })
+            .filter(function (x) { return x.s > 0; })
+            .sort(function (a, b) { return b.s - a.s; })
+            .slice(0, 5);
+          recUkms.forEach(function (x) { matchedUkmSet[x.c.name] = true; });
+
+          riasecBannerHtml = '<div class="sc-riasec-banner">' +
+            '<div style="font-weight:800; margin-bottom:4px;">' + t('sc_riasec_match', { codes: escHtml(rCodes.join('')) }) + '</div>' +
+            (recProgs.length ? '<div><b>' + t('sc_prodi_match_lbl') + '</b> ' + recProgs.map(function (x) { return escHtml(x.p.partner_prodi_label || (x.p.degree + ' ' + x.p.name)); }).join(', ') + '</div>' : '') +
+            (recUkms.length ? '<div style="margin-top:2px;"><b>' + t('sc_ukm_match_lbl') + '</b> ' + recUkms.map(function (x) { return escHtml(x.c.name); }).join(', ') + '</div>' : '') +
+          '</div>';
+        }
+
+        var galleryHtml = gallery.length ? ('<div class="sc-gallery">' + gallery.map(function (ph) {
+          return '<div class="sc-photo-card">' +
+            (ph.data_uri ? '<img src="' + escHtml(ph.data_uri) + '" alt="' + escHtml(ph.caption || idt.official_name || '') + '">' : '') +
+            '<div class="sc-photo-cap">' +
+              '<span>' + escHtml(ph.caption || '') + '</span>' +
+              (ph.source_url ? '<a class="sc-link" href="' + escHtml(ph.source_url) + '" target="_blank" rel="noopener noreferrer">' + t('sc_read_source') + '</a>' : '') +
+            '</div>' +
+          '</div>';
+        }).join('') + '</div>') : '';
+
+        var kpiHtml = '<div class="sc-kpi-grid">' +
+          '<div class="sc-kpi"><div class="sc-kpi-title">Akreditasi Institusi (BAN-PT)</div><div class="sc-kpi-val">' + escHtml(instAcc.status || 'Terakreditasi') + '</div><div class="sc-kpi-sub">SK ' + escHtml(instAcc.sk_number || '-') + ' (' + escHtml((instAcc.valid_until || '').slice(0, 4) ? 's.d. ' + instAcc.valid_until.slice(0, 4) : '') + ')</div></div>' +
+          '<div class="sc-kpi"><div class="sc-kpi-title">Manajemen Mutu</div><div class="sc-kpi-val">' + escHtml(isoAcc.standard || 'ISO 9001:2015') + '</div><div class="sc-kpi-sub">Penjaminan Mutu Berkelanjutan</div></div>' +
+          '<div class="sc-kpi"><div class="sc-kpi-title">Akreditasi Internasional</div><div class="sc-kpi-val">7 Prodi (ACQUIN &amp; IABEE)</div><div class="sc-kpi-sub">4 Prodi ACQUIN Jerman + 3 Prodi IABEE</div></div>' +
+          '<div class="sc-kpi"><div class="sc-kpi-title">Peringkat Inovasi Dunia</div><div class="sc-kpi-val">#1 Dunia WURI 2026</div><div class="sc-kpi-sub">Kategori SDG &amp; ESG-Based Responses</div></div>' +
+          '<div class="sc-kpi"><div class="sc-kpi-title">Riset PTS ASEAN</div><div class="sc-kpi-val">#1 ASEAN (AppliedHE)</div><div class="sc-kpi-sub">#1 PTS Sumbagsel (1.928 Publikasi)</div></div>' +
+          '<div class="sc-kpi"><div class="sc-kpi-title">Kemahasiswaan &amp; SKPI</div><div class="sc-kpi-val">' + orgTotal + ' Organisasi &amp; UKM</div><div class="sc-kpi-sub">' + escHtml(enrich.name || 'Enrichment Track SKPI') + '</div></div>' +
+        '</div>';
+
+        var overviewPanel = '<div class="sc-panel active" data-sc-panel="overview">' +
+          galleryHtml +
+          kpiHtml +
+          '<div class="grid-2">' +
+            '<div class="sc-list-item">' +
+              '<div style="font-weight:800; color:var(--c-primary); margin-bottom:6px;">' + t('sc_vision') + '</div>' +
+              '<p style="margin:0 0 8px; font-style:italic;">&ldquo;' + escHtml(vm.vision || '') + '&rdquo;</p>' +
+              '<ul style="margin:0; padding-left:18px; line-height:1.45;">' + (vm.missions || []).map(function (m) { return '<li>' + escHtml(m) + '</li>'; }).join('') + '</ul>' +
+            '</div>' +
+            '<div class="sc-list-item">' +
+              '<div style="font-weight:800; color:var(--c-primary); margin-bottom:6px;">' + t('sc_usp') + '</div>' +
+              '<ul style="margin:0; padding-left:18px; line-height:1.5;">' + usps.slice(0, 4).map(function (u) { return '<li>' + escHtml(u) + '</li>'; }).join('') + '</ul>' +
+              (urls.akreditasi ? '<div style="margin-top:8px;"><a class="sc-link" href="' + escHtml(urls.akreditasi) + '" target="_blank" rel="noopener noreferrer">' + t('sc_dir_akreditasi') + '</a></div>' : '') +
+            '</div>' +
+          '</div>' +
+        '</div>';
+
+        var prodiPanel = '<div class="sc-panel" data-sc-panel="prodi">' +
+          facs.map(function (fac) {
+            return '<div style="margin-bottom:14px;">' +
+              '<div style="font-weight:800; font-size:13.5px; color:var(--c-primary); margin-bottom:8px;">' + escHtml(fac.faculty_name) + ' (' + escHtml(fac.faculty_code) + ')</div>' +
+              '<div class="sc-prodi-grid">' +
+                (fac.programs || []).map(function (pr) {
+                  var isMatched = !!matchedProgsSet[pr.code];
+                  return '<div class="sc-list-item' + (isMatched ? ' matched' : '') + '">' +
+                    '<div style="display:flex; justify-content:space-between; gap:8px; align-items:flex-start;">' +
+                      '<strong style="color:var(--c-primary);">' + escHtml(pr.partner_prodi_label || (pr.degree + ' ' + pr.name)) + '</strong>' +
+                      (isMatched ? '<span class="tag-pill gold" style="font-size:10px;">RIASEC Match</span>' : '') +
+                    '</div>' +
+                    '<div class="badge-row" style="margin:6px 0;">' +
+                      '<span class="chip blue">' + escHtml(pr.national_accreditation || '-') + '</span>' +
+                      (pr.international_accreditation ? '<span class="chip partner">' + escHtml(pr.international_accreditation) + '</span>' : '') +
+                    '</div>' +
+                    '<div style="font-size:11.5px; color:var(--text-muted); margin-bottom:4px;">' + escHtml((pr.focus_areas || []).slice(0, 3).join(' &bull; ')) + '</div>' +
+                    (pr.source_url ? '<a class="sc-link" href="' + escHtml(pr.source_url) + '" target="_blank" rel="noopener noreferrer">' + t('sc_prodi_detail') + '</a>' : '') +
+                  '</div>';
+                }).join('') +
+              '</div>' +
+            '</div>';
+          }).join('') +
+        '</div>';
+
+        var rankPanel = '<div class="sc-panel" data-sc-panel="rank">' +
+          '<div style="font-weight:800; font-size:13.5px; color:var(--c-primary); margin-bottom:8px;">' + t('sc_rank_title') + '</div>' +
+          '<div class="sc-prodi-grid">' +
+            ranks.map(function (rk) {
+              return '<div class="sc-list-item">' +
+                '<div style="font-weight:800; color:var(--c-primary);">' + escHtml(rk.title) + ' (' + escHtml(rk.year) + ')</div>' +
+                '<div style="margin:4px 0 6px;">' + escHtml(rk.metric) + '</div>' +
+                (rk.source_url ? '<a class="sc-link" href="' + escHtml(rk.source_url) + '" target="_blank" rel="noopener noreferrer">' + t('sc_read_source') + '</a>' : '') +
+              '</div>';
+            }).join('') +
+          '</div>' +
+          '<div style="font-weight:800; font-size:13.5px; color:var(--c-primary); margin:12px 0 8px;">' + t('sc_ach_title') + '</div>' +
+          '<div class="sc-prodi-grid">' +
+            achs.map(function (ac) {
+              return '<div class="sc-list-item">' +
+                '<div style="font-weight:800; color:var(--c-primary);">' + escHtml(ac.title) + ' (' + escHtml(ac.year) + ')</div>' +
+                '<div style="margin:4px 0 6px;">' + escHtml(ac.detail) + '</div>' +
+                (ac.source_url ? '<a class="sc-link" href="' + escHtml(ac.source_url) + '" target="_blank" rel="noopener noreferrer">' + t('sc_read_source') + '</a>' : '') +
+              '</div>';
+            }).join('') +
+          '</div>' +
+        '</div>';
+
+        var ukmPanel = '<div class="sc-panel" data-sc-panel="ukm">' +
+          '<div style="font-weight:800; font-size:13.5px; color:var(--c-primary); margin-bottom:8px;">' + t('sc_orgs_title') + '</div>' +
+          '<div class="sc-prodi-grid">' +
+            '<div class="sc-list-item"><strong style="color:var(--c-primary);">BEM (' + bemList.length + ') &amp; HIMA (' + himaList.length + ')</strong><div class="badge-row" style="margin-top:6px;">' +
+              bemList.map(function (b) { return '<span class="chip blue">' + escHtml(b) + '</span>'; }).join('') +
+              himaList.map(function (h) { return '<span class="chip">' + escHtml(h) + '</span>'; }).join('') +
+            '</div></div>' +
+            '<div class="sc-list-item"><strong style="color:var(--c-primary);">UKM (' + ukmList.length + ') &amp; Komunitas (' + comList.length + ')</strong><div class="badge-row" style="margin-top:6px;">' +
+              ukmList.map(function (u) {
+                var hl = matchedUkmSet[u.name] ? ' partner' : '';
+                return '<span class="chip' + hl + '">' + escHtml(u.name) + '</span>';
+              }).join('') +
+              comList.map(function (c) {
+                var hl = matchedUkmSet[c.name] ? ' partner' : ' green';
+                return '<span class="chip' + hl + '">' + escHtml(c.name) + '</span>';
+              }).join('') +
+            '</div></div>' +
+          '</div>' +
+          '<div class="sc-list-item">' +
+            '<div style="font-weight:800; color:var(--c-primary); margin-bottom:6px;">' + t('sc_prog_title') + '</div>' +
+            '<p style="margin:0 0 6px;"><b>' + escHtml(enrich.name || '') + ':</b> ' + escHtml(enrich.summary || '') + '</p>' +
+            '<p style="margin:0 0 8px;"><b>' + escHtml(tgc.name || '') + ':</b> ' + escHtml(tgc.summary || '') + '</p>' +
+            (orgs.source_url ? '<a class="sc-link" href="' + escHtml(orgs.source_url) + '" target="_blank" rel="noopener noreferrer">' + t('sc_dir_kemahasiswaan') + '</a>' : '') +
+          '</div>' +
+        '</div>';
+
+        var spmbPanel = '<div class="sc-panel" data-sc-panel="spmb">' +
+          '<div class="sc-prodi-grid">' +
+            '<div class="sc-list-item">' +
+              '<strong style="color:var(--c-primary);">' + t('sc_spmb_s1_title') + '</strong>' +
+              '<ul style="margin:6px 0 0; padding-left:18px; line-height:1.5;">' + (spmb.s1_pathways || []).map(function (p) {
+                return '<li><b>' + escHtml(p.name) + '</b> (' + escHtml(p.form_fee || '-') + '): ' + escHtml(p.notes || '') + '</li>';
+              }).join('') + '</ul>' +
+            '</div>' +
+            '<div class="sc-list-item">' +
+              '<strong style="color:var(--c-primary);">' + t('sc_spmb_s2_title') + '</strong>' +
+              '<ul style="margin:6px 0 8px; padding-left:18px; line-height:1.5;">' + (spmb.s2_pathways || []).map(function (p) {
+                return '<li><b>' + escHtml(p.name) + '</b> &mdash; ' + escHtml(p.gelombang || '') + ' ' +
+                  (p.url ? '<a class="sc-link" href="' + escHtml(p.url) + '" target="_blank" rel="noopener noreferrer">' + t('sc_read_source') + '</a>' : '') + '</li>';
+              }).join('') + '</ul>' +
+              '<strong style="color:var(--c-primary);">' + t('sc_fac_title') + '</strong>' +
+              '<div style="font-size:11.5px; color:var(--text-muted); margin-top:4px;">' + escHtml((facEco.digital_services || []).join(' &bull; ')) + '</div>' +
+            '</div>' +
+          '</div>' +
+          '<div class="sc-cta-row">' +
+            (urls.spmb ? '<a class="sc-cta-btn" href="' + escHtml(urls.spmb) + '" target="_blank" rel="noopener noreferrer">' + t('sc_cta_spmb') + '</a>' : '') +
+            (urls.beasiswa ? '<a class="sc-cta-btn alt" href="' + escHtml(urls.beasiswa) + '" target="_blank" rel="noopener noreferrer">' + t('sc_cta_beasiswa') + '</a>' : '') +
+            (urls.pascasarjana ? '<a class="sc-cta-btn alt" href="' + escHtml(urls.pascasarjana) + '" target="_blank" rel="noopener noreferrer">' + t('sc_cta_s2') + '</a>' : '') +
+            (urls.panorama ? '<a class="sc-cta-btn alt" href="' + escHtml(urls.panorama) + '" target="_blank" rel="noopener noreferrer">' + t('sc_cta_tour') + '</a>' : '') +
+          '</div>' +
+          (idt.contacts ? '<div style="margin-top:10px; font-size:11.5px; color:var(--text-muted);">Telp: <b>' + escHtml(idt.contacts.phone || '-') + '</b> &bull; WA Beasiswa: <b>' + escHtml(idt.contacts.whatsapp_beasiswa || '-') + '</b> &bull; ' + escHtml(idt.address || '') + '</div>' : '') +
+        '</div>';
+
+        var cardTitle = rCodes.length
+          ? t('sc_title_result', { name: escHtml(idt.official_name || '') })
+          : t('sc_title_menu', { name: escHtml(idt.official_name || '') });
+
+        return '<section class="card showcase-card no-print" id="campus-showcase-' + escHtml(ctxId) + '">' +
+          '<div class="sc-head">' +
+            '<div>' +
+              '<span class="tag-pill gold">' + t('sc_badge') + '</span>' +
+              '<h3 style="margin:6px 0 0; color:var(--c-primary);">' + cardTitle + '</h3>' +
+              '<p class="sc-sub">' + escHtml(sc.tagline_banner || idt.motto || '') + (idt.global_positioning ? ' &bull; ' + escHtml(idt.global_positioning) : '') + '</p>' +
+            '</div>' +
+            (urls.website ? '<a class="sc-cta-btn alt" href="' + escHtml(urls.website) + '" target="_blank" rel="noopener noreferrer">' + t('sc_visit_web') + '</a>' : '') +
+          '</div>' +
+          riasecBannerHtml +
+          '<div class="sc-tabs" role="tablist">' +
+            '<button type="button" class="sc-tab active" data-sc-tab="overview">' + t('sc_tab_overview') + '</button>' +
+            '<button type="button" class="sc-tab" data-sc-tab="prodi">' + t('sc_tab_prodi', { n: allProgs.length }) + '</button>' +
+            '<button type="button" class="sc-tab" data-sc-tab="rank">' + t('sc_tab_rank') + '</button>' +
+            '<button type="button" class="sc-tab" data-sc-tab="ukm">' + t('sc_tab_ukm', { n: orgTotal }) + '</button>' +
+            '<button type="button" class="sc-tab" data-sc-tab="spmb">' + t('sc_tab_spmb') + '</button>' +
+          '</div>' +
+          overviewPanel +
+          prodiPanel +
+          rankPanel +
+          ukmPanel +
+          spmbPanel +
+        '</section>';
+      }
+
+      function bindCampusShowcaseTabs(rootEl) {
+        if (!rootEl) return;
+        var containers = rootEl.querySelectorAll('.showcase-card');
+        containers.forEach(function (card) {
+          var tabs = card.querySelectorAll('.sc-tab');
+          var panels = card.querySelectorAll('.sc-panel');
+          tabs.forEach(function (tabBtn) {
+            tabBtn.addEventListener('click', function () {
+              var target = tabBtn.getAttribute('data-sc-tab');
+              tabs.forEach(function (b) { b.classList.toggle('active', b === tabBtn); });
+              panels.forEach(function (p) { p.classList.toggle('active', p.getAttribute('data-sc-panel') === target); });
+            });
+          });
+        });
+      }
+
       function renderMenu() {
         var saved = loadSession();
         var answeredSaved = saved && saved.answers ? Object.keys(saved.answers).length : 0;
@@ -3272,7 +3797,10 @@
               '<div><span class="tag-pill slate">' + t('exp_badge') + '</span><h3>' + t('exp_title') + '</h3><p>' + t('exp_desc') + '</p></div>' +
               '<span class="mode-cta">' + t('exp_cta') + '</span>' +
             '</button>' : '') +
-          '</div>';
+          '</div>' +
+          renderCampusShowcaseCard('menu', []);
+
+        bindCampusShowcaseTabs(document.getElementById('app-main'));
 
         var modeBtns = document.querySelectorAll('.mode-card[data-mode]');
         modeBtns.forEach(function (btn) {
@@ -3946,6 +4474,8 @@
           '</div>';
 
         var valMsgTxt = (isEnRes && VALIDITY_EN[val.status]) ? VALIDITY_EN[val.status] : val.message;
+        var topRiasecCodes = (res.riasec_ranked || []).slice(0, 3).map(function (r) { return r.code; });
+        var showcaseResultHtml = renderCampusShowcaseCard('result', topRiasecCodes);
         document.getElementById('app-main').innerHTML =
           '<div class="no-print" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; margin-bottom:12px;">' +
             '<button class="btn btn-outline btn-sm" id="btn-res-home">' + t('back_menu') + '</button>' +
@@ -4002,6 +4532,7 @@
 
           jalurSectionHtml +
           kuliahSectionHtml +
+          showcaseResultHtml +
           counselingCardHtml +
 
           '<div class="card">' +
@@ -4010,6 +4541,7 @@
           '</div>' +
           inlineFeedbackHtml;
 
+        bindCampusShowcaseTabs(document.getElementById('app-main'));
         updateSyncBannerUi();
 
         var infbPct = document.getElementById('infb-fit-pct');
