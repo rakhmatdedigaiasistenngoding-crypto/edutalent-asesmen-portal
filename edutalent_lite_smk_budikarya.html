@@ -1131,6 +1131,86 @@
       color: var(--c-primary);
     }
     .sc-cta-btn:hover { opacity: 0.9; }
+    .sc-consult-bar {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px dashed rgba(217, 119, 6, 0.45);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .sc-wa-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .sc-wa-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: 9px;
+      font-size: 12px;
+      font-weight: 700;
+      text-decoration: none;
+      background: #047857;
+      border: 1px solid #065f46;
+      color: #fff;
+      transition: opacity .15s;
+    }
+    .sc-wa-btn.alt {
+      background: var(--surface);
+      border-color: #059669;
+      color: #065f46;
+    }
+    .sc-wa-btn:hover { opacity: 0.9; }
+    .sc-cp-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 14px;
+    }
+    @media (max-width: 820px) {
+      .sc-cp-grid { grid-template-columns: 1fr; }
+    }
+    .sc-wa-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-size: 11.5px;
+      font-weight: 700;
+      text-decoration: none;
+      background: #ecfdf5;
+      border: 1px solid #10b981;
+      color: #065f46;
+    }
+    .sc-wa-chip:hover { background: #d1fae5; }
+    .sc-parent-box {
+      margin-top: 12px;
+      padding: 11px 14px;
+      border-radius: 12px;
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      font-size: 12px;
+      color: #1e3a8a;
+    }
+    .sc-soft-footer {
+      margin-top: 14px;
+      padding: 10px 13px;
+      border-radius: 11px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
     body.dark-mode .sc-riasec-banner {
       background: rgba(217, 119, 6, 0.14);
       border-color: #d97706;
@@ -1158,6 +1238,26 @@
       background: #0f172a;
       color: #fde68a;
       border-color: #f59e0b;
+    }
+    body.dark-mode .sc-wa-btn.alt {
+      background: #0f172a;
+      border-color: #10b981;
+      color: #6ee7b7;
+    }
+    body.dark-mode .sc-wa-chip {
+      background: #064e3b;
+      border-color: #059669;
+      color: #a7f3d0;
+    }
+    body.dark-mode .sc-wa-chip:hover { background: #065f46; }
+    body.dark-mode .sc-parent-box {
+      background: #0f172a;
+      border-color: #1e40af;
+      color: #bfdbfe;
+    }
+    body.dark-mode .sc-soft-footer {
+      background: #0f172a;
+      border-color: #334155;
     }
     body.dark-mode #inline-feedback-card {
       background: #1c1917 !important;
@@ -2178,13 +2278,18 @@
           sc_tab_prodi: 'Program Studi ({n})',
           sc_tab_rank: 'Peringkat &amp; Prestasi',
           sc_tab_ukm: 'UKM &amp; Organisasi ({n})',
-          sc_tab_spmb: 'Jalur Masuk &amp; Beasiswa',
+          sc_tab_spmb: 'Jalur Masuk, Beasiswa &amp; Kontak',
           sc_read_source: 'Baca Sumber Resmi &#8599;',
           sc_prodi_detail: 'Info &amp; Kurikulum Prodi &#8599;',
           sc_visit_web: 'Website Resmi &#8599;',
           sc_riasec_match: 'Rekomendasi Berdasarkan Minat Anda ({codes}):',
           sc_prodi_match_lbl: 'Prodi Selaras:',
           sc_ukm_match_lbl: 'UKM / Komunitas Disarankan:',
+          sc_consult_wa_btn: 'Konsultasi Jurusan via WhatsApp &#8599;',
+          sc_consult_fac_btn: 'Tanya Admin {fac} via WhatsApp &#8599;',
+          sc_consult_beasiswa_btn: 'Tanya Beasiswa KIP/Yayasan &#8599;',
+          sc_cp_title: 'Narahubung Resmi (Klik untuk Chat WhatsApp)',
+          sc_parent_title: 'Informasi Penting untuk Orang Tua &amp; Wali',
           sc_vision: 'Visi &amp; Misi Kampus',
           sc_usp: 'Keunggulan Utama untuk Masa Depan Anda',
           sc_rank_title: 'Rekognisi &amp; Peringkat Nasional / Dunia (2025–2026)',
@@ -2336,13 +2441,18 @@
           sc_tab_prodi: 'Study Programs ({n})',
           sc_tab_rank: 'Rankings &amp; Achievements',
           sc_tab_ukm: 'Clubs &amp; Organizations ({n})',
-          sc_tab_spmb: 'Admissions &amp; Scholarships',
+          sc_tab_spmb: 'Admissions, Scholarships &amp; Contacts',
           sc_read_source: 'Read Official Source &#8599;',
           sc_prodi_detail: 'Program Details &#8599;',
           sc_visit_web: 'Official Website &#8599;',
           sc_riasec_match: 'Matched to Your RIASEC Profile ({codes}):',
           sc_prodi_match_lbl: 'Aligned Programs:',
           sc_ukm_match_lbl: 'Recommended Student Clubs:',
+          sc_consult_wa_btn: 'Consult Admissions via WhatsApp &#8599;',
+          sc_consult_fac_btn: 'Chat {fac} Advisor on WhatsApp &#8599;',
+          sc_consult_beasiswa_btn: 'Ask About Scholarships &#8599;',
+          sc_cp_title: 'Official Contact Persons (Click to Chat on WhatsApp)',
+          sc_parent_title: 'Key Assurance for Parents &amp; Guardians',
           sc_vision: 'Campus Vision &amp; Mission',
           sc_usp: 'Key Advantages for Your Future',
           sc_rank_title: 'Global &amp; National Rankings (2025–2026)',
@@ -3496,6 +3606,18 @@
         var usps = Array.isArray(d.marketing_value_propositions) ? d.marketing_value_propositions : [];
         var gallery = Array.isArray(sc.gallery_photos) ? sc.gallery_photos : [];
         var urls = idt.official_urls || {};
+        var contacts = idt.contacts || {};
+        var cm = d.consultative_marketing || {};
+        var buildWaLink = function (waNum, msgText) {
+          var cleanNum = String(waNum || '').replace(/[^0-9]/g, '');
+          if (!cleanNum) return '';
+          if (cleanNum.charAt(0) === '0') cleanNum = '62' + cleanNum.slice(1);
+          return 'https://wa.me/' + cleanNum + '?text=' + encodeURIComponent(msgText || '');
+        };
+        var spmbWaList = Array.isArray(contacts.spmb_wa) ? contacts.spmb_wa : [];
+        var facWaMap = contacts.faculty_wa || {};
+        var beaWaObj = contacts.beasiswa_wa || null;
+        var primarySpmbWa = spmbWaList.length ? spmbWaList[0].wa : ((contacts.whatsapp_general && contacts.whatsapp_general[0]) || '');
 
         var rCodes = Array.isArray(topRiasecCodes) ? topRiasecCodes.filter(Boolean) : [];
         var riasecBannerHtml = '';
@@ -3523,10 +3645,32 @@
             .slice(0, 5);
           recUkms.forEach(function (x) { matchedUkmSet[x.c.name] = true; });
 
+          var codeStr = rCodes.join('');
+          var recNamesStr = recProgs.slice(0, 2).map(function (x) { return x.p.partner_prodi_label || (x.p.degree + ' ' + x.p.name); }).join(' / ');
+          var topFacCode = (recProgs.length && recProgs[0].p.faculty_code) ? recProgs[0].p.faculty_code : '';
+          var topFacWa = topFacCode && facWaMap[topFacCode] ? facWaMap[topFacCode] : null;
+          var tpl = cm.wa_msg_result_tpl || ('Halo Tim {unit}, profil minat saya: {riasec}, prodi selaras: {prodis}. Saya ingin berkonsultasi mengenai pendaftaran dan beasiswa.');
+          var fillWaMsg = function (unitName) {
+            return tpl.split('{unit}').join(unitName).split('{riasec}').join(codeStr).split('{prodis}').join(recNamesStr || '-');
+          };
+          var facWaHref = topFacWa ? buildWaLink(topFacWa.wa, fillWaMsg(topFacCode)) : '';
+          var spmbWaHref = primarySpmbWa ? buildWaLink(primarySpmbWa, fillWaMsg('Admisi')) : '';
+          var beaWaHref = (beaWaObj && beaWaObj.wa) ? buildWaLink(beaWaObj.wa, fillWaMsg('Beasiswa')) : '';
+
           riasecBannerHtml = '<div class="sc-riasec-banner">' +
-            '<div style="font-weight:800; margin-bottom:4px;">' + t('sc_riasec_match', { codes: escHtml(rCodes.join('')) }) + '</div>' +
+            '<div style="font-weight:800; margin-bottom:4px;">' + t('sc_riasec_match', { codes: escHtml(codeStr) }) + '</div>' +
             (recProgs.length ? '<div><b>' + t('sc_prodi_match_lbl') + '</b> ' + recProgs.map(function (x) { return escHtml(x.p.partner_prodi_label || (x.p.degree + ' ' + x.p.name)); }).join(', ') + '</div>' : '') +
             (recUkms.length ? '<div style="margin-top:2px;"><b>' + t('sc_ukm_match_lbl') + '</b> ' + recUkms.map(function (x) { return escHtml(x.c.name); }).join(', ') + '</div>' : '') +
+            ((facWaHref || spmbWaHref || beaWaHref)
+              ? '<div class="sc-consult-bar">' +
+                  (cm.result_soft_nudge ? '<div style="font-size:12px;">' + escHtml(cm.result_soft_nudge) + '</div>' : '') +
+                  '<div class="sc-wa-row">' +
+                    (facWaHref ? '<a class="sc-wa-btn" href="' + escHtml(facWaHref) + '" target="_blank" rel="noopener noreferrer">' + t('sc_consult_fac_btn', { fac: escHtml(topFacCode) }) + '</a>' : '') +
+                    (spmbWaHref ? '<a class="sc-wa-btn alt" href="' + escHtml(spmbWaHref) + '" target="_blank" rel="noopener noreferrer">' + t('sc_consult_wa_btn') + '</a>' : '') +
+                    (beaWaHref ? '<a class="sc-wa-btn alt" href="' + escHtml(beaWaHref) + '" target="_blank" rel="noopener noreferrer">' + t('sc_consult_beasiswa_btn') + '</a>' : '') +
+                  '</div>' +
+                '</div>'
+              : '') +
           '</div>';
         }
 
@@ -3640,6 +3784,41 @@
           '</div>' +
         '</div>';
 
+        var parentTrustList = Array.isArray(cm.parent_trust_points) ? cm.parent_trust_points : [];
+        var facWaKeys = Object.keys(facWaMap);
+        var defaultMenuWaMsg = cm.wa_msg_menu || ('Halo Tim Admisi ' + (idt.official_name || '') + ', saya ingin menanyakan informasi program studi dan beasiswa.');
+        var cpHubHtml = '<div style="margin-top:14px;">' +
+          '<div style="font-weight:800; font-size:13px; color:var(--c-primary); margin-bottom:6px;">' + t('sc_cp_title') + '</div>' +
+          '<div class="sc-cp-grid">' +
+            '<div class="sc-list-item">' +
+              '<strong style="color:var(--c-primary); display:block; margin-bottom:6px;">Sekretariat &amp; SPMB S1</strong>' +
+              '<div class="sc-wa-row">' +
+                spmbWaList.map(function (cp) {
+                  return '<a class="sc-wa-chip" href="' + escHtml(buildWaLink(cp.wa, defaultMenuWaMsg)) + '" target="_blank" rel="noopener noreferrer">&#128172; ' + escHtml(cp.label + ': ' + cp.display) + '</a>';
+                }).join('') +
+              '</div>' +
+              (contacts.phone ? '<div style="margin-top:6px; font-size:11.5px; color:var(--text-muted);">Telp: <a class="sc-link" href="tel:' + escHtml(contacts.phone_tel || contacts.phone) + '">' + escHtml(contacts.phone) + '</a></div>' : '') +
+            '</div>' +
+            '<div class="sc-list-item">' +
+              '<strong style="color:var(--c-primary); display:block; margin-bottom:6px;">Narahubung Fakultas &amp; S2</strong>' +
+              '<div class="sc-wa-row">' +
+                facWaKeys.map(function (fk) {
+                  var fcp = facWaMap[fk];
+                  return '<a class="sc-wa-chip" href="' + escHtml(buildWaLink(fcp.wa, defaultMenuWaMsg)) + '" target="_blank" rel="noopener noreferrer">&#128172; ' + escHtml(fcp.label + ': ' + fcp.display) + '</a>';
+                }).join('') +
+              '</div>' +
+            '</div>' +
+            '<div class="sc-list-item">' +
+              '<strong style="color:var(--c-primary); display:block; margin-bottom:6px;">Layanan Beasiswa</strong>' +
+              '<div class="sc-wa-row">' +
+                (beaWaObj ? '<a class="sc-wa-chip" href="' + escHtml(buildWaLink(beaWaObj.wa, defaultMenuWaMsg)) + '" target="_blank" rel="noopener noreferrer">&#128172; ' + escHtml(beaWaObj.display) + '</a>' : '') +
+              '</div>' +
+              ((beaWaObj && beaWaObj.linktree) ? '<div style="margin-top:6px;"><a class="sc-link" href="' + escHtml(beaWaObj.linktree) + '" target="_blank" rel="noopener noreferrer">Portal Beasiswa Resmi &#8599;</a></div>' : '') +
+              (idt.address ? '<div style="margin-top:6px; font-size:11px; color:var(--text-muted);">' + escHtml(idt.address) + '</div>' : '') +
+            '</div>' +
+          '</div>' +
+        '</div>';
+
         var spmbPanel = '<div class="sc-panel" data-sc-panel="spmb">' +
           '<div class="sc-prodi-grid">' +
             '<div class="sc-list-item">' +
@@ -3658,14 +3837,22 @@
               '<div style="font-size:11.5px; color:var(--text-muted); margin-top:4px;">' + escHtml((facEco.digital_services || []).join(' &bull; ')) + '</div>' +
             '</div>' +
           '</div>' +
+          (parentTrustList.length ? ('<div class="sc-parent-box"><b>' + t('sc_parent_title') + '</b><ul style="margin:4px 0 0; padding-left:18px; line-height:1.45;">' + parentTrustList.map(function (pt) { return '<li>' + escHtml(pt) + '</li>'; }).join('') + '</ul></div>') : '') +
+          cpHubHtml +
           '<div class="sc-cta-row">' +
             (urls.spmb ? '<a class="sc-cta-btn" href="' + escHtml(urls.spmb) + '" target="_blank" rel="noopener noreferrer">' + t('sc_cta_spmb') + '</a>' : '') +
             (urls.beasiswa ? '<a class="sc-cta-btn alt" href="' + escHtml(urls.beasiswa) + '" target="_blank" rel="noopener noreferrer">' + t('sc_cta_beasiswa') + '</a>' : '') +
             (urls.pascasarjana ? '<a class="sc-cta-btn alt" href="' + escHtml(urls.pascasarjana) + '" target="_blank" rel="noopener noreferrer">' + t('sc_cta_s2') + '</a>' : '') +
             (urls.panorama ? '<a class="sc-cta-btn alt" href="' + escHtml(urls.panorama) + '" target="_blank" rel="noopener noreferrer">' + t('sc_cta_tour') + '</a>' : '') +
           '</div>' +
-          (idt.contacts ? '<div style="margin-top:10px; font-size:11.5px; color:var(--text-muted);">Telp: <b>' + escHtml(idt.contacts.phone || '-') + '</b> &bull; WA Beasiswa: <b>' + escHtml(idt.contacts.whatsapp_beasiswa || '-') + '</b> &bull; ' + escHtml(idt.address || '') + '</div>' : '') +
         '</div>';
+
+        var softFooterHtml = (!rCodes.length && cm.menu_soft_nudge && primarySpmbWa)
+          ? ('<div class="sc-soft-footer">' +
+              '<span>' + escHtml(cm.menu_soft_nudge) + '</span>' +
+              '<a class="sc-wa-btn alt" href="' + escHtml(buildWaLink(primarySpmbWa, defaultMenuWaMsg)) + '" target="_blank" rel="noopener noreferrer">' + t('sc_consult_wa_btn') + '</a>' +
+            '</div>')
+          : '';
 
         var cardTitle = rCodes.length
           ? t('sc_title_result', { name: escHtml(idt.official_name || '') })
@@ -3693,6 +3880,7 @@
           rankPanel +
           ukmPanel +
           spmbPanel +
+          softFooterHtml +
         '</section>';
       }
 
