@@ -335,6 +335,10 @@
       color: var(--text-muted);
     }
     .visit-bar b { color: var(--c-primary); }
+    .scroll-top-btn { position: fixed; right: 16px; bottom: 18px; width: 42px; height: 42px; border-radius: 999px; border: 1.5px solid rgba(255, 255, 255, .35); background: var(--c-primary); color: #fff; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 6px 18px -4px rgba(15, 23, 42, .32); opacity: 0; pointer-events: none; transform: translateY(12px); transition: opacity .2s ease, transform .2s ease; z-index: 60; }
+    .scroll-top-btn.visible { opacity: .92; pointer-events: auto; transform: translateY(0); }
+    .scroll-top-btn:hover { opacity: 1; transform: translateY(-2px); }
+    @media (max-width: 640px) { .scroll-top-btn { width: 38px; height: 38px; right: 12px; bottom: 14px; } }
 
     footer {
       margin-top: auto;
@@ -367,7 +371,7 @@
     </header>
 
     <section class="hero">
-      <span class="hero-badge">RILIS BERKELANJUTAN &bull; DIPERBARUI 07 Dec 2026 20:05 WIB</span>
+      <span class="hero-badge">RILIS BERKELANJUTAN &bull; DIPERBARUI 07 Dec 2026 20:33 WIB</span>
       <h1>Asesmen Mandiri Karakter, Minat Karier, &amp; Penjurusan Akademik</h1>
       <p>
         Pilih edisi siap pakai langsung di browser tanpa instalasi maupun koneksi CDN eksternal,
@@ -398,13 +402,13 @@
       <span>Seluruh modul berjalan 100% di sisi klien (offline-ready)</span>
     </div>
     <section class="cards-grid">
-      <article class="card"><div><span class="card-badge">EDISI SMP → SMA/SMK</span><h3>Edisi SMP (SMP → SMA/SMK/MA)</h3><p>Khusus siswa SMP/MTs Kelas VII–IX dengan bahasa remaja: pemetaan minat &amp; penjurusan SMA Fase F, 34 Konsentrasi SMK (10 Bidang), dan MA/MAK.</p></div><div style="display:flex; flex-direction:column; gap:10px;"><div class="card-meta">680.2 KB &bull; Offline Zero-CDN &bull; sha256:469bf03cf3</div><a class="btn-launch" href="./edutalent_lite_smp.html">Buka Asesmen SMP → SMA/SMK</a></div></article>
-      <article class="card"><div><span class="card-badge">PENJURUSAN KULIAH POLOS</span><h3>Edisi Kuliah (SMA/SMK/MA → SNBP)</h3><p>Pemetaan pemilihan Program Studi PTN/PTS (38 Prodi SNBP 345/M/2022) dan keselarasan 132 profesi lintas bidang.</p></div><div style="display:flex; flex-direction:column; gap:10px;"><div class="card-meta">680.2 KB &bull; Offline Zero-CDN &bull; sha256:6501fdae25</div><a class="btn-launch" href="./edutalent_lite_kuliah.html">Buka Asesmen Pemilihan Kuliah</a></div></article>
-      <article class="card"><div><span class="card-badge">LINTAS JENJANG POLOS</span><h3>Edisi Semua Jenjang (SMP → Kuliah)</h3><p>Paket lengkap semua tahap pendidikan: pemilihan SMA/SMK/MA sekaligus rekomendasi Program Studi SNBP &amp; 132 profesi.</p></div><div style="display:flex; flex-direction:column; gap:10px;"><div class="card-meta">680.2 KB &bull; Offline Zero-CDN &bull; sha256:4eeef78549</div><a class="btn-launch" href="./edutalent_lite_semua_jenjang.html">Buka Edisi Semua Jenjang</a></div></article>
-      <article class="card"><div><span class="card-badge">UMUM / GANTI &amp; TAMBAH KARIER</span><h3>Edisi Umum &amp; Karier (Tentukan / Ganti / Tambah Karier)</h3><p>Untuk masyarakat umum, pekerja, ASN, dan mahasiswa dalam menentukan arah karier, mempertimbangkan ganti karier (career switch), atau menambah jalur karier.</p></div><div style="display:flex; flex-direction:column; gap:10px;"><div class="card-meta">680.3 KB &bull; Offline Zero-CDN &bull; sha256:a807f02009</div><a class="btn-launch" href="./edutalent_lite_umum_karir.html">Buka Asesmen Umum &amp; Karier</a></div></article>
-      <article class="card"><div><span class="card-badge">KHUSUS KAMPUS UTI • SANG JUARA</span><h3>Edisi Universitas Teknokrat Indonesia (Kelas XII → Kuliah)</h3><p>Asesmen pemilihan jurusan kuliah lintas sekolah SMA/SMK/MA dengan identitas visual Kampus Sang Juara &amp; sorotan 12 Prodi S1 &amp; 2 Prodi S2 UTI.</p></div><div style="display:flex; flex-direction:column; gap:10px;"><div class="card-meta">873.2 KB &bull; Offline Zero-CDN &bull; sha256:f7c1af6919</div><a class="btn-launch" href="./edutalent_lite_teknokrat.html">Buka Edisi Khusus Teknokrat</a></div></article>
-      <article class="card"><div><span class="card-badge">KEMITRAAN BERLOGO</span><h3>Edisi Kemitraan (UTI + SMK Budi Karya)</h3><p>Versi berlogo dual-slot Universitas Teknokrat Indonesia &amp; SMK Budi Karya Natar lengkap dengan persetujuan wali UU PDP.</p></div><div style="display:flex; flex-direction:column; gap:10px;"><div class="card-meta">717.8 KB &bull; Offline Zero-CDN &bull; sha256:7a13f3ec2f</div><a class="btn-launch" href="./edutalent_lite_smk_budikarya.html">Buka Edisi Kemitraan</a></div></article>
-      <article class="card card-studio"><div><span class="card-badge">GENERATOR FE v2.2</span><h3>EduTalent Lite Studio (Frontend Generator)</h3><p>Racik 1 file HTML siap publish: pilih Polos atau Berlogo, aktifkan hingga 34 jurusan SMK, gaya bahasa, dan ekspor A/B/C.</p></div><div style="display:flex; flex-direction:column; gap:10px;"><div class="card-meta">866.2 KB &bull; Offline Zero-CDN &bull; sha256:796709b429</div><a class="btn-launch" href="./edutalent_lite_studio.html">Buka Studio Generator</a></div></article>
+      <article class="card"><div><span class="card-badge">EDISI SMP → SMA/SMK</span><h3>Edisi SMP (SMP → SMA/SMK/MA)</h3><p>Khusus siswa SMP/MTs Kelas VII–IX dengan bahasa remaja: pemetaan minat &amp; penjurusan SMA Fase F, 34 Konsentrasi SMK (10 Bidang), dan MA/MAK.</p></div><div style="display:flex; flex-direction:column; gap:10px;"><div class="card-meta">681.9 KB &bull; Offline Zero-CDN &bull; sha256:d703a506a1</div><a class="btn-launch" href="./edutalent_lite_smp.html">Buka Asesmen SMP → SMA/SMK</a></div></article>
+      <article class="card"><div><span class="card-badge">PENJURUSAN KULIAH POLOS</span><h3>Edisi Kuliah (SMA/SMK/MA → SNBP)</h3><p>Pemetaan pemilihan Program Studi PTN/PTS (38 Prodi SNBP 345/M/2022) dan keselarasan 132 profesi lintas bidang.</p></div><div style="display:flex; flex-direction:column; gap:10px;"><div class="card-meta">681.9 KB &bull; Offline Zero-CDN &bull; sha256:13fa89358b</div><a class="btn-launch" href="./edutalent_lite_kuliah.html">Buka Asesmen Pemilihan Kuliah</a></div></article>
+      <article class="card"><div><span class="card-badge">LINTAS JENJANG POLOS</span><h3>Edisi Semua Jenjang (SMP → Kuliah)</h3><p>Paket lengkap semua tahap pendidikan: pemilihan SMA/SMK/MA sekaligus rekomendasi Program Studi SNBP &amp; 132 profesi.</p></div><div style="display:flex; flex-direction:column; gap:10px;"><div class="card-meta">681.9 KB &bull; Offline Zero-CDN &bull; sha256:ab7f25ba92</div><a class="btn-launch" href="./edutalent_lite_semua_jenjang.html">Buka Edisi Semua Jenjang</a></div></article>
+      <article class="card"><div><span class="card-badge">UMUM / GANTI &amp; TAMBAH KARIER</span><h3>Edisi Umum &amp; Karier (Tentukan / Ganti / Tambah Karier)</h3><p>Untuk masyarakat umum, pekerja, ASN, dan mahasiswa dalam menentukan arah karier, mempertimbangkan ganti karier (career switch), atau menambah jalur karier.</p></div><div style="display:flex; flex-direction:column; gap:10px;"><div class="card-meta">681.9 KB &bull; Offline Zero-CDN &bull; sha256:db5c36f90f</div><a class="btn-launch" href="./edutalent_lite_umum_karir.html">Buka Asesmen Umum &amp; Karier</a></div></article>
+      <article class="card"><div><span class="card-badge">KHUSUS KAMPUS UTI • SANG JUARA</span><h3>Edisi Universitas Teknokrat Indonesia (Kelas XII → Kuliah)</h3><p>Asesmen pemilihan jurusan kuliah lintas sekolah SMA/SMK/MA dengan identitas visual Kampus Sang Juara &amp; sorotan 12 Prodi S1 &amp; 2 Prodi S2 UTI.</p></div><div style="display:flex; flex-direction:column; gap:10px;"><div class="card-meta">875.4 KB &bull; Offline Zero-CDN &bull; sha256:f869d7f000</div><a class="btn-launch" href="./edutalent_lite_teknokrat.html">Buka Edisi Khusus Teknokrat</a></div></article>
+      <article class="card"><div><span class="card-badge">KEMITRAAN BERLOGO</span><h3>Edisi Kemitraan (UTI + SMK Budi Karya)</h3><p>Versi berlogo dual-slot Universitas Teknokrat Indonesia &amp; SMK Budi Karya Natar lengkap dengan persetujuan wali UU PDP.</p></div><div style="display:flex; flex-direction:column; gap:10px;"><div class="card-meta">719.5 KB &bull; Offline Zero-CDN &bull; sha256:b5bb63d0b2</div><a class="btn-launch" href="./edutalent_lite_smk_budikarya.html">Buka Edisi Kemitraan</a></div></article>
+      <article class="card card-studio"><div><span class="card-badge">GENERATOR FE v2.2</span><h3>EduTalent Lite Studio (Frontend Generator)</h3><p>Racik 1 file HTML siap publish: pilih Polos atau Berlogo, aktifkan hingga 34 jurusan SMK, gaya bahasa, dan ekspor A/B/C.</p></div><div style="display:flex; flex-direction:column; gap:10px;"><div class="card-meta">868.5 KB &bull; Offline Zero-CDN &bull; sha256:9d26f5da0e</div><a class="btn-launch" href="./edutalent_lite_studio.html">Buka Studio Generator</a></div></article>
       <article class="card"><div><span class="card-badge">PORTAL GURU BK &amp; SEKOLAH</span><h3>Dashboard Hasil Sekolah &amp; Guru BK</h3><p>Lihat hasil ujian siswa per sesi (online Google Sheets sekolah, riwayat perangkat lab, atau impor CSV), cetak PDF A4 &amp; Export Excel.</p></div><div style="display:flex; flex-direction:column; gap:10px;"><div class="card-meta">44.6 KB &bull; Offline Zero-CDN &bull; sha256:19836acaf9</div><a class="btn-launch" href="./school_dashboard.html">Buka Dashboard Sekolah</a></div></article>
     </section>
 
@@ -413,9 +417,9 @@
         <h2>Catatan Pembaruan Terkini</h2>
         <span>Disinkronkan otomatis dari rilis terverifikasi</span>
       </div>
+      <div class="release-item"><div class="release-title">[2026-12-07] Tombol Melayang Panah ke Atas (Scroll-to-Top) Bertema Marun-Emas UTI</div><ul class="release-list"><li>Tombol Melayang Panah ke Atas (lite_app_template.html, portal_index_template.html, build_lite.py, &amp; studio_template.html)</li></ul></div>
       <div class="release-item"><div class="release-title">[2026-12-07] Pembaca &amp; Penghitung Kunjungan Dekat Footer + Log 05_Statistik_Kunjungan</div><ul class="release-list"><li>Bar Penghitung &amp; Pembaca Kunjungan Dekat Footer (lite_app_template.html, portal_index_template.html, &amp; build_lite.py)</li><li>Endpoint Agregat Publik + Tab Spreadsheet 05_Statistik_Kunjungan (owner_evidence_apps_script.gs)</li></ul></div>
       <div class="release-item"><div class="release-title">[2026-12-07] Favicon Tab Browser Khusus Edisi UTI (Emblem Gabungan UTI + EduTalent ET)</div><ul class="release-list"><li>Aset Emblem Terkurasi (favicon_uti_edutalent.png)</li><li>Injeksi Eksklusif (__FAVICON_TAG__) di lite_app_template.html, build_lite.py, &amp; studio_template.html</li></ul></div>
-      <div class="release-item"><div class="release-title">[2026-12-07] Penambahan Tautan Media Sosial Resmi UTI di Samping Tombol WhatsApp &amp; Hub Kontak</div><ul class="release-list"><li>Basis Pengetahuan Media Sosial Resmi (institutions_kb_v1.json &amp; 08_PROFIL_MITRA_DAN_INSTITUSI.md)</li><li>Tampilan Tautan Media Sosial di Samping WhatsApp (lite_app_template.html)</li></ul></div>
     </section>
 
     <section class="notice-box">
@@ -429,8 +433,16 @@
       <a href="./owner_dashboard.html" style="color:var(--primary); font-weight:700; text-decoration:none;">Panel Owner &amp; Audit Eviden</a>
     </footer>
   </div>
+  <button type="button" id="btn-scroll-top" class="scroll-top-btn" aria-label="Kembali ke atas" title="Kembali ke atas"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg></button>
   <script>
     (function () {
+      var topBtn = document.getElementById('btn-scroll-top');
+      if (topBtn) {
+        topBtn.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+        var syncTop = function () { topBtn.classList.toggle('visible', (window.scrollY || document.documentElement.scrollTop || 0) > 300); };
+        window.addEventListener('scroll', syncTop, { passive: true });
+        syncTop();
+      }
       var bar = document.getElementById('portal-visit-bar');
       if (!bar) return;
       var pid = 'portal_index', vid = '', newT = 0, newP = 0, lv = 1, hit = 1, rf = '';
