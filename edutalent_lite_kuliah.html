@@ -695,6 +695,8 @@
       font-size: 12px;
       color: var(--text-muted);
     }
+    .visit-bar{margin:0 auto 10px;display:inline-flex;flex-wrap:wrap;justify-content:center;gap:4px 12px;padding:6px 12px;border-radius:999px;background:var(--surface);border:1px solid var(--border);font-size:11.5px;color:var(--text-muted)}
+    .visit-bar b{color:var(--c-primary)}
 
     .hidden { display: none !important; }
 
@@ -1275,6 +1277,7 @@
       background: #0f172a;
       border-color: #334155;
     }
+    body.dark-mode .visit-bar{background:#0f172a;border-color:#334155}
     body.dark-mode #inline-feedback-card {
       background: #1c1917 !important;
       border-color: #b45309 !important;
@@ -2062,6 +2065,7 @@
         lastRecord: null,
         feedbackSaved: false,
         syncStatus: 'local',
+        visitStats: null,
         explorerFilter: { query: '', domain: 'ALL', riasec: 'ALL' },
         lang: (function () {
           try { return localStorage.getItem(PREF_LANG_KEY) === 'en' ? 'en' : 'id'; } catch (e) { return 'id'; }
@@ -2165,6 +2169,8 @@
           theme_light: 'Terang',
           footer_disclaimer: '<strong>Penafian Non-Diagnostik (UU PLP No. 23/2022):</strong> Platform ini adalah alat bantu refleksi diri &amp; pendukung keputusan pendidikan/karier (bukan diagnosis klinis). Pemrosesan lokal di browser menjaga privasi peserta (UU PDP No. 27/2022).',
           mitra_lbl: 'Mitra',
+          vis_stat: 'Kunjungan Halaman: <b>{pv}</b> &bull; Pengunjung Unik: <b>{pu}</b> &bull; Hari Ini: <b>{td}</b> &bull; Total Portal: <b>{tv}</b>',
+          vis_loc: 'Kunjungan Perangkat: <b>{lv}</b> sesi &bull; Mode Lokal',
           role_smp: 'Edisi SMP &rarr; SMA/SMK/MA (Lite v2)',
           role_kuliah: 'Edisi SMA/SMK/MA &rarr; Kuliah (Lite v2)',
           role_karir: 'Edisi Umum &amp; Karier (Lite v2)',
@@ -2329,6 +2335,8 @@
           theme_light: 'Light',
           footer_disclaimer: '<strong>Non-Diagnostic Disclaimer (UU PLP No. 23/2022):</strong> This platform serves as a self-reflection &amp; education/career decision-support tool (not a clinical diagnosis). Local browser processing protects participant privacy (UU PDP No. 27/2022).',
           mitra_lbl: 'Partner',
+          vis_stat: 'Page Views: <b>{pv}</b> &bull; Unique Visitors: <b>{pu}</b> &bull; Today: <b>{td}</b> &bull; Total Portal: <b>{tv}</b>',
+          vis_loc: 'Device Visits: <b>{lv}</b> sessions &bull; Local Mode',
           role_smp: 'Middle to High School Track (Lite v2)',
           role_kuliah: 'High School to University Track (Lite v2)',
           role_karir: 'General &amp; Career Reflection Edition (Lite v2)',
@@ -3575,6 +3583,31 @@
         if (bDk) bDk.addEventListener('click', function () { setDarkMode(!state.darkMode); });
       }
 
+      function renderVisitBarHtml(){
+        var v=state.visitStats;if(!v)return '';
+        return '<div class="visit-bar no-print" id="visit-counter-bar">&#128065; '+(v.scope==='global'?t('vis_stat',{pv:v.pv,pu:v.pu,td:v.td,tv:v.tv}):t('vis_loc',{lv:v.lv}))+'</div>';
+      }
+      function initVisitCounter(){
+        if(typeof window==='undefined'||typeof location==='undefined')return;
+        var pid=PROFILE_CONFIG.profile_id||'lite',vid='',newT=0,newP=0,lv=1,hit=1,rf='';
+        try{
+          vid=localStorage.getItem('edutalent_vid_v1')||'';
+          if(!vid){vid='v'+Date.now().toString(36)+Math.random().toString(36).slice(2,7);localStorage.setItem('edutalent_vid_v1',vid);newT=1;}
+          var vp='edutalent_vp_'+pid,lk='edutalent_lv_'+pid,sk='edutalent_vs_'+pid;
+          if(!localStorage.getItem(vp)){localStorage.setItem(vp,'1');newP=1;}
+          lv=parseInt(localStorage.getItem(lk)||'0',10)||0;
+          if(!sessionStorage.getItem(sk)){lv++;localStorage.setItem(lk,String(lv));sessionStorage.setItem(sk,'1');}else{hit=0;if(lv<1)lv=1;}
+        }catch(e){}
+        state.visitStats={scope:'local',lv:lv};renderFooter();
+        var ourl=PROFILE_CONFIG.integrations&&PROFILE_CONFIG.integrations.owner_telemetry_url;
+        var isOn=location.protocol==='https:'&&location.hostname.indexOf('.')!==-1;
+        if(!ourl||typeof fetch!=='function'||(typeof navigator!=='undefined'&&navigator.onLine===false))return;
+        try{if(document.referrer)rf=new URL(document.referrer).hostname||'';}catch(e){}
+        fetch(ourl+'?action=visit&page='+encodeURIComponent(pid)+'&mode='+(isOn&&hit?'hit':'read')+'&vid='+encodeURIComponent(vid)+'&new_p='+newP+'&new_t='+newT+'&lang='+encodeURIComponent(state.lang)+'&ref='+encodeURIComponent(rf))
+          .then(function(r){return r.json();})
+          .then(function(d){if(d&&d.status==='ok'&&typeof d.page_views==='number'){state.visitStats={scope:'global',pv:d.page_views,pu:d.page_unique||0,td:d.today_views||0,tv:d.total_views||0};renderFooter();}})
+          .catch(function(){});
+      }
       function renderFooter() {
         var dev = (PROFILE_CONFIG.branding && PROFILE_CONFIG.branding.developer) || {};
         var school = (PROFILE_CONFIG.branding && PROFILE_CONFIG.branding.school) || {};
@@ -3585,6 +3618,7 @@
 
         document.getElementById('app-footer').innerHTML =
           '<footer class="footer">' +
+            renderVisitBarHtml() +
             '<div>' + t('footer_disclaimer') + '</div>' +
             '<div style="margin-top:6px;">&copy; ' + escHtml(dev.year || '2026') + ' <strong>' + escHtml(getDevName()) + '</strong> &mdash; ' + escHtml(LOCKED_DEVELOPER_CITY) + ' (' + escHtml(getDevTagline()) + ')' +
             (partners.length ? ' | ' + t('mitra_lbl') + ': ' + escHtml(partners.join(' & ')) : '') +
@@ -4994,6 +5028,7 @@
 
         flushPendingSync();
         render();
+        initVisitCounter();
       }
     }(typeof globalThis !== 'undefined' ? globalThis : window));
   </script>
