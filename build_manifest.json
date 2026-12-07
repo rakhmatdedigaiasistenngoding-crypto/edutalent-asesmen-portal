@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-07T03:28:53.486400+00:00",
+  "built_at": "2026-12-07T03:50:08.362428+00:00",
   "engine_version": "v11.1.0",
   "ssot_version": "v12.0.0",
   "builds": [
@@ -57,8 +57,8 @@
       "profile_file": "teknokrat_kuliah.json",
       "output_file": "edutalent_lite_teknokrat.html",
       "target_pathway_type": "sma_to_kuliah",
-      "bytes": 1042893,
-      "sha256": "577a5a30e5bd6fe4862c35378342b78106f4aff4f2eeb7bb5717c22a82480f14",
+      "bytes": 1046347,
+      "sha256": "6b180466336d789a23cdec7e858e2092c2d560a2362ba30f42d8251f9b37969a",
       "campus_branding": true,
       "school_branding": false,
       "gsheet_enabled": false
@@ -80,8 +80,8 @@
       "profile_id": "lite_studio_generator",
       "profile_file": "studio_template.html",
       "output_file": "edutalent_lite_studio.html",
-      "bytes": 1032304,
-      "sha256": "f5122fcbe07a27d2cea45412c028cb75c58243d7d3de20232fb48aa6c20cbe07",
+      "bytes": 1036037,
+      "sha256": "11a1129a1fa598574d92c13f48c691dd7c3fd56ffed726346f6a221bd939f112",
       "campus_branding": true,
       "school_branding": true
     },
@@ -110,8 +110,8 @@
       "profile_id": "portal_index",
       "profile_file": "portal_index_template.html",
       "output_file": "index.html",
-      "bytes": 16358,
-      "sha256": "287f1053617490139eb8cce68b81be0bacc3478774fd2951ecb7d273b3e1ae9f",
+      "bytes": 16346,
+      "sha256": "185acb7aa3f79d7c0d69714dceb85bd98d386d6519607765d1f36e2d46e02674",
       "campus_branding": true,
       "school_branding": true
     }
