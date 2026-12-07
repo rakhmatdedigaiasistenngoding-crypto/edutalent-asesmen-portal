@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-07T01:20:57.863883+00:00",
+  "built_at": "2026-12-07T03:28:53.486400+00:00",
   "engine_version": "v11.1.0",
   "ssot_version": "v12.0.0",
   "builds": [
@@ -9,8 +9,8 @@
       "profile_file": "kemitraan_uti_smk_budikarya.json",
       "output_file": "edutalent_lite_smk_budikarya.html",
       "target_pathway_type": "smp_to_smasmk",
-      "bytes": 884979,
-      "sha256": "560b9ed2dd070a9b6bb511f178ea3c9380f96153e81697a31dee93fa18f1ef58",
+      "bytes": 887235,
+      "sha256": "44ac2b40628b683720a524cbf0898ea3f82bd15d02f04dd9d6e8eac79271eff6",
       "campus_branding": true,
       "school_branding": true,
       "gsheet_enabled": false
@@ -21,8 +21,8 @@
       "profile_file": "semua_jenjang_polos.json",
       "output_file": "edutalent_lite_semua_jenjang.html",
       "target_pathway_type": "semua_jenjang",
-      "bytes": 691285,
-      "sha256": "2c999da94db36f519944cf94e8d4fe33cb2f7e833f9ec804f799af3a015ded51",
+      "bytes": 693541,
+      "sha256": "8dc916a3157cd0f2ded69889e5e376aced82a687dcfabe435e7df75249a50b56",
       "campus_branding": false,
       "school_branding": false,
       "gsheet_enabled": false
@@ -33,8 +33,8 @@
       "profile_file": "sma_ke_kuliah_polos.json",
       "output_file": "edutalent_lite_kuliah.html",
       "target_pathway_type": "sma_to_kuliah",
-      "bytes": 691316,
-      "sha256": "4329a6903fedfada493cac7b25222cbd188051f63e215cf90e68712081c88fff",
+      "bytes": 693572,
+      "sha256": "3a03a089c995fb8b2ccb884c761491e6014303d9cb77e2b334899117db6c9aa3",
       "campus_branding": false,
       "school_branding": false,
       "gsheet_enabled": false
@@ -45,8 +45,8 @@
       "profile_file": "smp_smasmk_polos.json",
       "output_file": "edutalent_lite_smp.html",
       "target_pathway_type": "smp_to_smasmk",
-      "bytes": 691316,
-      "sha256": "3c37feb8364653bde6fd69547c0d31f2a8ebe0e8751e6a8db3cfe83636f4379f",
+      "bytes": 693572,
+      "sha256": "8c8c9b11488e7e15410cc30433d222b306d9d1a7c3ced6f28f8a82622a95e363",
       "campus_branding": false,
       "school_branding": false,
       "gsheet_enabled": false
@@ -57,8 +57,8 @@
       "profile_file": "teknokrat_kuliah.json",
       "output_file": "edutalent_lite_teknokrat.html",
       "target_pathway_type": "sma_to_kuliah",
-      "bytes": 1039937,
-      "sha256": "5dc8781f837be25e4b4ef974ba555711cf8c74aeff741e751adf83193dfa9d8c",
+      "bytes": 1042893,
+      "sha256": "577a5a30e5bd6fe4862c35378342b78106f4aff4f2eeb7bb5717c22a82480f14",
       "campus_branding": true,
       "school_branding": false,
       "gsheet_enabled": false
@@ -69,8 +69,8 @@
       "profile_file": "umum_karir_polos.json",
       "output_file": "edutalent_lite_umum_karir.html",
       "target_pathway_type": "umum_karir",
-      "bytes": 691343,
-      "sha256": "808b0c8d3ea64c4673fae83e5eb316e40ad1ca0bf0ce32f6a69cba90fb5197f9",
+      "bytes": 693599,
+      "sha256": "7475e1bd8c69c89eb78c0f22c70f61800924b24abf8a692c2b4732467c1f09b4",
       "campus_branding": false,
       "school_branding": false,
       "gsheet_enabled": false
@@ -80,8 +80,8 @@
       "profile_id": "lite_studio_generator",
       "profile_file": "studio_template.html",
       "output_file": "edutalent_lite_studio.html",
-      "bytes": 1029305,
-      "sha256": "9ac39aa3e98992e1a24467c2d5e55ffabe52ee7610d5a8f19ce36b27029f69df",
+      "bytes": 1032304,
+      "sha256": "f5122fcbe07a27d2cea45412c028cb75c58243d7d3de20232fb48aa6c20cbe07",
       "campus_branding": true,
       "school_branding": true
     },
@@ -110,8 +110,8 @@
       "profile_id": "portal_index",
       "profile_file": "portal_index_template.html",
       "output_file": "index.html",
-      "bytes": 16467,
-      "sha256": "3091ed50ad45362a99d73665bacc533e79447edc7cdbd22fdd3b912433b6a476",
+      "bytes": 16358,
+      "sha256": "287f1053617490139eb8cce68b81be0bacc3478774fd2951ecb7d273b3e1ae9f",
       "campus_branding": true,
       "school_branding": true
     }

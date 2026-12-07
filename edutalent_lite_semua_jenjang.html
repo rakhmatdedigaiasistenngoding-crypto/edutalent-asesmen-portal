@@ -1188,6 +1188,20 @@
       color: #065f46;
     }
     .sc-wa-chip:hover { background: #d1fae5; }
+    .sc-soc-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-size: 11.5px;
+      font-weight: 700;
+      text-decoration: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--c-primary);
+    }
+    .sc-soc-chip:hover { border-color: var(--c-primary); background: var(--surface-soft); }
     .sc-parent-box {
       margin-top: 12px;
       padding: 11px 14px;
@@ -1250,6 +1264,8 @@
       color: #a7f3d0;
     }
     body.dark-mode .sc-wa-chip:hover { background: #065f46; }
+    body.dark-mode .sc-soc-chip { background: #1e293b; border-color: #475569; color: #e2e8f0; }
+    body.dark-mode .sc-soc-chip:hover { border-color: #94a3b8; }
     body.dark-mode .sc-parent-box {
       background: #0f172a;
       border-color: #1e40af;
@@ -2289,6 +2305,7 @@
           sc_consult_fac_btn: 'Tanya Admin {fac} via WhatsApp &#8599;',
           sc_consult_beasiswa_btn: 'Tanya Beasiswa KIP/Yayasan &#8599;',
           sc_cp_title: 'Narahubung Resmi (Klik untuk Chat WhatsApp)',
+          sc_soc_title: 'Media Sosial Resmi',
           sc_parent_title: 'Informasi Penting untuk Orang Tua &amp; Wali',
           sc_vision: 'Visi &amp; Misi Kampus',
           sc_usp: 'Keunggulan Utama untuk Masa Depan Anda',
@@ -2452,6 +2469,7 @@
           sc_consult_fac_btn: 'Chat {fac} Advisor on WhatsApp &#8599;',
           sc_consult_beasiswa_btn: 'Ask About Scholarships &#8599;',
           sc_cp_title: 'Official Contact Persons (Click to Chat on WhatsApp)',
+          sc_soc_title: 'Official Social Media',
           sc_parent_title: 'Key Assurance for Parents &amp; Guardians',
           sc_vision: 'Campus Vision &amp; Mission',
           sc_usp: 'Key Advantages for Your Future',
@@ -3618,6 +3636,15 @@
         var facWaMap = contacts.faculty_wa || {};
         var beaWaObj = contacts.beasiswa_wa || null;
         var primarySpmbWa = spmbWaList.length ? spmbWaList[0].wa : ((contacts.whatsapp_general && contacts.whatsapp_general[0]) || '');
+        var socials = Array.isArray(idt.social_media) ? idt.social_media : [];
+        var primarySocials = socials.filter(function (s) { return s && s.url && s.primary; });
+        var inlineSocialHtml = (primarySocials.length ? primarySocials : socials.slice(0, 4)).map(function (s) {
+          return '<a class="sc-soc-chip" href="' + escHtml(s.url) + '" target="_blank" rel="noopener noreferrer">' + escHtml(s.platform) + ' &#8599;</a>';
+        }).join('');
+        var fullSocialHtml = socials.filter(function (s) { return s && s.url; }).map(function (s) {
+          var lbl = s.handle && s.handle.charAt(0) === '@' ? (s.platform + ' (' + s.handle + ')') : s.platform;
+          return '<a class="sc-soc-chip" href="' + escHtml(s.url) + '" target="_blank" rel="noopener noreferrer">' + escHtml(lbl) + ' &#8599;</a>';
+        }).join('');
 
         var rCodes = Array.isArray(topRiasecCodes) ? topRiasecCodes.filter(Boolean) : [];
         var riasecBannerHtml = '';
@@ -3668,6 +3695,7 @@
                     (facWaHref ? '<a class="sc-wa-btn" href="' + escHtml(facWaHref) + '" target="_blank" rel="noopener noreferrer">' + t('sc_consult_fac_btn', { fac: escHtml(topFacCode) }) + '</a>' : '') +
                     (spmbWaHref ? '<a class="sc-wa-btn alt" href="' + escHtml(spmbWaHref) + '" target="_blank" rel="noopener noreferrer">' + t('sc_consult_wa_btn') + '</a>' : '') +
                     (beaWaHref ? '<a class="sc-wa-btn alt" href="' + escHtml(beaWaHref) + '" target="_blank" rel="noopener noreferrer">' + t('sc_consult_beasiswa_btn') + '</a>' : '') +
+                    inlineSocialHtml +
                   '</div>' +
                 '</div>'
               : '') +
@@ -3708,6 +3736,7 @@
               (urls.akreditasi ? '<div style="margin-top:8px;"><a class="sc-link" href="' + escHtml(urls.akreditasi) + '" target="_blank" rel="noopener noreferrer">' + t('sc_dir_akreditasi') + '</a></div>' : '') +
             '</div>' +
           '</div>' +
+          (fullSocialHtml ? ('<div class="sc-list-item" style="margin-top:10px;"><strong style="color:var(--c-primary); display:block; margin-bottom:6px;">' + t('sc_soc_title') + '</strong><div class="sc-wa-row">' + fullSocialHtml + '</div></div>') : '') +
         '</div>';
 
         var prodiPanel = '<div class="sc-panel" data-sc-panel="prodi">' +
@@ -3817,6 +3846,7 @@
               (idt.address ? '<div style="margin-top:6px; font-size:11px; color:var(--text-muted);">' + escHtml(idt.address) + '</div>' : '') +
             '</div>' +
           '</div>' +
+          (fullSocialHtml ? ('<div class="sc-list-item" style="margin-top:10px;"><strong style="color:var(--c-primary); display:block; margin-bottom:6px;">' + t('sc_soc_title') + '</strong><div class="sc-wa-row">' + fullSocialHtml + '</div></div>') : '') +
         '</div>';
 
         var spmbPanel = '<div class="sc-panel" data-sc-panel="spmb">' +
@@ -3847,10 +3877,13 @@
           '</div>' +
         '</div>';
 
-        var softFooterHtml = (!rCodes.length && cm.menu_soft_nudge && primarySpmbWa)
+        var softFooterHtml = (!rCodes.length && cm.menu_soft_nudge && (primarySpmbWa || inlineSocialHtml))
           ? ('<div class="sc-soft-footer">' +
               '<span>' + escHtml(cm.menu_soft_nudge) + '</span>' +
-              '<a class="sc-wa-btn alt" href="' + escHtml(buildWaLink(primarySpmbWa, defaultMenuWaMsg)) + '" target="_blank" rel="noopener noreferrer">' + t('sc_consult_wa_btn') + '</a>' +
+              '<div class="sc-wa-row">' +
+                (primarySpmbWa ? '<a class="sc-wa-btn alt" href="' + escHtml(buildWaLink(primarySpmbWa, defaultMenuWaMsg)) + '" target="_blank" rel="noopener noreferrer">' + t('sc_consult_wa_btn') + '</a>' : '') +
+                inlineSocialHtml +
+              '</div>' +
             '</div>')
           : '';
 

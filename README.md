@@ -13,7 +13,7 @@ Portal live demo resmi SPK Asesmen Karakter, Minat, & Jalur Pendidikan Nasional 
 - **Dashboard Sekolah & Guru BK (Rekap Sesi & Excel):** https://rakhmatdedigaiasistenngoding-crypto.github.io/edutalent-asesmen-portal/school_dashboard.html
 - **Panel Owner & Audit Eviden (Kunci Admin Runtime):** https://rakhmatdedigaiasistenngoding-crypto.github.io/edutalent-asesmen-portal/owner_dashboard.html
 
-**Engine:** `v11.1.0` | **SSoT:** `v12.0.0` | **Pembaruan Terakhir:** `2026-12-07 08:21 WIB`
+**Engine:** `v11.1.0` | **SSoT:** `v12.0.0` | **Pembaruan Terakhir:** `2026-12-07 10:29 WIB`
 
 > Dikembangkan oleh **Rakhmat Dedi Gunawan & Team** — **Bandar Lampung**.
 > Mengacu pada **UU PLP No. 23/2022** & **UU PDP No. 27/2022 Pasal 10** (*Human-in-the-Loop*).
