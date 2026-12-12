@@ -1,0 +1,23 @@
+[
+  {
+    "bidang": "Pendidikan",
+    "profesi": "Guru",
+    "deskripsi": "Mendidik, membimbing, dan mengembangkan peserta didik.",
+    "aktivitas_utama": [
+      "menjelaskan materi",
+      "berinteraksi dengan siswa"
+    ],
+    "core_trait": {
+      "empati": 0.9,
+      "komunikasi": 0.9
+    },
+    "adaptive_skill": [
+      "LMS",
+      "AI pendidikan"
+    ],
+    "meta": {
+      "version": "2026.1",
+      "last_update": "2026-04"
+    }
+  }
+]

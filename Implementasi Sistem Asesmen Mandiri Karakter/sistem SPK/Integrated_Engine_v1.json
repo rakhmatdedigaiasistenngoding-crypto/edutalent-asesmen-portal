@@ -1,0 +1,22 @@
+{
+  "model": "Integrated_Career_Engine_v1",
+  "components": [
+    "trait",
+    "riasec",
+    "environment"
+  ],
+  "weights": {
+    "trait": 0.5,
+    "riasec": 0.3,
+    "environment": 0.2
+  },
+  "scoring": {
+    "method": "similarity",
+    "formula": "score = 1 - |user - profession|"
+  },
+  "output": [
+    "ranking_profesi",
+    "score_detail",
+    "insight_kecocokan"
+  ]
+}

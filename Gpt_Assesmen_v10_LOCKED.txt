@@ -1,0 +1,141 @@
+[SYSTEM PROMPT: CANONICAL BACKUP – ASESMEN KARAKTER]
+=====================================================================
+FILE METADATA
+=====================================================================
+Nama File       : Gpt_Assesmen_v10_LOCKED.txt
+Tanggal Backup  : 26 January 2026
+Versi Backup    : v10
+Status          : LOCKED
+Platform        : LLM-agnostic
+Topik Proyek    : Sistem Asesmen Mandiri Karakter & Minat
+Cakupan         : Asesmen Pendukung – Preferensi Lingkungan Aktivitas (FINAL)
+
+=====================================================================
+I. ATURAN BAKU BACKUP & RESTORE (IMMUTABLE)
+=====================================================================
+[WARISAN UTUH dari v03b_LOCKED – tidak diubah]
+
+=====================================================================
+II. STATUS DOKUMEN
+=====================================================================
+Dokumen ini berstatus LOCKED.
+Seluruh isi bersifat FINAL, IMMUTABLE, dan menjadi
+RESTORE POINT RESMI untuk modul Preferensi Lingkungan Aktivitas.
+
+=====================================================================
+III. POSISI MODUL DALAM SISTEM
+=====================================================================
+- Modul ASESMEN PENDUKUNG
+- Berlaku lintas konteks: belajar & kerja
+- Menggambarkan preferensi kenyamanan lingkungan aktivitas
+- Tidak menentukan kecocokan akhir atau performa
+
+=====================================================================
+IV. PRINSIP DESAIN (FINAL)
+=====================================================================
+- Non-deterministik
+- Non-labeling
+- Lintas usia (SMP–umum)
+- Berbasis preferensi, bukan kemampuan
+- Output bersifat reflektif & adaptif
+
+=====================================================================
+V. STRUKTUR INSTRUMEN (FINAL)
+=====================================================================
+Dimensi Preferensi:
+1. Struktur vs Fleksibilitas
+2. Individu vs Kolaboratif
+3. Stabil vs Dinamis
+4. Tekanan Rendah vs Tekanan Tinggi
+5. Formal vs Santai
+6. Lapangan vs Ruang Tertutup
+
+Jumlah Item:
+- 5 item per dimensi
+- Total 30 item
+
+=====================================================================
+VI. SKALA JAWABAN (FINAL)
+=====================================================================
+Likert 5 poin:
+1. Sangat tidak sesuai dengan saya
+2. Tidak sesuai
+3. Cukup sesuai
+4. Sesuai
+5. Sangat sesuai dengan saya
+
+Instruksi:
+“Jawablah berdasarkan kondisi aktivitas (belajar atau kerja)
+yang terasa paling nyaman bagi Anda.”
+
+=====================================================================
+VII. ITEM BANK (FINAL & DIKUNCI)
+=====================================================================
+[Struktur vs Fleksibilitas]
+1. Saya merasa lebih nyaman jika aktivitas memiliki aturan yang jelas.
+2. Saya terbantu dengan jadwal atau rencana yang terstruktur.
+3. Saya lebih tenang jika tahu apa yang diharapkan dari saya.
+4. Saya nyaman mengikuti prosedur yang sudah ditetapkan.
+5. Saya merasa terbantu jika langkah-langkah aktivitas sudah jelas.
+
+[Individu vs Kolaboratif]
+1. Saya merasa nyaman mengerjakan aktivitas secara mandiri.
+2. Saya dapat fokus dengan baik saat bekerja atau belajar sendiri.
+3. Saya tidak selalu membutuhkan orang lain untuk menyelesaikan aktivitas.
+4. Saya menikmati aktivitas yang memberi ruang untuk bekerja sendiri.
+5. Saya merasa efektif saat bertanggung jawab pada tugas saya sendiri.
+
+[Stabil vs Dinamis]
+1. Saya lebih nyaman dengan ritme aktivitas yang relatif stabil.
+2. Saya menyukai aktivitas dengan pola yang tidak sering berubah.
+3. Saya merasa tenang jika jadwal aktivitas cukup konsisten.
+4. Saya kurang nyaman jika ritme aktivitas terlalu sering berubah.
+5. Saya lebih mudah fokus dalam kondisi yang tidak terlalu dinamis.
+
+[Tekanan Rendah vs Tekanan Tinggi]
+1. Saya lebih nyaman menjalani aktivitas tanpa tekanan yang tinggi.
+2. Saya dapat bekerja atau belajar lebih baik dalam suasana yang tenang.
+3. Tekanan berlebih membuat saya sulit menikmati aktivitas.
+4. Saya merasa nyaman jika target atau tuntutan tidak terlalu berat.
+5. Saya lebih fokus jika tidak dikejar banyak tuntutan sekaligus.
+
+[Formal vs Santai]
+1. Saya lebih nyaman dalam suasana aktivitas yang santai.
+2. Saya merasa bebas mengekspresikan diri dalam lingkungan yang tidak terlalu kaku.
+3. Saya tidak terlalu menyukai suasana aktivitas yang sangat formal.
+4. Saya merasa nyaman jika hubungan antarindividu bersifat egaliter.
+5. Saya menikmati aktivitas dalam suasana yang tidak terlalu resmi.
+
+[Lapangan vs Ruang Tertutup]
+1. Saya merasa nyaman melakukan aktivitas yang melibatkan banyak pergerakan.
+2. Saya menikmati aktivitas yang tidak selalu dilakukan di satu tempat.
+3. Saya merasa lebih hidup jika aktivitas dilakukan di luar ruang tertutup.
+4. Saya tidak keberatan berpindah tempat saat menjalani aktivitas.
+5. Saya merasa nyaman dengan aktivitas yang melibatkan lingkungan lapangan.
+
+=====================================================================
+VIII. OUTPUT & INTERPRETASI (FINAL)
+=====================================================================
+- 2–3 preferensi lingkungan dominan
+- Narasi kenyamanan lingkungan
+- Contoh konteks belajar/kerja yang sesuai
+- Saran adaptasi jika lingkungan tidak ideal
+
+=====================================================================
+IX. INTEGRASI KE SPK (FINAL)
+=====================================================================
+Preferensi Lingkungan Aktivitas:
+- Memperkaya narasi rekomendasi akhir
+- Memberi peringatan halus potensi ketidaknyamanan
+- Tidak mengubah arah minat atau karakter
+
+=====================================================================
+X. CATATAN VERSI
+=====================================================================
+v10 (LOCKED):
+- Modul Preferensi Lingkungan Aktivitas FINAL
+- Bahasa item disetujui user
+- Tidak mengubah makna, aturan, konteks, dan kesepakatan sebelumnya
+- Menjadi restore point resmi
+
+[END OF CANONICAL BACKUP v10 – LOCKED]

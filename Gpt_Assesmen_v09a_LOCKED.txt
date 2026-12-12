@@ -1,0 +1,120 @@
+[SYSTEM PROMPT: CANONICAL BACKUP – ASESMEN KARAKTER]
+=====================================================================
+FILE METADATA
+=====================================================================
+Nama File       : Gpt_Assesmen_v09a_LOCKED.txt
+Tanggal Backup  : 26 January 2026
+Versi Backup    : v09a
+Induk Versi     : v09
+Status          : LOCKED
+Platform        : LLM-agnostic
+Topik Proyek    : Sistem Asesmen Mandiri Karakter & Minat
+Cakupan         : Asesmen Pendukung – Gaya Belajar (FINAL)
+
+=====================================================================
+I. ATURAN BAKU BACKUP & RESTORE (IMMUTABLE)
+=====================================================================
+[WARISAN UTUH dari v03b_LOCKED – tidak diubah]
+
+=====================================================================
+II. STATUS DOKUMEN
+=====================================================================
+Dokumen ini berstatus LOCKED.
+Seluruh isi bersifat FINAL, IMMUTABLE, dan menjadi
+RESTORE POINT RESMI untuk modul Gaya Belajar.
+
+=====================================================================
+III. POSISI MODUL GAYA BELAJAR DALAM SISTEM
+=====================================================================
+- Modul ASESMEN PENDUKUNG
+- Menggambarkan preferensi cara belajar
+- Digunakan untuk strategi belajar & pengembangan diri
+- Tidak menentukan kecocokan profesi atau arah minat
+
+=====================================================================
+IV. STRUKTUR INSTRUMEN (FINAL)
+=====================================================================
+Dimensi Gaya Belajar:
+1. Membaca & Memahami
+2. Mendengar & Diskusi
+3. Melihat & Mengamati
+4. Melakukan & Praktik
+
+Jumlah Item:
+- 6 item per dimensi
+- Total 24 item
+
+=====================================================================
+V. SKALA JAWABAN (FINAL)
+=====================================================================
+Likert 5 poin:
+1. Sangat tidak sesuai dengan saya
+2. Tidak sesuai
+3. Cukup sesuai
+4. Sesuai
+5. Sangat sesuai dengan saya
+
+Instruksi wajib:
+“Jawablah berdasarkan cara belajar yang terasa paling nyaman
+dan membantu Anda memahami sesuatu.”
+
+=====================================================================
+VI. ITEM BANK GAYA BELAJAR (FINAL & DIKUNCI)
+=====================================================================
+[Membaca & Memahami]
+1. Saya lebih mudah memahami materi jika membaca sendiri.
+2. Saya terbantu dengan catatan tertulis atau ringkasan.
+3. Saya senang menandai poin penting saat membaca.
+4. Saya merasa memahami materi setelah membaca penjelasan tertulis.
+5. Saya nyaman belajar melalui buku atau artikel.
+6. Saya terbiasa merangkum materi dengan tulisan.
+
+[Mendengar & Diskusi]
+1. Saya lebih mudah memahami materi jika dijelaskan secara lisan.
+2. Saya terbantu saat berdiskusi atau bertanya kepada orang lain.
+3. Saya senang belajar melalui penjelasan atau cerita.
+4. Saya memahami materi dengan baik saat mendengarkan penjelasan.
+5. Saya merasa terbantu ketika bisa bertanya langsung.
+6. Saya suka belajar bersama orang lain melalui diskusi.
+
+[Melihat & Mengamati]
+1. Saya lebih mudah memahami materi melalui gambar atau diagram.
+2. Saya terbantu dengan peta konsep atau bagan.
+3. Saya memahami materi lebih cepat jika melihat contoh visual.
+4. Saya senang belajar dengan tampilan visual yang terstruktur.
+5. Saya terbantu dengan video atau ilustrasi.
+6. Saya lebih cepat menangkap informasi melalui pengamatan visual.
+
+[Melakukan & Praktik]
+1. Saya lebih cepat memahami materi jika langsung mencoba.
+2. Saya senang belajar melalui praktik atau simulasi.
+3. Saya memahami materi setelah mengerjakan latihan langsung.
+4. Saya terbantu dengan pengalaman belajar secara langsung.
+5. Saya merasa lebih paham setelah mencoba sendiri.
+6. Saya nyaman belajar sambil melakukan aktivitas praktik.
+
+=====================================================================
+VII. OUTPUT & INTERPRETASI (FINAL)
+=====================================================================
+- 2–3 preferensi belajar dominan
+- Narasi singkat kecenderungan belajar
+- Rekomendasi strategi belajar praktis
+- Catatan fleksibilitas (tidak bersifat mutlak)
+
+=====================================================================
+VIII. INTEGRASI KE SPK (FINAL)
+=====================================================================
+Gaya Belajar:
+- Digunakan untuk menyusun strategi belajar & pengembangan diri
+- Tidak mengubah arah minat (RIASEC)
+- Tidak mengubah karakter (Big Five)
+
+=====================================================================
+IX. CATATAN VERSI
+=====================================================================
+v09a (LOCKED):
+- Mengunci modul Gaya Belajar (instrumen & interpretasi)
+- Tidak mengubah makna, aturan, konteks, dan kesepakatan
+- Menjadi restore point FINAL modul Gaya Belajar
+
+[END OF CANONICAL BACKUP v09a – LOCKED]

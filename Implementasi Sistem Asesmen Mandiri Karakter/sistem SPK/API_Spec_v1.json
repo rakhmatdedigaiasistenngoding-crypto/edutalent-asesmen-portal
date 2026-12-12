@@ -1,0 +1,30 @@
+{
+  "endpoints": [
+    {
+      "endpoint": "/assess",
+      "method": "POST",
+      "input": [
+        "trait",
+        "riasec",
+        "environment"
+      ],
+      "output": [
+        "ranking",
+        "score",
+        "insight"
+      ]
+    },
+    {
+      "endpoint": "/feedback",
+      "method": "POST",
+      "input": [
+        "user_id",
+        "rating",
+        "match"
+      ],
+      "output": [
+        "status"
+      ]
+    }
+  ]
+}

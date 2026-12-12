@@ -1,0 +1,88 @@
+Gpt_Assesmen_ProfessionEngine_v01_LOCKED Status: LOCKED Tanggal: 2026
+Cakupan: Pilot Domain Kesehatan (10 Profesi)
+
+==================================================== I. TUJUAN LAYER
+PROFESSION ENGINE ====================================================
+
+Layer ini berfungsi sebagai penghubung antara: - CORE ENGINE (SPK
+Hybrid) - Kamus Profesi (Inventaris Aktivitas)
+
+Profession Engine tidak menghitung skor psikologis. Layer ini hanya
+melakukan: - Mapping Domain → Profesi - Mapping Profesi → Indikator
+Kondisi (I1–I15) - Penentuan Critical & Informative Indicators -
+Penyediaan Context Options (informatif) - Penyediaan Career Extensions
+(informatif)
+
+==================================================== II. ATURAN UMUM
+PROFESSION ENGINE ====================================================
+
+1.  Setiap profesi memiliki 1 primary_domain.
+2.  Maksimal 2 critical indicators.
+3.  Total pengaruh kondisi mengikuti CORE_v05_LOCKED:
+    -   Maksimal downgrade 1 tingkat
+    -   Maksimal pengaruh 15%
+4.  Context options bersifat informatif (tidak memengaruhi skor).
+5.  Career extensions bersifat informatif.
+6.  Tidak diperbolehkan menambah indikator baru di luar I1–I15 tanpa
+    membuka CORE.
+
+==================================================== III. DOMAIN:
+KESEHATAN (PILOT – FINAL LOCKED)
+====================================================
+
+1.  Dokter Umum Critical: I6, I15 Informative: I7, I10, I11, I14
+
+2.  Dokter Spesialis (Generic, Expandable) Critical: I14, I6
+    Informative: I15, I7, I11, I10
+
+3.  Dokter Gigi (Expandable) Critical: I14, I7 Informative: I6, I11,
+    I10, I3
+
+4.  Perawat (Expandable) Critical: I7, I15 Informative: I6, I3, I9, I11,
+    I10, I14
+
+5.  Bidan (Expandable) Critical: I7, I6 Informative: I15, I3, I9, I11,
+    I10, I14
+
+6.  Apoteker (Expandable) Critical: I14 Informative: I7, I11, I3, I9,
+    I10, I15
+
+7.  Analis Laboratorium Medik (ATLM) Critical: I14, I9 Informative: I6,
+    I3, I10, I11
+
+8.  Radiografer Critical: I14 Informative: I7, I10, I11, I15
+
+9.  Ahli Gizi Critical: I14 Informative: I7, I10, I11, I15, I3
+
+10. Psikolog Klinis Critical: I14, I7 Informative: I15, I10, I11
+
+==================================================== IV. CATATAN
+STRUKTURAL ====================================================
+
+-   Dokter Spesialis dan Dokter Gigi memiliki field
+    specialization_expandable.
+-   Context (ASN, Swasta, TNI/Polri, dll) bersifat informatif.
+-   Layer ini tidak mengubah, menambah, atau menghapus aturan dari
+    CORE_v05_LOCKED.
+-   Perubahan versi berikutnya WAJIB mempertahankan isi ini secara utuh
+    kecuali ada pembukaan versi resmi.
+
+==================================================== V. ATURAN RESTORE
+WAJIB ====================================================
+
+Saat file ini di-restore:
+
+1.  Wajib memastikan CORE_v05_LOCKED tersedia.
+2.  Wajib memastikan KamusProfesi_v03a_LOCKED tersedia.
+3.  Jika salah satu tidak tersedia, sistem harus meminta file tersebut
+    sebelum melanjutkan.
+4.  LLM lain yang melakukan restore wajib memuat seluruh isi file ini
+    tanpa ringkasan atau modifikasi.
+5.  Versi berikutnya harus menggabungkan isi v01_LOCKED ini secara utuh
+    jika tidak ada perubahan resmi.
+
+==================================================== STATUS
+====================================================
+
+ProfessionEngine Domain Kesehatan telah dikunci (LOCKED). Siap untuk
+ekspansi Domain berikutnya.

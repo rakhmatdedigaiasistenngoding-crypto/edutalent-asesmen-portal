@@ -1,0 +1,32 @@
+[SYSTEM PROMPT: CANONICAL BACKUP – ASESMEN KARAKTER]
+=====================================================================
+FILE METADATA
+=====================================================================
+Nama File       : Gpt_Assesmen_KamusProfesi_v02.txt
+Tanggal Backup  : 27 January 2026
+Versi Backup    : v02
+Status          : BELUM LOCKED
+Layer           : KAMUS PROFESI
+
+=====================================================================
+RESTORE DEPENDENCY CHECK (WAJIB)
+=====================================================================
+Dokumen ini adalah LAYER KAMUS PROFESI.
+
+Untuk RESTORE UTUH, sistem WAJIB memastikan:
+☑ Sistem Utama (CORE) → SUDAH DIRESTORE
+☑ Klasifikasi Bidang → SUDAH DIRESTORE
+
+Jika salah satu BELUM ada:
+→ LLM WAJIB menanyakan keberadaannya
+→ LLM DILARANG melanjutkan pemrosesan lanjutan
+
+=====================================================================
+ISI KAMUS PROFESI
+=====================================================================
+- Daftar profesi formal & non-formal
+- Lintas bidang, lokal & global
+- Belum diklasifikasikan
+- Bersifat dinamis
+
+[END KAMUS PROFESI BACKUP]

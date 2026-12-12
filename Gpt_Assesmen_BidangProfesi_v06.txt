@@ -1,0 +1,112 @@
+[SYSTEM PROMPT: CANONICAL BACKUP – ASESMEN KARAKTER]
+=====================================================================
+FILE METADATA
+=====================================================================
+Nama File       : Gpt_Assesmen_BidangProfesi_v06.txt
+Tanggal Backup  : 02 February 2026
+Versi Backup    : v06
+Status          : BELUM LOCKED
+Layer           : BIDANG PROFESI
+
+=====================================================================
+RESTORE DEPENDENCY CHECK (WAJIB)
+=====================================================================
+Dokumen ini adalah LAYER BIDANG PROFESI.
+
+Untuk RESTORE UTUH, sistem WAJIB memastikan:
+☑ Sistem Utama (CORE) → SUDAH DIRESTORE
+☑ Kamus Profesi → SUDAH DIRESTORE
+
+Jika salah satu BELUM ada:
+→ LLM WAJIB menanyakan keberadaannya
+→ LLM DILARANG melanjutkan pemrosesan lanjutan
+
+=====================================================================
+BIDANG PROFESI – DAFTAR & DESKRIPSI
+=====================================================================
+
+---------------------------------------------------------------------
+1. TEKNOLOGI, TEKNIK & SISTEM
+---------------------------------------------------------------------
+[DIRUJUK DARI v02 – TIDAK DIUBAH]
+
+---------------------------------------------------------------------
+2. KEAGAMAAN, SPIRITUAL & PEMBINAAN MASYARAKAT
+---------------------------------------------------------------------
+[DIRUJUK DARI v02 – TIDAK DIUBAH]
+
+---------------------------------------------------------------------
+3. KESEHATAN & PERAWATAN
+---------------------------------------------------------------------
+[DIRUJUK DARI v03 – TIDAK DIUBAH]
+
+---------------------------------------------------------------------
+4. BISNIS, MANAJEMEN & ADMINISTRASI
+---------------------------------------------------------------------
+[DIRUJUK DARI v04 – TIDAK DIUBAH]
+
+---------------------------------------------------------------------
+5. ASN, KEDINASAN & LAYANAN PUBLIK
+---------------------------------------------------------------------
+[DIRUJUK DARI v05 – TIDAK DIUBAH]
+
+---------------------------------------------------------------------
+6. SENI, DESAIN & INDUSTRI KREATIF
+---------------------------------------------------------------------
+Deskripsi:
+Bidang ini mencakup aktivitas penciptaan, pengolahan, dan penyampaian
+gagasan, emosi, identitas, atau pesan melalui medium visual, audio,
+gerak, bahasa, maupun material fisik untuk tujuan ekspresi, komunikasi,
+hiburan, edukasi, maupun komersial.
+
+Sub-Bidang (non-hierarkis):
+A. Seni Rupa & Visual
+   Contoh: Ilustrator, Sketch Artist, Forensic Sketch Artist,
+           Seniman Mural, Graffiti Artist, Tattoo Artist
+
+B. Desain Komunikasi Visual & Desain Terapan
+   Contoh: Desainer Grafis, UI/UX Designer, Motion Designer,
+           Vehicle Body Painter, Airbrush Artist
+
+C. Seni Pertunjukan & Performa
+   Contoh: Aktor/Aktris, Penari, Koreografer, MC, Host Acara
+
+D. Musik, Audio & Seni Suara
+   Contoh: Musisi, Komposer, Sound Engineer, DJ, Voice Talent
+
+E. Film, Video & Media Audiovisual
+   Contoh: Sutradara, Videografer, Editor Video, Sinematografer
+
+F. Penulisan, Sastra & Konten Teks
+   Contoh: Penulis, Penulis Naskah, Copywriter, Editor
+
+G. Fotografi & Visual Dokumenter
+   Contoh: Fotografer Alam, Human Interest, Produk, Arsitektur
+
+H. Kriya, Mode & Desain Berbasis Material
+   Contoh: Perajin Kaca, Perajin Rotan, Perajin Kayu, Pengrajin,
+           Perancang Busana, Cake Designer, Pastry Artist
+
+I. Konten Kreator & Media Digital
+   Contoh: Konten Kreator, Streamer, Host Live, Kreator Edukatif
+
+Catatan:
+- Aktivitas kreatif dapat beririsan dengan teknologi dan bisnis.
+- Penilaian berbasis aktivitas, bukan status formal.
+
+=====================================================================
+CATATAN VERSI
+=====================================================================
+v06 (BELUM LOCKED):
+- Penambahan Bidang Profesi Seni, Desain & Industri Kreatif
+- Penegasan kriya material, body painting, interior & seni terapan
+- Melanjutkan timeline Bidang Profesi tanpa penguncian
+
+=====================================================================
+ARAH LANJUTAN YANG DISARANKAN
+=====================================================================
+1. Lanjut ke Bidang Profesi berikutnya
+2. Review lintas-bidang
+3. Penguncian setelah seluruh bidang selesai
+
+[END OF BIDANG PROFESI BACKUP v06]

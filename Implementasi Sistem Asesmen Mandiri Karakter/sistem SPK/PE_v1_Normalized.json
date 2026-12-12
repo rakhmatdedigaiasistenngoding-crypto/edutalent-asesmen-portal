@@ -1,0 +1,134 @@
+[
+  {
+    "bidang": "Pendidikan",
+    "profesi": "Guru",
+    "core_trait": {
+      "empati": 0.9,
+      "komunikasi": 0.9,
+      "kepedulian_sosial": 0.85,
+      "kesabaran": 0.85
+    }
+  },
+  {
+    "bidang": "Teknologi & IT",
+    "profesi": "Software Engineer",
+    "core_trait": {
+      "logika": 0.95,
+      "problem_solving": 0.9,
+      "ketelitian": 0.85,
+      "disiplin": 0.8
+    }
+  },
+  {
+    "bidang": "Kesehatan",
+    "profesi": "Dokter",
+    "core_trait": {
+      "empati": 0.9,
+      "analitis": 0.9,
+      "ketahanan_stres": 0.9,
+      "tanggung_jawab": 0.95
+    }
+  },
+  {
+    "bidang": "Bisnis & Manajemen",
+    "profesi": "HR Specialist",
+    "core_trait": {
+      "empati": 0.85,
+      "komunikasi": 0.9,
+      "analisis_perilaku": 0.85,
+      "negosiasi": 0.8
+    }
+  },
+  {
+    "bidang": "Kreatif & Media",
+    "profesi": "Content Creator",
+    "core_trait": {
+      "kreativitas": 0.95,
+      "adaptabilitas": 0.9,
+      "komunikasi": 0.85,
+      "inisiatif": 0.85
+    }
+  },
+  {
+    "bidang": "Teknik & Industri",
+    "profesi": "Teknisi Industri",
+    "core_trait": {
+      "ketelitian": 0.9,
+      "problem_solving": 0.85,
+      "ketahanan_fisik": 0.85,
+      "disiplin": 0.9
+    }
+  },
+  {
+    "bidang": "Pendidikan",
+    "profesi": "Dosen",
+    "core_trait": {
+      "analitis": 0.9,
+      "komunikasi": 0.85,
+      "inisiatif": 0.8
+    }
+  },
+  {
+    "bidang": "Kesehatan",
+    "profesi": "Perawat",
+    "core_trait": {
+      "empati": 0.95,
+      "ketahanan_stres": 0.85,
+      "ketelitian": 0.85
+    }
+  },
+  {
+    "bidang": "Teknologi & IT",
+    "profesi": "Data Scientist",
+    "core_trait": {
+      "logika": 0.95,
+      "analitis": 0.95,
+      "ketelitian": 0.9
+    }
+  },
+  {
+    "bidang": "Bisnis & Manajemen",
+    "profesi": "Marketing Specialist",
+    "core_trait": {
+      "komunikasi": 0.9,
+      "kreativitas": 0.85,
+      "analitis": 0.8
+    }
+  },
+  {
+    "bidang": "Sosial & Humaniora",
+    "profesi": "Psikolog",
+    "core_trait": {
+      "empati": 0.95,
+      "analisis_perilaku": 0.9,
+      "komunikasi": 0.85
+    }
+  },
+  {
+    "bidang": "Kreatif & Media",
+    "profesi": "Graphic Designer",
+    "core_trait": {
+      "kreativitas": 0.95,
+      "visual": 0.9,
+      "ketelitian": 0.8
+    }
+  },
+  {
+    "bidang": "Teknik & Industri",
+    "profesi": "Engineer Sipil",
+    "core_trait": {
+      "logika": 0.9,
+      "ketelitian": 0.9,
+      "problem_solving": 0.85
+    }
+  },
+  {
+    "bidang": "Layanan & Operasional",
+    "profesi": "Customer Service",
+    "core_trait": {
+      "komunikasi": 0.9,
+      "empati": 0.85,
+      "kesabaran": 0.9
+    }
+  }
+]

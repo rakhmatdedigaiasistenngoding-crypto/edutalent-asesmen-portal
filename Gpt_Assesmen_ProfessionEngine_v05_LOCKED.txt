@@ -1,0 +1,132 @@
+Gpt_Assesmen_ProfessionEngine_v05_LOCKED Status: LOCKED Tanggal: 2026
+Cakupan: Domain Pendidikan
+
+==================================================== I. TUJUAN DOMAIN
+====================================================
+
+Domain Pendidikan mencakup profesi yang berorientasi pada: - Transfer
+pengetahuan - Pengembangan manusia - Desain sistem pembelajaran -
+Evaluasi kompetensi
+
+Domain ini dibedakan berdasarkan aktivitas inti, bukan jabatan
+struktural.
+
+==================================================== II. STRUKTUR
+PROFESI (FINAL LOCKED)
+====================================================
+
+1.  Guru PAUD / TK Critical:
+    -   I7 (Interaksi interpersonal intens & empatik)
+    -   I2 (Toleransi lingkungan dinamis & tidak terduga: bising, aktif,
+        chaos ringan)
+
+    Informative:
+    -   I14 (Perencanaan dasar)
+    -   I11 (Aktivitas fisik ringan)
+    -   I15 (Tanggung jawab keselamatan)
+
+------------------------------------------------------------------------
+
+2.  Guru SD Critical:
+    -   I7 (Interaksi interpersonal)
+    -   I14 (Perencanaan & struktur materi)
+
+    Informative:
+    -   I2 (Lingkungan dinamis ringan)
+    -   I15 (Tekanan akademik dasar)
+
+------------------------------------------------------------------------
+
+3.  Guru SMP / SMA Critical:
+    -   I7 (Interaksi interpersonal)
+    -   I14 (Struktur & analisis materi)
+
+    Informative:
+    -   I15 (Tekanan akademik)
+
+------------------------------------------------------------------------
+
+4.  Dosen Perguruan Tinggi Critical:
+    -   I14 (Analisis & struktur mendalam)
+    -   I7 (Interaksi akademik)
+
+    Informative:
+    -   I15 (Tekanan publikasi/akademik)
+    -   I11 (Statis lama)
+
+------------------------------------------------------------------------
+
+5.  Tutor / Pengajar Privat Critical:
+    -   I7 (Interaksi interpersonal)
+    -   I14 (Struktur materi)
+
+------------------------------------------------------------------------
+
+6.  Pelatih Pendidikan (Pelatihan metode mengajar, kurikulum,
+    peningkatan mutu pendidikan)
+
+    Critical:
+
+    -   I7 (Komunikasi & fasilitasi)
+    -   I14 (Perencanaan & desain pelatihan)
+
+------------------------------------------------------------------------
+
+7.  Pelatih (Coach) Critical:
+    -   I7 (Interaksi & motivasi)
+    -   I14 (Observasi & analisis performa)
+
+    Informative:
+    -   I12 (Mobilitas jika relevan)
+    -   I1 (Outdoor jika relevan)
+
+------------------------------------------------------------------------
+
+8.  Guru BK / Konselor Pendidikan Critical:
+    -   I7 (Komunikasi empatik)
+    -   I14 (Analisis kondisi siswa)
+
+------------------------------------------------------------------------
+
+9.  Perancang Pembelajaran (Instructional Designer) Critical:
+    -   I14 (Analisis & desain sistem pembelajaran)
+
+    Informative:
+    -   I7 (Koordinasi profesional)
+    -   I15 (Deadline proyek)
+
+------------------------------------------------------------------------
+
+10. Asesor Kompetensi Critical:
+    -   I14 (Analisis objektif)
+    -   I7 (Interaksi evaluatif)
+
+==================================================== III. CATATAN
+STRUKTURAL ====================================================
+
+-   Content Creator dipindahkan ke Domain Kreatif.
+-   Trainer industri masuk Domain Bisnis & Manajemen.
+-   Domain ini fokus pada aktivitas pendidikan langsung atau
+    sistemiknya.
+-   Tidak ada indikator baru di luar I1–I15.
+-   Konsistensi terhadap CORE_v05_LOCKED tetap terjaga.
+
+==================================================== IV. ATURAN RESTORE
+WAJIB ====================================================
+
+1.  Wajib memastikan CORE_v05_LOCKED tersedia.
+2.  Wajib memastikan ProfessionEngine_v01_LOCKED tersedia.
+3.  Wajib memastikan ProfessionEngine_v02_LOCKED tersedia.
+4.  Wajib memastikan ProfessionEngine_v03_LOCKED tersedia.
+5.  Wajib memastikan ProfessionEngine_v04_LOCKED tersedia.
+6.  Wajib memastikan KamusProfesi_v03a_LOCKED tersedia.
+7.  Wajib memastikan file ini dimuat utuh tanpa ringkasan.
+8.  LLM lain wajib mengikuti format nama: namaLLM_Assesmen_vXXx.
+9.  Versi berikutnya wajib menggabungkan isi file ini secara utuh
+    kecuali ada pembukaan versi resmi.
+
+==================================================== STATUS
+====================================================
+
+ProfessionEngine_v05 (Domain Pendidikan) telah dikunci (LOCKED). Siap
+untuk ekspansi domain berikutnya.

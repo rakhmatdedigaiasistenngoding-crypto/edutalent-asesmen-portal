@@ -1,0 +1,87 @@
+Gpt_Assesmen_ProfessionEngine_v03_LOCKED Status: LOCKED Tanggal: 2026
+Cakupan: Domain Sains & Riset
+
+==================================================== I. TUJUAN DOMAIN
+====================================================
+
+Domain Sains & Riset menampung profesi yang berorientasi pada:
+
+-   Penemuan (discovery)
+-   Observasi ilmiah
+-   Eksperimen
+-   Analisis data
+-   Publikasi & pengembangan ilmu
+
+Domain ini tidak dibedakan berdasarkan bidang ilmu (biologi, kimia,
+geologi, dll), melainkan berdasarkan lingkungan kerja dan pola
+aktivitas.
+
+Researcher merupakan peran lintas disiplin dengan jalur pendidikan
+formal yang tersedia di Indonesia (Biologi, Kimia, Fisika, Geologi,
+Meteorologi, Perikanan, Pertanian, Teknologi Pangan, Farmasi, dll).
+
+==================================================== II. STRUKTUR PARENT
+→ CHILD (FINAL LOCKED)
+====================================================
+
+Parent: Researcher (Expandable)
+
+Parent tidak memiliki critical indicator sendiri. Child ditentukan
+berdasarkan lingkungan kerja.
+
+------------------------------------------------------------------------
+
+Child 1: Laboratory Researcher
+
+Critical: - I14 (Konsentrasi lama)
+
+Informative: - I3 (Paparan bahan kimia/biologis) - I9 (Limbah
+laboratorium) - I10 (Jam fleksibel) - I15 (Deadline publikasi) - I11
+(Posisi statis lama)
+
+------------------------------------------------------------------------
+
+Child 2: Field Researcher
+
+Critical: - I1 (Outdoor dominan) - I12 (Mobilitas tinggi)
+
+Informative: - I2 (Lingkungan fisik ekstrem) - I14 (Konsentrasi) - I15
+(Target penelitian) - I13 (Ketinggian, opsional)
+
+------------------------------------------------------------------------
+
+Child 3: Data Researcher / Data Scientist (Riset)
+
+Critical: - I14 (Konsentrasi lama)
+
+Informative: - I15 (Deadline analisis) - I11 (Duduk lama) - I7
+(Kolaborasi tim)
+
+==================================================== III. CATATAN
+STRUKTURAL ====================================================
+
+-   Tidak ada indikator baru di luar I1–I15.
+-   I2 mencakup bising, suhu ekstrem, getaran, dan goncangan.
+-   I15 berlaku lintas domain sebagai tekanan/mendesak.
+-   Struktur Parent → Child diterapkan berdasarkan variasi lingkungan
+    kerja.
+-   Tidak ada perubahan terhadap CORE_v05_LOCKED.
+
+==================================================== IV. ATURAN RESTORE
+WAJIB ====================================================
+
+1.  Wajib memastikan CORE_v05_LOCKED tersedia.
+2.  Wajib memastikan ProfessionEngine_v01_LOCKED tersedia.
+3.  Wajib memastikan ProfessionEngine_v02_LOCKED tersedia.
+4.  Wajib memastikan KamusProfesi_v03a_LOCKED tersedia.
+5.  Jika salah satu tidak tersedia, sistem harus meminta file tersebut
+    sebelum melanjutkan.
+6.  LLM lain wajib memuat isi file ini tanpa ringkasan atau modifikasi.
+7.  Versi berikutnya wajib menggabungkan isi file ini secara utuh
+    kecuali ada pembukaan versi resmi.
+
+==================================================== STATUS
+====================================================
+
+ProfessionEngine_v03 (Domain Sains & Riset) telah dikunci (LOCKED). Siap
+untuk ekspansi domain berikutnya.

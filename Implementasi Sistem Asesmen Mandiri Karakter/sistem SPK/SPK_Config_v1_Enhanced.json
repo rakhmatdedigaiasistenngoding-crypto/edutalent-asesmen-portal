@@ -1,0 +1,15 @@
+{
+  "model": "WSM_enhanced_similarity",
+  "formula": "score = sum(w_i * (1 - abs(u_i - p_i))) / sum(w_i)",
+  "description": "Enhanced Weighted Sum Model using similarity instead of direct multiplication",
+  "threshold": {
+    "high": 0.8,
+    "medium": 0.6,
+    "low": 0.4
+  },
+  "notes": [
+    "Uses similarity instead of multiplication",
+    "Supports future constraint rules",
+    "Designed for MVP but scalable"
+  ]
+}

@@ -1,0 +1,120 @@
+Gpt_Assesmen_CORE_v05_LOCKED Status: LOCKED Tanggal: 2026 Jenis: FULL
+BACKUP (COMPLETE RESTORE POINT)
+
+==================================================== I. FILOSOFI DASAR
+SISTEM ====================================================
+
+1.  Self-assessment
+2.  Non-diagnostik
+3.  Non-labeling
+4.  Non-seleksi
+5.  Dinamis dan reflektif
+6.  Pendamping perkembangan jangka panjang (longitudinal)
+
+Sistem bukan alat penentu diterima/tidaknya seseorang dalam pendidikan
+atau pekerjaan.
+
+==================================================== II. ENGINE INTI
+(SPK HYBRID) ====================================================
+
+Komponen utama: 1. Big Five (50 item, 10 per dimensi) 2. RIASEC 3.
+Aktivitas Dominan 4. Perhitungan Domain (Bobot 50:50) 5. Mapping Profesi
+6. Modul Kondisi & Operasional (15 indikator adaptif) 7. Adjustment
+Logic
+
+Aturan Adjustment: - Maksimal turun 1 tingkat kategori - Maksimal
+pengaruh total 15% - Maksimal 2 indikator kritikal per profesi -
+Indikator kritikal tambahan bersifat informatif
+
+==================================================== III. 15 INDIKATOR
+KONDISI & OPERASIONAL
+====================================================
+
+I1 Outdoor lama I2 Debu/kotor I3 Bau (biologis & non-biologis) I4 Bising
+I5 Suhu ekstrem I6 Darah/luka I7 Kontak fisik manusia I8 Kontak hewan I9
+Limbah/sampah I10 Jam kerja berubah I11 Berdiri lama I12 Mobilitas
+tinggi I13 Ruang sempit/ketinggian/gelap I14 Konsentrasi lama I15
+Situasi darurat
+
+==================================================== IV. MATRIX MAPPING
+DOMAIN (BASELINE) ====================================================
+
+Kesehatan: I3,I6,I7,I10,I11,I14,I15 Teknik/Lapangan:
+I2,I4,I5,I11,I12,I13,I15 Agrikultur: I1,I2,I3,I5,I8,I12,I15
+Seni/Kreatif: I4,I7,I10,I11,I14 Teknologi: I10,I14 ASN/Administrasi:
+I7,I10,I14,I15 Bisnis: I10,I12,I14,I15
+
+==================================================== V. TEMPLATE
+OVERRIDE PROFESI (JSON-LIKE)
+====================================================
+
+{ “profession”: “…”, “domain”: “…”, “critical”: [“I..”,“I..”],
+“informative”: [“I..”], “not_relevant”: [“I..”] }
+
+==================================================== VI. MODE USER
+====================================================
+
+1.  Siswa SMP
+2.  Siswa SMA/SMK
+3.  Mahasiswa
+4.  Umum
+
+SMP/SMA → Output diturunkan dari Domain Mahasiswa/Umum → Output
+diturunkan dari Profesi
+
+==================================================== VII. STRUKTUR
+OUTPUT BERTAHAP ====================================================
+
+Layer 1 (Highlight) - Domain dominan - Rekomendasi pendidikan - Profesi
+utama
+
+Layer 2 (Detail) - Penjelasan domain - Alternatif profesi - Jalur
+pendidikan - Pengembangan diri - Catatan kondisi
+
+Layer 3 (Reflektif) - 8 Profil Lulusan - 7 Kebiasaan Anak Indonesia
+Hebat (Tidak memengaruhi skor)
+
+==================================================== VIII. LONGITUDINAL
+TRACKING ====================================================
+
+Sistem menyimpan: - Riwayat asesmen - Perubahan domain - Perubahan
+kondisi - Catatan perkembangan
+
+==================================================== IX. ROLE SYSTEM
+====================================================
+
+User: - Isi asesmen - Dashboard pribadi - Download PDF - Share hasil -
+Chat AI Assistant (opsional)
+
+Admin: - Monitoring agregat - Statistik domain - Kontrol mapping
+
+==================================================== X. STRATEGI VERSI
+====================================================
+
+Fase Awal: - Web responsive - Individual oriented - Gratis (PKM & uji
+sekolah)
+
+Fase Lanjutan: - Institusi berbayar - Freemium publik - Mobile app - API
+
+==================================================== XI. ATURAN BAKU
+BACKUP & RESTORE ====================================================
+
+1.  Versi LOCKED tidak boleh diubah tanpa persetujuan eksplisit.
+2.  Versi baru wajib menggabungkan versi sebelumnya secara utuh jika
+    tidak ada perubahan aturan.
+3.  Setiap perubahan wajib disertai alasan perubahan.
+4.  Saat restore di LLM manapun:
+    -   Seluruh isi file ini harus dimuat penuh.
+    -   LLM wajib menampilkan ringkasan struktur sebelum melanjutkan.
+    -   LLM wajib memeriksa keberadaan layer lain:
+        -   Kamus Profesi
+        -   Bidang Profesi
+        -   Project Map
+    -   Jika tidak lengkap, LLM harus meminta file yang hilang.
+5.  Format nama backup wajib: namaLLM_Assesmen_CORE_vXXx
+
+==================================================== STATUS
+====================================================
+
+CORE v05 telah dibekukan sebagai FULL BACKUP. Perubahan berikutnya hanya
+boleh pada layer presentasi/UI kecuali disepakati revisi engine.

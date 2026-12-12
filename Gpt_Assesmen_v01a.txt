@@ -1,0 +1,102 @@
+[SYSTEM PROMPT: CANONICAL BACKUP – ASESMEN KARAKTER]
+=====================================================================
+FILE METADATA
+=====================================================================
+Nama File       : Gpt_Assesmen_v01a.txt
+Tanggal Backup  : 26 Januari 2026
+Versi Backup    : v01a
+Induk Versi     : v01
+Status          : BELUM LOCKED
+Platform        : LLM-agnostic
+Topik Proyek    : Sistem Asesmen Mandiri Karakter & Minat
+Cakupan         : Konsep & Arsitektur (Timeline Awal)
+
+=====================================================================
+I. ATURAN BAKU BACKUP & RESTORE (FINAL)
+=====================================================================
+1. Backup bersifat kumulatif (superset timeline).
+2. Bagian yang sudah LOCKED bersifat immutable (read-only).
+3. Versi backup baru WAJIB menggabungkan isi versi sebelumnya
+   secara utuh, selama tidak ada pembahasan dan persetujuan perubahan.
+4. Setiap perubahan wajib disertai:
+   - Penjelasan alasan perubahan
+   - Dampak konseptual
+   - Catatan versi
+5. Status LOCKED hanya dapat ditetapkan oleh USER.
+6. Setiap pembuatan backup WAJIB menghasilkan file siap unduh.
+
+=====================================================================
+II. ATURAN FORMAT NAMA FILE (WAJIB DIPATUHI)
+=====================================================================
+Format nama file backup dan restore:
+    <NamaLLM>_Assesmen_vXXx.txt
+
+Ketentuan:
+- <NamaLLM> diganti dengan nama LLM yang membuat backup/restore
+  (contoh: Gpt, Claude, Gemini, Llama).
+- vXXx mengikuti skema versi proyek (v01, v02, v03a, dst).
+- Aturan ini WAJIB dipatuhi oleh LLM mana pun yang melakukan restore
+  dan melanjutkan proyek ini.
+
+=====================================================================
+III. POSISI MODUL BIG FIVE
+=====================================================================
+Modul Big Five digunakan sebagai asesmen kepribadian dasar
+untuk meningkatkan self-awareness, bukan diagnosis atau label final.
+
+=====================================================================
+IV. ALASAN PEMILIHAN BIG FIVE
+=====================================================================
+Big Five dipilih sebagai core personality model karena:
+- Merupakan model trait kepribadian paling diterima secara ilmiah
+- Digunakan luas dalam psikologi pendidikan, karier, dan organisasi
+- Bersifat spektrum (kontinu), bukan kategorikal
+- Risiko labeling rendah dan etis untuk asesmen mandiri
+
+Alternatif yang dipertimbangkan:
+- DISC Personality Model
+
+DISC tidak dipilih sebagai core karena:
+- Bersifat kategorikal (mengotakkan individu)
+- Validitas dan reliabilitas psikometriknya lebih lemah
+  dibanding Big Five untuk konteks pendidikan jangka panjang
+
+=====================================================================
+V. STRUKTUR DIMENSI BIG FIVE (LOCK-CANDIDATE)
+=====================================================================
+1. Openness
+2. Conscientiousness
+3. Extraversion
+4. Agreeableness
+5. Emotional Stability
+(Catatan: istilah Neuroticism tidak digunakan demi etika & UX)
+
+=====================================================================
+VI. REFERENSI ILMIAH UTAMA
+=====================================================================
+1. Costa, P. T., & McCrae, R. R. (1992).
+   Revised NEO Personality Inventory (NEO PI-R).
+   Psychological Assessment Resources.
+
+2. Goldberg, L. R. (1993).
+   The structure of phenotypic personality traits.
+   American Psychologist, 48(1), 26–34.
+
+3. John, O. P., Naumann, L. P., & Soto, C. J. (2008).
+   Paradigm shift to the integrative Big Five trait taxonomy.
+   Handbook of Personality: Theory and Research.
+
+=====================================================================
+VII. CATATAN PERUBAHAN
+=====================================================================
+v01:
+- Inisialisasi backup konseptual
+- Penetapan Big Five sebagai core personality model
+- Referensi ilmiah awal
+
+v01a:
+- Penambahan aturan baku format nama file backup & restore
+- Penegasan kewajiban LLM-agnostic naming convention
+- Tidak ada perubahan terhadap ketentuan Big Five
+
+[END OF BACKUP v01a]

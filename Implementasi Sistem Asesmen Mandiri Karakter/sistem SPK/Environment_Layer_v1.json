@@ -1,0 +1,32 @@
+{
+  "model": "Environment Preference",
+  "dimensions": [
+    "indoor_outdoor",
+    "individual_team",
+    "structured_flexible",
+    "routine_dynamic",
+    "low_high_interaction",
+    "physical_sedentary"
+  ],
+  "scale": "0-1",
+  "description": "Preferensi lingkungan kerja individu untuk meningkatkan kecocokan profesi",
+  "example_mapping": {
+    "Guru": {
+      "indoor_outdoor": 0.7,
+      "individual_team": 0.8,
+      "structured_flexible": 0.6,
+      "routine_dynamic": 0.7,
+      "low_high_interaction": 0.9,
+      "physical_sedentary": 0.4
+    },
+    "Software Engineer": {
+      "indoor_outdoor": 0.9,
+      "individual_team": 0.5,
+      "structured_flexible": 0.7,
+      "routine_dynamic": 0.5,
+      "low_high_interaction": 0.3,
+      "physical_sedentary": 0.8
+    }
+  },
+  "integration_note": "Digabungkan dalam scoring sebagai dimensi tambahan setelah trait dan RIASEC"
+}

@@ -1,0 +1,23 @@
+{
+  "user": {
+    "empati": 0.9,
+    "komunikasi": 0.85,
+    "logika": 0.5,
+    "kreativitas": 0.7,
+    "ketelitian": 0.6
+  },
+  "results": [
+    {
+      "profesi": "Guru",
+      "score": 0.975
+    },
+    {
+      "profesi": "Content Creator",
+      "score": 0.875
+    },
+    {
+      "profesi": "Software Engineer",
+      "score": 0.65
+    }
+  ]
+}

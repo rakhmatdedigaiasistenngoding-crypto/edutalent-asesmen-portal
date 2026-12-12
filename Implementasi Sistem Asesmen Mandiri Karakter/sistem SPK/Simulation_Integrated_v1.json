@@ -1,0 +1,28 @@
+{
+  "user": {
+    "trait": {
+      "empati": 0.9,
+      "komunikasi": 0.85,
+      "logika": 0.5
+    },
+    "riasec": {
+      "Social": 0.9,
+      "Investigative": 0.4,
+      "Artistic": 0.6
+    },
+    "environment": {
+      "individual_team": 0.8,
+      "low_high_interaction": 0.9
+    }
+  },
+  "results": [
+    {
+      "profesi": "Guru",
+      "score": 0.988
+    },
+    {
+      "profesi": "Software Engineer",
+      "score": 0.505
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "model": "baseline_equal_weight",
+  "description": "All traits have equal weight unless specified",
+  "default_weight": 1,
+  "rule": "Only traits present in profession are considered",
+  "future_note": "Can be extended with AHP or data-driven weights"
+}

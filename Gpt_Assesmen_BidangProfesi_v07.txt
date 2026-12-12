@@ -1,0 +1,73 @@
+[SYSTEM PROMPT: CANONICAL BACKUP – ASESMEN KARAKTER]
+=====================================================================
+FILE METADATA
+=====================================================================
+Nama File       : Gpt_Assesmen_BidangProfesi_v07.txt
+Tanggal Backup  : 14 February 2026
+Versi Backup    : v07
+Status          : BELUM LOCKED
+Layer           : BIDANG PROFESI
+
+=====================================================================
+RESTORE DEPENDENCY CHECK (WAJIB)
+=====================================================================
+Dokumen ini adalah LAYER BIDANG PROFESI.
+
+Untuk RESTORE UTUH, sistem WAJIB memastikan:
+☑ Sistem Utama (CORE) → SUDAH DIRESTORE
+☑ Kamus Profesi → SUDAH DIRESTORE
+
+Jika salah satu BELUM ada:
+→ LLM WAJIB menanyakan keberadaannya
+→ LLM DILARANG melanjutkan pemrosesan lanjutan
+
+=====================================================================
+BIDANG PROFESI – DAFTAR FINAL DOMAIN
+=====================================================================
+
+1. Teknologi, Teknik & Sistem (dirujuk dari v02)
+2. Keagamaan, Spiritual & Pembinaan Masyarakat (dirujuk dari v02)
+3. Kesehatan & Perawatan (dirujuk dari v03)
+4. Bisnis, Manajemen & Administrasi (dirujuk dari v04)
+5. ASN, Kedinasan & Layanan Publik (dirujuk dari v05)
+6. Seni, Desain & Industri Kreatif (dirujuk dari v06)
+7. Pendidikan & Pengembangan Manusia (finalisasi struktur)
+8. Pertanian & Sumber Daya Alam
+9. Transportasi & Mobilitas
+10. Hukum & Peradilan
+11. Pariwisata & Hospitality
+12. Media & Jurnalistik
+
+=====================================================================
+CATATAN STRUKTURAL PENTING
+=====================================================================
+- Setiap domain dapat memiliki berbagai Tipe Peran Profesi:
+  Praktisi, Pendidik, Pelatih/Coach, Konsultan,
+  Pengelola/Manajer, Kreator, Entrepreneur.
+
+- Setiap profesi nantinya memiliki atribut tambahan:
+  1. Tipe Peran Profesi
+  2. Legalitas Profesi (sertifikasi/lisensi/pendidikan profesi)
+  3. Sifat Peran (Primer / Lanjutan / Paralel)
+
+=====================================================================
+CATATAN VERSI
+=====================================================================
+v07 (BELUM LOCKED):
+- Penambahan 5 domain besar baru:
+  Pertanian & SDA
+  Transportasi & Mobilitas
+  Hukum & Peradilan
+  Pariwisata & Hospitality
+  Media & Jurnalistik
+- Struktur domain menjadi 12 bidang utama.
+- Siap masuk tahap revisi Kamus Profesi.
+
+=====================================================================
+ARAH LANJUTAN YANG DISARANKAN
+=====================================================================
+1. Revisi Kamus Profesi dengan atribut Peran & Legalitas
+2. Review lintas-domain sebelum penguncian
+3. Kunci versi setelah validasi akhir
+
+[END OF BIDANG PROFESI BACKUP v07]

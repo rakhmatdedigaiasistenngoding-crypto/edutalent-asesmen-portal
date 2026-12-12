@@ -1,0 +1,109 @@
+[SYSTEM PROMPT: CANONICAL BACKUP – ASESMEN KARAKTER]
+=====================================================================
+FILE METADATA
+=====================================================================
+Nama File       : Gpt_Assesmen_BidangProfesi_v02.txt
+Tanggal Backup  : 28 January 2026
+Versi Backup    : v02
+Status          : BELUM LOCKED
+Layer           : BIDANG PROFESI
+
+=====================================================================
+RESTORE DEPENDENCY CHECK (WAJIB)
+=====================================================================
+Dokumen ini adalah LAYER BIDANG PROFESI.
+
+Untuk RESTORE UTUH, sistem WAJIB memastikan:
+☑ Sistem Utama (CORE) → SUDAH DIRESTORE
+☑ Kamus Profesi → SUDAH DIRESTORE
+
+Jika salah satu BELUM ada:
+→ LLM WAJIB menanyakan keberadaannya
+→ LLM DILARANG melanjutkan pemrosesan lanjutan
+
+=====================================================================
+BIDANG PROFESI – DAFTAR & DESKRIPSI
+=====================================================================
+
+---------------------------------------------------------------------
+1. TEKNOLOGI, TEKNIK & SISTEM
+---------------------------------------------------------------------
+Deskripsi:
+Bidang ini mencakup aktivitas merancang, membangun, mengoperasikan,
+dan memelihara sistem digital, mekanik, listrik, maupun alam terapan
+agar berfungsi secara efisien, aman, dan berkelanjutan.
+
+Karakter Aktivitas Umum:
+- Analitis
+- Teknis
+- Organisasi & Orientasi Spasial
+- Administratif (konteks tertentu)
+
+Modalitas Dominan:
+- Simbolik
+- Visual
+- Kinestetik
+
+Sub-Bidang (non-hierarkis):
+A. Teknik Bangunan & Lingkungan Terbangun
+B. Teknik Mesin & Sistem Mekanik
+C. Teknik Elektro, Elektronika & Instrumentasi
+D. Teknik Digital, Sistem Informasi & Perangkat Lunak
+E. Teknik Material & Produksi Terapan
+F. Teknik Kayu, Kerajinan & Konstruksi Tradisional
+G. Teknik Geologi, Kebumian & Lingkungan Alam
+H. Sistem Atmosfer, Iklim & Observasi Alam
+
+---------------------------------------------------------------------
+2. KEAGAMAAN, SPIRITUAL & PEMBINAAN MASYARAKAT
+---------------------------------------------------------------------
+Deskripsi:
+Bidang ini mencakup aktivitas pembinaan spiritual, pendidikan
+keagamaan, pendampingan moral, kepemimpinan ritual, pengelolaan
+lembaga keagamaan, serta penyebaran nilai-nilai keagamaan dalam
+konteks sosial dan komunitas.
+
+Karakter Aktivitas Umum:
+- Sosial
+- Verbal
+- Administratif (konteks institusional)
+- Analitis (kajian/studi)
+
+Modalitas Dominan:
+- Verbal
+- Simbolik
+- Auditori
+
+Sub-Bidang (non-hierarkis):
+A. Pendidikan & Pengajaran Keagamaan
+B. Dakwah, Penyuluhan & Komunikasi Keagamaan
+C. Kepemimpinan Ritual & Pembinaan Ibadah
+D. Konseling & Pendampingan Spiritual
+E. Manajemen & Administrasi Lembaga Keagamaan
+F. Kajian, Penelitian & Pengembangan Keagamaan
+
+---------------------------------------------------------------------
+CATATAN PENTING
+---------------------------------------------------------------------
+- Bidang Profesi berbasis aktivitas, bukan jurusan atau keyakinan.
+- Satu profesi dapat masuk lebih dari satu bidang.
+- Digunakan sebagai lapisan antara Kamus Profesi dan SPK.
+
+=====================================================================
+CATATAN VERSI
+=====================================================================
+v01:
+- Finalisasi Bidang Profesi Teknologi, Teknik & Sistem
+
+v02 (BELUM LOCKED):
+- Penambahan Bidang Profesi Keagamaan, Spiritual & Pembinaan Masyarakat
+- Digabung dalam satu timeline Bidang Profesi
+
+=====================================================================
+ARAH LANJUTAN YANG DISARANKAN
+=====================================================================
+1. Lanjut ke Bidang Profesi berikutnya
+2. Review lintas-bidang
+3. Penguncian setelah seluruh bidang selesai
+
+[END OF BIDANG PROFESI BACKUP v02]

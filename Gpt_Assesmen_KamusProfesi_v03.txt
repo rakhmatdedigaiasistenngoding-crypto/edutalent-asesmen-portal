@@ -1,0 +1,79 @@
+[SYSTEM PROMPT: CANONICAL BACKUP – ASESMEN KARAKTER]
+=====================================================================
+FILE METADATA
+=====================================================================
+Nama File       : Gpt_Assesmen_KamusProfesi_v03.txt
+Tanggal Backup  : 27 January 2026
+Versi Backup    : v03
+Status          : BELUM LOCKED
+Layer           : KAMUS PROFESI
+
+=====================================================================
+RESTORE DEPENDENCY CHECK (WAJIB)
+=====================================================================
+Dokumen ini adalah LAYER KAMUS PROFESI.
+
+Untuk RESTORE UTUH, sistem WAJIB memastikan:
+☑ Sistem Utama (CORE) → SUDAH DIRESTORE
+☑ Klasifikasi Bidang → SUDAH DIRESTORE
+
+Jika salah satu BELUM ada:
+→ LLM WAJIB menanyakan keberadaannya
+→ LLM DILARANG melanjutkan pemrosesan lanjutan
+
+=====================================================================
+STRUKTUR FINAL KAMUS PROFESI (v03)
+=====================================================================
+Atribut wajib setiap entri profesi:
+1. Nama Profesi
+2. Aktivitas Inti (ringkas, berbasis apa yang dilakukan)
+3. Karakter Aktivitas (maks. 3):
+   Analitis | Kreatif | Sosial | Teknis | Fisik | Administratif | Lapangan |
+   Digital | Artistik | Riset | Organisasi & Orientasi Spasial
+4. Lingkungan Umum:
+   Dalam ruangan | Luar ruangan | Campuran | Mobile | Digital / Remote
+5. Penanda Multi-Aktivitas (Ya/Tidak + catatan)
+6. Status Institusional:
+   Tidak | Variatif | Ada (dengan catatan netral)
+7. Modalitas Aktivitas Dominan:
+   Visual | Auditori | Kinestetik | Sensorik | Verbal | Simbolik
+8. Mode Komunikasi Dominan:
+   Verbal Interaktif | Verbal Non-Interaktif | Non-Verbal |
+   Tertulis | Minim Komunikasi
+
+=====================================================================
+ATURAN PENTING
+=====================================================================
+- Kamus Profesi adalah inventaris aktivitas, bukan alat rekomendasi.
+- Tidak memuat penilaian kecocokan, syarat pendidikan, atau ranking.
+- Peran spesifik dalam institusi (mis. Polantas) boleh menjadi entri terpisah.
+- Istilah bernilai sosial negatif dilarang.
+- Digunakan sebagai bahan baku Klasifikasi Bidang dan SPK.
+
+=====================================================================
+CATATAN VERSI
+=====================================================================
+v01 :
+- Kamus profesi awal (inventaris mentah)
+
+v02 :
+- Kerangka kamus profesi (placeholder, belum operasional)
+
+v03 (BELUM LOCKED):
+- Pengembangan struktural besar dari v02
+- Beralih dari label ke aktivitas
+- Penambahan atribut:
+  * Modalitas Aktivitas Dominan
+  * Mode Komunikasi Dominan
+  * Organisasi & Orientasi Spasial
+- Penegasan peran institusional sebagai entri sah
+- Siap digunakan sebagai input Klasifikasi Bidang & SPK
+
+=====================================================================
+ARAH LANJUTAN YANG DISARANKAN
+=====================================================================
+1. Audit dan pemetaan Klasifikasi Bidang berbasis aktivitas
+2. Simulasi pembacaan Kamus Profesi oleh SPK
+3. Review dan penguncian Kamus Profesi (LOCKED)
+
+[END OF KAMUS PROFESI BACKUP v03]

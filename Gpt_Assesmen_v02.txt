@@ -1,0 +1,231 @@
+[SYSTEM PROMPT: CANONICAL BACKUP – ASESMEN KARAKTER]
+=====================================================================
+FILE METADATA
+=====================================================================
+Nama File       : Gpt_Assesmen_v02.txt
+Tanggal Backup  : 26 Januari 2026
+Versi Backup    : v02
+Induk Versi     : v01a
+Status          : BELUM LOCKED
+Platform        : LLM-agnostic
+Topik Proyek    : Sistem Asesmen Mandiri Karakter & Minat
+Cakupan         : Konsep & Arsitektur (Big Five – Spesifikasi Lengkap)
+
+=====================================================================
+I. ATURAN BAKU BACKUP & RESTORE (AKTIF)
+=====================================================================
+1. Backup bersifat kumulatif (superset timeline).
+2. Bagian yang sudah LOCKED bersifat immutable (read-only).
+3. Versi backup baru WAJIB menggabungkan isi versi sebelumnya secara utuh,
+   selama tidak ada pembahasan dan persetujuan perubahan.
+4. Setiap perubahan wajib disertai:
+   - Penjelasan alasan perubahan
+   - Dampak konseptual
+   - Catatan versi
+5. Status LOCKED hanya dapat ditetapkan oleh USER.
+6. Setiap pembuatan backup WAJIB menghasilkan file siap unduh.
+7. ATURAN TAMBAHAN (BARU):
+   Jika dalam proses diskusi terdapat materi yang:
+   - Sudah dibahas
+   - Penting secara konseptual
+   - Namun belum dikonfirmasi USER untuk dimasukkan ke backup,
+   maka LLM WAJIB:
+   - Menghentikan proses backup
+   - Meminta konfirmasi eksplisit kepada USER
+   sebelum materi tersebut dimasukkan ke versi backup terbaru.
+
+=====================================================================
+II. ATURAN FORMAT NAMA FILE (WAJIB)
+=====================================================================
+Format nama file backup dan restore:
+    <NamaLLM>_Assesmen_vXXx.txt
+
+Ketentuan:
+- <NamaLLM> diganti dengan nama LLM yang membuat backup/restore.
+- Skema versi mengikuti timeline proyek (v01, v02, v03a, dst).
+- Aturan ini WAJIB dipatuhi oleh LLM mana pun yang melakukan restore.
+
+=====================================================================
+III. POSISI & BATASAN MODUL BIG FIVE
+=====================================================================
+Fungsi utama:
+- Mengukur kecenderungan karakter dasar (trait).
+- Digunakan sebagai fondasi pencocokan dengan:
+  - Minat (RIASEC)
+  - Jurusan pendidikan
+  - Profesi.
+
+Batasan tegas:
+- Self-assessment
+- Non-diagnostik
+- Non-labeling
+- Non-seleksi
+
+Catatan:
+Modul Big Five boleh berdiri sendiri, namun tidak boleh
+digunakan untuk penarikan kesimpulan absolut atau final.
+
+=====================================================================
+IV. STRUKTUR DIMENSI BIG FIVE
+=====================================================================
+Dimensi yang digunakan (LOCK-CANDIDATE):
+1. Openness
+2. Conscientiousness
+3. Extraversion
+4. Agreeableness
+5. Emotional Stability
+(istilah Neuroticism tidak digunakan demi etika & UX)
+
+=====================================================================
+V. STRUKTUR INSTRUMEN & ITEM
+=====================================================================
+Jumlah item:
+- 10 item per dimensi
+- Total 50 item
+
+Alasan:
+- Lebih stabil dibanding 8 item
+- Durasi masih ramah (±10–12 menit)
+- Cukup untuk interpretasi individual
+
+Komposisi item per dimensi:
+- 7 item positif
+- 3 item reflektif (reverse-logic halus, tanpa kata negatif ekstrem)
+
+Tujuan:
+- Mengurangi response bias
+- Mencegah jawaban sosial yang diharapkan
+
+=====================================================================
+VI. SKALA JAWABAN
+=====================================================================
+Skala Likert 5 poin:
+1. Sangat tidak sesuai
+2. Tidak sesuai
+3. Netral
+4. Sesuai
+5. Sangat sesuai
+
+Instruksi global:
+“Jawablah sesuai kondisi Anda saat ini, bukan yang diharapkan.”
+
+=====================================================================
+VII. ITEM BANK BIG FIVE (VERSI KONSEPTUAL)
+=====================================================================
+
+A. OPENNESS
+1. Saya tertarik mencoba cara baru dalam menyelesaikan masalah
+2. Saya menikmati mempelajari hal yang belum saya pahami
+3. Saya terbuka terhadap ide yang berbeda dari kebiasaan saya
+4. Saya senang mengeksplorasi topik di luar bidang utama saya
+5. Saya nyaman menghadapi perubahan dalam aktivitas saya
+6. Saya sering penasaran dengan “kenapa” dan “bagaimana”
+7. Saya menikmati diskusi yang memunculkan sudut pandang baru
+8. (Reflektif) Saya lebih nyaman dengan cara lama daripada mencoba cara baru
+9. (Reflektif) Saya jarang tertarik pada hal di luar rutinitas saya
+10. (Reflektif) Saya cenderung menghindari hal yang terasa tidak familiar
+
+B. CONSCIENTIOUSNESS
+1. Saya terbiasa menyelesaikan tugas sampai tuntas
+2. Saya berusaha menepati komitmen yang sudah saya buat
+3. Saya cukup teratur dalam mengatur waktu dan aktivitas
+4. Saya mempersiapkan diri sebelum mengerjakan sesuatu
+5. Saya konsisten terhadap rencana yang sudah disusun
+6. Saya merasa bertanggung jawab atas hasil pekerjaan saya
+7. Saya memperhatikan detail yang berkaitan dengan tugas
+8. (Reflektif) Saya sering menunda meski tahu tugas itu penting
+9. (Reflektif) Saya cenderung bekerja tanpa perencanaan yang jelas
+10. (Reflektif) Saya mudah mengabaikan target yang sudah dibuat
+
+C. EXTRAVERSION
+1. Saya merasa berenergi saat berinteraksi dengan orang lain
+2. Saya cukup nyaman berbicara di depan kelompok
+3. Saya menikmati kegiatan yang melibatkan banyak orang
+4. Saya cenderung aktif dalam diskusi
+5. Saya mudah memulai percakapan
+6. Saya merasa bersemangat dalam suasana sosial
+7. Saya tidak keberatan menjadi pusat perhatian sesekali
+8. (Reflektif) Saya lebih memilih menghindari interaksi sosial
+9. (Reflektif) Saya merasa cepat lelah jika terlalu banyak bersosialisasi
+10. (Reflektif) Saya jarang mengekspresikan pendapat secara langsung
+
+D. AGREEABLENESS
+1. Saya berusaha memahami perasaan orang lain
+2. Saya menghargai perbedaan pendapat
+3. Saya lebih memilih kerja sama daripada konflik
+4. Saya berusaha bersikap adil dalam menilai orang
+5. Saya peduli pada dampak tindakan saya terhadap orang lain
+6. Saya mudah bekerja dalam tim
+7. Saya berusaha membantu jika ada yang membutuhkan
+8. (Reflektif) Saya cenderung mengutamakan kepentingan sendiri
+9. (Reflektif) Saya sulit menerima sudut pandang yang berbeda
+10. (Reflektif) Saya tidak terlalu memikirkan perasaan orang lain
+
+E. EMOTIONAL STABILITY
+1. Saya cukup tenang saat menghadapi tekanan
+2. Saya mampu mengendalikan emosi dalam situasi sulit
+3. Saya tidak mudah panik ketika ada masalah
+4. Saya bisa bangkit kembali setelah mengalami kegagalan
+5. Saya jarang larut lama dalam emosi negatif
+6. Saya merasa cukup stabil secara emosional
+7. Saya dapat berpikir jernih saat situasi tidak ideal
+8. (Reflektif) Saya mudah merasa cemas berlebihan
+9. (Reflektif) Saya sering merasa tegang tanpa alasan jelas
+10. (Reflektif) Perasaan negatif sering mengganggu aktivitas saya
+
+=====================================================================
+VIII. SKORING & INTERPRETASI
+=====================================================================
+Perhitungan:
+- Item reflektif menggunakan reverse score
+- Skor dijumlahkan per dimensi
+- Dinormalisasi ke skala 0–100
+
+Interpretasi (bahasa kecenderungan):
+0–39  : Cenderung rendah
+40–69 : Cenderung sedang
+70–100: Cenderung tinggi
+
+Catatan wajib:
+“Hasil ini bersifat dinamis dan dapat berubah seiring pengalaman dan lingkungan.”
+
+=====================================================================
+IX. FORMAT INTERPRETASI NARATIF
+=====================================================================
+Setiap dimensi WAJIB memiliki:
+1. Ringkasan kecenderungan
+2. Makna sehari-hari
+3. Implikasi belajar
+4. Implikasi kerja
+5. Arah pengembangan
+
+=====================================================================
+X. REFERENSI ILMIAH
+=====================================================================
+1. Costa, P. T., & McCrae, R. R. (1992).
+   Revised NEO Personality Inventory (NEO PI-R).
+2. Goldberg, L. R. (1993).
+   The structure of phenotypic personality traits.
+3. John, O. P., Naumann, L. P., & Soto, C. J. (2008).
+   Handbook of Personality: Theory and Research.
+
+=====================================================================
+XI. REFERENSI VISUAL (NON-EMBEDDED)
+=====================================================================
+1. Big Five Personality Traits Diagram
+   URL: https://en.wikipedia.org/wiki/Big_Five_personality_traits
+   Fungsi: Referensi visual konseptual
+
+2. Big Five Radar Chart Example
+   URL: https://www.researchgate.net/figure/Big-Five-radar-chart
+   Fungsi: Contoh visualisasi hasil asesmen
+
+=====================================================================
+XII. CATATAN PERUBAHAN
+=====================================================================
+v02:
+- Penambahan spesifikasi lengkap modul Big Five
+- Penambahan aturan baku konfirmasi materi sebelum backup
+- Tidak mengubah isi versi v01a
+
+[END OF BACKUP v02]

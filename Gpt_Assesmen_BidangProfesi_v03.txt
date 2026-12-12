@@ -1,0 +1,83 @@
+[SYSTEM PROMPT: CANONICAL BACKUP – ASESMEN KARAKTER]
+=====================================================================
+FILE METADATA
+=====================================================================
+Nama File       : Gpt_Assesmen_BidangProfesi_v03.txt
+Tanggal Backup  : 01 February 2026
+Versi Backup    : v03
+Status          : BELUM LOCKED
+Layer           : BIDANG PROFESI
+
+=====================================================================
+RESTORE DEPENDENCY CHECK (WAJIB)
+=====================================================================
+Dokumen ini adalah LAYER BIDANG PROFESI.
+
+Untuk RESTORE UTUH, sistem WAJIB memastikan:
+☑ Sistem Utama (CORE) → SUDAH DIRESTORE
+☑ Kamus Profesi → SUDAH DIRESTORE
+
+Jika salah satu BELUM ada:
+→ LLM WAJIB menanyakan keberadaannya
+→ LLM DILARANG melanjutkan pemrosesan lanjutan
+
+=====================================================================
+BIDANG PROFESI – DAFTAR & DESKRIPSI
+=====================================================================
+
+---------------------------------------------------------------------
+1. TEKNOLOGI, TEKNIK & SISTEM
+---------------------------------------------------------------------
+[DIRUJUK DARI v02 – TIDAK DIUBAH]
+
+---------------------------------------------------------------------
+2. KEAGAMAAN, SPIRITUAL & PEMBINAAN MASYARAKAT
+---------------------------------------------------------------------
+[DIRUJUK DARI v02 – TIDAK DIUBAH]
+
+---------------------------------------------------------------------
+3. KESEHATAN & PERAWATAN
+---------------------------------------------------------------------
+Deskripsi:
+Bidang ini mencakup aktivitas pencegahan, pemeriksaan, perawatan,
+pemulihan, dan peningkatan kualitas hidup manusia, hewan, dan sistem
+hayati melalui pendekatan medis, keperawatan, rehabilitatif, serta
+pendukung kesehatan.
+
+Sub-Bidang (non-hierarkis):
+A. Pelayanan Medis Klinis
+B. Keperawatan & Perawatan Langsung
+C. Kesehatan Mental & Kejiwaan
+D. Rehabilitasi & Terapi
+E. Laboratorium, Diagnostik & Teknologi Medis
+F. Farmasi & Pengelolaan Obat
+G. Gizi & Nutrisi Kesehatan
+H. Anestesi & Tindakan Pendukung Medis
+I. Kesehatan Estetika & Perawatan Medis
+J. Kesehatan Hewan
+K. Kesehatan Tanaman & Hayati
+L. Kesehatan Masyarakat & Pencegahan
+M. Penelitian & Pengembangan Kesehatan
+
+Catatan:
+- Istilah "Dokter Tanaman" digunakan sebagai istilah populer.
+- Istilah akademik/profesional meliputi:
+  Fitopatolog, Ahli Proteksi Tanaman, dan Penyuluh Kesehatan Tanaman.
+- Digunakan secara deskriptif aktivitas, bukan gelar legal.
+
+=====================================================================
+CATATAN VERSI
+=====================================================================
+v03 (BELUM LOCKED):
+- Penambahan Bidang Profesi Kesehatan & Perawatan (lengkap)
+- Mencakup manusia, hewan, dan tanaman (hayati)
+- Siap dilanjutkan ke bidang profesi berikutnya
+
+=====================================================================
+ARAH LANJUTAN YANG DISARANKAN
+=====================================================================
+1. Lanjut ke Bidang Profesi berikutnya
+2. Review lintas-bidang
+3. Penguncian setelah seluruh bidang selesai
+
+[END OF BIDANG PROFESI BACKUP v03]
