@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dashboard Hasil Asesmen - ShiroAsesmen</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "surface-container-high": "#e7e8e9",
+                "on-tertiary-fixed": "#001c3a",
+                "tertiary": "#0a2747",
+                "surface-container-lowest": "#ffffff",
+                "primary-fixed-dim": "#ffb4a8",
+                "on-primary-fixed": "#410000",
+                "surface-dim": "#d9dadb",
+                "on-surface": "#191c1d",
+                "on-error-container": "#93000a",
+                "on-background": "#191c1d",
+                "surface-variant": "#e1e3e4",
+                "surface-bright": "#f8f9fa",
+                "tertiary-container": "#243d5e",
+                "on-tertiary-container": "#8fa8cf",
+                "primary-container": "#800000",
+                "surface-container-low": "#f3f4f5",
+                "primary": "#570000",
+                "on-tertiary": "#ffffff",
+                "inverse-surface": "#2e3132",
+                "primary-fixed": "#ffdad4",
+                "on-primary-fixed-variant": "#8f0f07",
+                "error-container": "#ffdad6",
+                "on-primary": "#ffffff",
+                "on-primary-container": "#ff8371",
+                "inverse-primary": "#ffb4a8",
+                "on-surface-variant": "#5a413d",
+                "tertiary-fixed": "#d4e3ff",
+                "on-secondary-container": "#6e5c00",
+                "secondary-container": "#fcd400",
+                "on-secondary-fixed": "#221b00",
+                "surface-tint": "#b22b1d",
+                "error": "#ba1a1a",
+                "surface": "#f8f9fa",
+                "secondary-fixed-dim": "#e9c400",
+                "on-secondary-fixed-variant": "#544600",
+                "outline": "#8e706c",
+                "secondary-fixed": "#ffe16d",
+                "background": "#f8f9fa",
+                "outline-variant": "#e2bfb9",
+                "inverse-on-surface": "#f0f1f2",
+                "surface-container": "#edeeef",
+                "secondary": "#705d00",
+                "on-error": "#ffffff",
+                "on-tertiary-fixed-variant": "#2f486a",
+                "on-secondary": "#ffffff",
+                "surface-container-highest": "#e1e3e4",
+                "tertiary-fixed-dim": "#afc8f0"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+        },
+        "spacing": {
+                "unit": "8px",
+                "stack-lg": "32px",
+                "stack-xl": "64px",
+                "gutter": "24px",
+                "container-max": "1280px",
+                "stack-sm": "8px",
+                "stack-md": "16px",
+                "margin": "32px"
+        },
+        "fontFamily": {
+                "label-md": [
+                        "Inter"
+                ],
+                "headline-lg": [
+                        "Inter"
+                ],
+                "body-lg": [
+                        "Inter"
+                ],
+                "body-md": [
+                        "Inter"
+                ],
+                "headline-md": [
+                        "Inter"
+                ],
+                "display-lg": [
+                        "Inter"
+                ]
+        },
+        "fontSize": {
+                "label-md": [
+                        "14px",
+                        {
+                                "lineHeight": "1",
+                                "letterSpacing": "0.05em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "headline-lg": [
+                        "32px",
+                        {
+                                "lineHeight": "1.2",
+                                "fontWeight": "700"
+                        }
+                ],
+                "body-lg": [
+                        "18px",
+                        {
+                                "lineHeight": "1.6",
+                                "fontWeight": "400"
+                        }
+                ],
+                "body-md": [
+                        "16px",
+                        {
+                                "lineHeight": "1.5",
+                                "fontWeight": "400"
+                        }
+                ],
+                "headline-md": [
+                        "24px",
+                        {
+                                "lineHeight": "1.3",
+                                "fontWeight": "600"
+                        }
+                ],
+                "display-lg": [
+                        "48px",
+                        {
+                                "lineHeight": "1.1",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "800"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            border: 1px solid rgba(128, 0, 0, 0.1);
+            box-shadow: 0 10px 40px -10px rgba(128, 0, 0, 0.08);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex">
+<!-- SideNavBar (Hidden on Mobile, Visible on lg) -->
+<nav class="hidden lg:flex flex-col fixed left-0 top-0 h-full z-40 w-64 shadow-[20px_0_40px_rgba(0,0,0,0.1)] bg-[#800000] font-['Inter'] text-sm font-semibold text-white">
+<div class="p-6 flex flex-col items-center border-b border-white/10">
+<div class="w-20 h-20 rounded-full bg-white flex items-center justify-center mb-4 shadow-lg overflow-hidden border-2 border-[#FFD700]">
+<img alt="Logo Universitas Teknokrat Indonesia" class="w-full h-full object-contain p-1" src="https://lh3.googleusercontent.com/aida/ADBb0ugQcCDEvXK0gs4g6rne4adwCsmwvlwloTdWYrjbqgPvcs9aIjOF5bZbwYgBMssrJA8HGBzb5n38iIRdE6PRwqHOnwVh1XY91Nm6IskV9bBI5s8YbTqNFUEWxavDL5FIRAmnONIY-zZi-yz9jjHU9miqTGDudSgZfUGE6BoemFVKXCSP1rw-wFW5yYY63e-asLbU0iWnbYqKxAjnQf7OFvPFx3KR44GXTetp4WcP3tO9xL8uCSZi3_wzP__Pw3pzhpcq-fwaKlUg3A"/>
+</div>
+<h1 class="text-lg font-bold text-white text-center">ShiroAsesmen<br/><span class="text-[10px] font-normal tracking-widest text-[#FFD700] uppercase">Universitas Teknokrat</span></h1>
+<p class="text-xs text-white/70 font-normal mt-2">Career Intelligence</p>
+</div>
+<div class="flex-1 py-6 px-4 space-y-2">
+<a class="flex items-center space-x-3 px-4 py-3 bg-white/10 text-[#FFD700] rounded-xl border-r-4 border-[#FFD700]" href="#">
+<span class="material-symbols-outlined text-[#FFD700]">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center space-x-3 px-4 py-3 text-white/80 hover:translate-x-1 transition-transform hover:bg-white/10 rounded-xl" href="#">
+<span class="material-symbols-outlined">psychology</span>
+<span>Psikometrik</span>
+</a>
+<a class="flex items-center space-x-3 px-4 py-3 text-white/80 hover:translate-x-1 transition-transform hover:bg-white/10 rounded-xl" href="#">
+<span class="material-symbols-outlined text-[#FFD700]">timeline</span>
+<span>Jalur Karier</span>
+</a>
+<a class="flex items-center space-x-3 px-4 py-3 text-white/80 hover:translate-x-1 transition-transform hover:bg-white/10 rounded-xl" href="#">
+<span class="material-symbols-outlined text-[#FFD700]">insights</span>
+<span>Wawasan Pasar</span>
+</a>
+<a class="flex items-center space-x-3 px-4 py-3 text-white/80 hover:translate-x-1 transition-transform hover:bg-white/10 rounded-xl" href="#">
+<span class="material-symbols-outlined text-[#FFD700]">help</span>
+<span>Pusat Bantuan</span>
+</a>
+</div>
+<div class="p-4 border-t border-white/10">
+<button class="w-full py-3 bg-[#FFD700] text-[#800000] rounded-xl font-medium hover:bg-white transition-colors shadow-md">Ikuti Tes Baru</button>
+</div>
+<div class="p-4">
+<a class="flex items-center justify-center space-x-2 text-white/70 hover:text-[#FFD700] transition-colors" href="#">
+<span class="material-symbols-outlined">logout</span>
+<span>Keluar</span>
+</a>
+</div>
+</nav>
+<!-- Main Content Wrapper -->
+<div class="flex-1 lg:ml-64 flex flex-col min-h-screen">
+<!-- TopAppBar (Visible on Mobile/Tablet) -->
+<header class="lg:hidden docked full-width top-0 z-50 bg-[#800000] shadow-md font-['Inter'] text-sm font-medium tracking-wide text-white">
+<div class="flex justify-between items-center w-full px-6 py-3 max-w-[1280px] mx-auto">
+<div class="text-xl font-black tracking-tighter text-white flex items-center space-x-2">
+<img alt="Logo" class="w-8 h-8 object-contain mr-2 bg-white rounded-full p-0.5 border border-[#FFD700]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgBctE7_1gmz__OoXXraDopWDF7rmH6TW_tgiDh2-n4wGSL2SgrP-kgULf-d9b03KcRXZz1AoJPK1O9FVGTD-y9OG9ulSo1KfCl9C96N4YbAkiIFdF9kM7zeIL-gcFLcoxfcv7IQwn5jVoTQzqNxC5Vj5j_1Tg_4xcu_RxDW06txqUe5MQnKFlGe3gsldFRl7v-VKwRjE59diIRIUUsriEizg4DyQ6DpFL98ji8H1FRHxay6BhCsx6dTdLKDQl30FWpXEYTjery5Q"/>
+<span>ShiroAsesmen</span>
+</div>
+<div class="flex items-center space-x-4">
+<img alt="Logo" class="w-8 h-8 object-contain mr-2 bg-white rounded-full p-0.5 border border-[#FFD700]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgBctE7_1gmz__OoXXraDopWDF7rmH6TW_tgiDh2-n4wGSL2SgrP-kgULf-d9b03KcRXZz1AoJPK1O9FVGTD-y9OG9ulSo1KfCl9C96N4YbAkiIFdF9kM7zeIL-gcFLcoxfcv7IQwn5jVoTQzqNxC5Vj5j_1Tg_4xcu_RxDW06txqUe5MQnKFlGe3gsldFRl7v-VKwRjE59diIRIUUsriEizg4DyQ6DpFL98ji8H1FRHxay6BhCsx6dTdLKDQl30FWpXEYTjery5Q"/>
+</div>
+</div>
+</header>
+<!-- Canvas -->
+<main class="flex-1 p-6 lg:p-12 max-w-container-max mx-auto w-full flex flex-col">
+<!-- Hero Section -->
+<section class="relative mb-gutter rounded-3xl overflow-hidden shadow-xl text-center flex flex-col items-center justify-center min-h-[350px] bg-surface-variant" style="background-image: url('https://lh3.googleusercontent.com/aida/ADBb0uhzJQ485qJqRfUKF9rNiNmoBi2BxpOWWfgAToihoZqhBVD1YQOBOvWzEUcc2P5uSkWbj2W9qQdigFIC7DbZytWUy-FLfiJQlOOaRCrTM9z3UPyMgqGfvgOoaH7KLK5xu8YWMDjTKbjZdSAdjp4s4is_7FOLdAc-SytoDhiABd2-tuMOhzkvABG9r4sF358-CyGKzxCQbHVKZJbYjVpoYawWLuwNgUrj5ISJXEgEC9HxKcDHfwAA1fX5qv25DyqnWZvAxj_C6xrOKg'); background-size: cover; background-position: center;">
+<div class="absolute inset-0 bg-[#800000]/80 mix-blend-multiply"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-[#800000]/90 to-transparent"></div>
+<div class="relative z-10 p-8">
+<div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 text-[#FFD700] mb-6">
+<span class="material-symbols-outlined text-4xl">workspace_premium</span>
+</div>
+<h1 class="font-display text-[48px] font-bold tracking-tight text-white mb-2 drop-shadow-md">Rekomendasi Profesi Utama Anda</h1>
+<p class="font-body-lg text-body-lg text-white/90 max-w-2xl mx-auto drop-shadow">Berdasarkan analisis algoritma PM-SAW (Profile Matching) tingkat lanjut.</p>
+</div>
+</section>
+<!-- Grid Layout for Cards -->
+<div class="grid grid-cols-1 xl:grid-cols-3 gap-gutter mb-gutter">
+<!-- Top Result Card (Spans 2 columns on wide screens) -->
+<div class="xl:col-span-2 flex flex-col gap-10">
+<div class="glass-card rounded-3xl p-8 bg-[#800000] text-white">
+<h2 class="text-3xl font-bold mb-4">Realistic (Praktikal)</h2>
+<p class="text-lg">Menyukai aktivitas fisik, bekerja dengan benda/alat, dan lingkungan outdoor.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="glass-card rounded-3xl p-6 bg-white flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-[#800000] text-4xl mb-4">school</span>
+<h3 class="font-bold text-[#800000] mb-2 text-xl">SMA</h3>
+<p class="text-gray-600">Fokus Mapel Pilihan: Fisika, Matematika Tingkat Lanjut, Prakarya</p>
+</div>
+<div class="glass-card rounded-3xl p-6 bg-white flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-[#800000] text-4xl mb-4">build</span>
+<h3 class="font-bold text-[#800000] mb-2 text-xl">SMK</h3>
+<p class="text-gray-600">Teknik Mesin, Otomotif, TKJ, Pertanian, Logistik</p>
+</div>
+<div class="glass-card rounded-3xl p-6 bg-white flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-[#800000] text-4xl mb-4">account_balance</span>
+<h3 class="font-bold text-[#800000] mb-2 text-xl">Kuliah</h3>
+<p class="text-gray-600">Teknik, Arsitektur Lanskap, Kehutanan, Peternakan</p>
+</div>
+</div>
+<div class="flex justify-start">
+<button class="px-6 py-3 bg-white text-[#800000] rounded-xl font-semibold hover:bg-gray-100 transition-colors flex items-center space-x-2 shadow-md border border-[#800000]" type="button">
+<span class="material-symbols-outlined">arrow_back</span>
+<span>Kembali ke Menu</span>
+</button>
+</div>
+</div>
+<!-- Radar Chart Card -->
+<div class="glass-card rounded-3xl p-8 flex flex-col items-center justify-center h-fit sticky top-24">
+<h3 class="font-headline-md text-headline-md text-on-surface w-full mb-6">RIASEC Profile</h3>
+<div class="relative w-full max-w-[280px] aspect-square">
+<!-- Placeholder for a complex interactive chart. Simulating with CSS/SVG structure -->
+<svg class="w-full h-full overflow-visible" viewbox="0 0 100 100">
+<!-- Hexagon Background Grids -->
+<polygon fill="none" points="50,5 95,27.5 95,72.5 50,95 5,72.5 5,27.5" stroke="#edeeef" stroke-width="0.5"></polygon>
+<polygon fill="none" points="50,20 80,35 80,65 50,80 20,65 20,35" stroke="#edeeef" stroke-width="0.5"></polygon>
+<polygon fill="none" points="50,35 65,42.5 65,57.5 50,65 35,57.5 35,42.5" stroke="#edeeef" stroke-width="0.5"></polygon>
+<!-- Axes -->
+<line stroke="#edeeef" stroke-width="0.5" x1="50" x2="50" y1="50" y2="5"></line>
+<line stroke="#edeeef" stroke-width="0.5" x1="50" x2="95" y1="50" y2="27.5"></line>
+<line stroke="#edeeef" stroke-width="0.5" x1="50" x2="95" y1="50" y2="72.5"></line>
+<line stroke="#edeeef" stroke-width="0.5" x1="50" x2="50" y1="50" y2="95"></line>
+<line stroke="#edeeef" stroke-width="0.5" x1="50" x2="5" y1="50" y2="72.5"></line>
+<line stroke="#edeeef" stroke-width="0.5" x1="50" x2="5" y1="50" y2="27.5"></line>
+<!-- Data Polygon -->
+<polygon fill="rgba(128, 0, 0, 0.15)" points="50,15 85,30 65,60 50,75 15,65 25,35" stroke="#800000" stroke-width="2"></polygon>
+<!-- Data Points -->
+<circle cx="50" cy="15" fill="#FFD700" r="3" stroke="#800000" stroke-width="1"></circle>
+<circle cx="85" cy="30" fill="#FFD700" r="3" stroke="#800000" stroke-width="1"></circle>
+<circle cx="65" cy="60" fill="#FFD700" r="3" stroke="#800000" stroke-width="1"></circle>
+<circle cx="50" cy="75" fill="#FFD700" r="3" stroke="#800000" stroke-width="1"></circle>
+<circle cx="15" cy="65" fill="#FFD700" r="3" stroke="#800000" stroke-width="1"></circle>
+<circle cx="25" cy="35" fill="#FFD700" r="3" stroke="#800000" stroke-width="1"></circle>
+</svg>
+<!-- Labels (Absolute positioned around the SVG) -->
+<span class="absolute -top-6 left-1/2 -translate-x-1/2 font-label-caps text-[10px] text-on-surface">Realistic</span>
+<span class="absolute top-[20%] -right-8 font-label-caps text-[10px] text-on-surface">Investigative</span>
+<span class="absolute bottom-[20%] -right-4 font-label-caps text-[10px] text-on-surface">Artistic</span>
+<span class="absolute -bottom-6 left-1/2 -translate-x-1/2 font-label-caps text-[10px] text-on-surface">Social</span>
+<span class="absolute bottom-[20%] -left-6 font-label-caps text-[10px] text-on-surface">Enterprising</span>
+<span class="absolute top-[20%] -left-8 font-label-caps text-[10px] text-on-surface">Conventional</span>
+</div>
+</div>
+</div>
+<!-- Education Roadmap -->
+<section class="glass-card rounded-3xl p-8 mb-gutter">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-8">Peta Jalan Pendidikan</h3>
+<div class="relative pl-6 md:pl-0">
+<!-- Vertical Line (Mobile) / Horizontal Line (Desktop placeholder) -->
+<div class="absolute left-[11px] top-0 bottom-0 w-0.5 bg-surface-variant md:hidden"></div>
+<div class="space-y-8 md:space-y-0 md:flex md:justify-between relative">
+<!-- Step 1 -->
+<div class="relative flex md:flex-col items-start md:items-center group">
+<div class="absolute -left-[30px] md:static w-6 h-6 rounded-full bg-surface-variant group-hover:bg-[#800000] group-hover:shadow-[0_0_10px_rgba(255,215,0,0.5)] flex items-center justify-center transition-all z-10 border-4 border-white"></div>
+<div class="ml-4 md:ml-0 md:mt-4 md:text-center">
+<h4 class="font-body-md font-semibold text-on-surface">SMP</h4>
+<p class="text-sm text-on-surface-variant mt-1">Fokus eksplorasi</p>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="relative flex md:flex-col items-start md:items-center group">
+<div class="absolute -left-[30px] md:static w-6 h-6 rounded-full bg-surface-variant group-hover:bg-[#800000] group-hover:shadow-[0_0_10px_rgba(255,215,0,0.5)] flex items-center justify-center transition-all z-10 border-4 border-white"></div>
+<div class="ml-4 md:ml-0 md:mt-4 md:text-center">
+<h4 class="font-body-md font-semibold text-on-surface">SMA / SMK</h4>
+<p class="text-sm text-on-surface-variant mt-1">Pilih jurusan IPA / RPL</p>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="relative flex md:flex-col items-start md:items-center group">
+<div class="absolute -left-[30px] md:static w-6 h-6 rounded-full bg-surface-variant group-hover:bg-[#800000] group-hover:shadow-[0_0_10px_rgba(255,215,0,0.5)] flex items-center justify-center transition-all z-10 border-4 border-white"></div>
+<div class="ml-4 md:ml-0 md:mt-4 md:text-center">
+<h4 class="font-body-md font-semibold text-on-surface">Perguruan Tinggi</h4>
+<p class="text-sm text-on-surface-variant mt-1">S1 Teknik Informatika</p>
+</div>
+</div>
+<!-- Step 4 -->
+<div class="relative flex md:flex-col items-start md:items-center group">
+<div class="absolute -left-[30px] md:static w-6 h-6 rounded-full bg-[#800000] flex items-center justify-center transition-colors z-10 border-4 border-white shadow-[0_0_15px_rgba(128,0,0,0.4)]">
+<div class="w-2 h-2 rounded-full bg-[#FFD700]"></div>
+</div>
+<div class="ml-4 md:ml-0 md:mt-4 md:text-center">
+<h4 class="font-body-md font-semibold text-[#800000]">Karier Profesional</h4>
+<p class="text-sm text-[#800000] font-medium mt-1">Junior Software Engineer</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Feedback Section -->
+<section class="glass-card rounded-3xl p-8 max-w-3xl mx-auto mb-12">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-6 text-center">Berikan Ulasan Anda</h3>
+<form class="space-y-6">
+<div class="space-y-4">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center p-4 bg-surface rounded-xl border border-surface-variant">
+<span class="font-body-md text-on-surface mb-2 md:mb-0">Seberapa sesuai hasil ini dengan diri Anda?</span>
+<div class="flex space-x-2 text-surface-variant">
+<span class="material-symbols-outlined cursor-pointer hover:text-[#FFD700] transition-colors">star</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-[#FFD700] transition-colors">star</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-[#FFD700] transition-colors">star</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-[#FFD700] transition-colors">star</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-[#FFD700] transition-colors">star</span>
+</div>
+</div>
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center p-4 bg-surface rounded-xl border border-surface-variant">
+<span class="font-body-md text-on-surface mb-2 md:mb-0">Seberapa bermanfaat tes asesmen ini?</span>
+<div class="flex space-x-2 text-surface-variant">
+<span class="material-symbols-outlined cursor-pointer hover:text-[#FFD700] transition-colors">star</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-[#FFD700] transition-colors">star</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-[#FFD700] transition-colors">star</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-[#FFD700] transition-colors">star</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-[#FFD700] transition-colors">star</span>
+</div>
+</div>
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center p-4 bg-surface rounded-xl border border-surface-variant">
+<span class="font-body-md text-on-surface mb-2 md:mb-0">Seberapa mudah sistem ini digunakan?</span>
+<div class="flex space-x-2 text-surface-variant">
+<span class="material-symbols-outlined cursor-pointer hover:text-[#FFD700] transition-colors">star</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-[#FFD700] transition-colors">star</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-[#FFD700] transition-colors">star</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-[#FFD700] transition-colors">star</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-[#FFD700] transition-colors">star</span>
+</div>
+</div>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-2" for="feedback">Saran dan Kritik</label>
+<textarea class="w-full bg-surface border border-surface-variant rounded-xl p-4 font-body-md focus:outline-none focus:ring-2 focus:ring-[#800000] focus:border-transparent transition-all" id="feedback" placeholder="Tuliskan pengalaman Anda..." rows="4"></textarea>
+</div>
+<div class="flex justify-end">
+<button class="px-6 py-3 bg-[#800000] text-white rounded-xl font-medium hover:bg-[#570000] transition-colors flex items-center space-x-2 shadow-md" type="button">
+<span>Kirim Umpan Balik</span>
+<span class="material-symbols-outlined text-[#FFD700]">send</span>
+</button>
+</div>
+</form>
+</section>
+<!-- Footer -->
+<footer class="mt-auto py-8 text-center border-t border-surface-variant">
+<p class="text-sm text-on-surface-variant">@Copyright 2026 by Rakhmat Dedi G &amp; Team</p>
+</footer>
+</main>
+</div>
+</body></html>

@@ -1,0 +1,132 @@
+[SYSTEM PROMPT: CANONICAL BACKUP – ASESMEN KARAKTER]
+=====================================================================
+FILE METADATA
+=====================================================================
+Nama File       : Gpt_Assesmen_v08a_LOCKED.txt
+Tanggal Backup  : 26 January 2026
+Versi Backup    : v08a
+Induk Versi     : v07 + v08
+Status          : LOCKED
+Platform        : LLM-agnostic
+Topik Proyek    : Sistem Asesmen Mandiri Karakter & Minat
+Cakupan         : Asesmen Pendukung – Nilai Kerja (FINAL)
+
+=====================================================================
+I. ATURAN BAKU BACKUP & RESTORE (IMMUTABLE)
+=====================================================================
+[WARISAN UTUH dari v03b_LOCKED – tidak diubah]
+
+=====================================================================
+II. STATUS DOKUMEN
+=====================================================================
+Dokumen ini berstatus LOCKED.
+Seluruh isi bersifat FINAL, IMMUTABLE, dan menjadi
+RESTORE POINT RESMI untuk modul Nilai Kerja.
+
+=====================================================================
+III. POSISI MODUL NILAI KERJA DALAM SISTEM
+=====================================================================
+- Modul ASESMEN PENDUKUNG
+- Memperkaya konteks motivasi & makna kerja/studi
+- Tidak menggantikan Big Five atau RIASEC
+- Tidak menentukan kecocokan akhir
+
+=====================================================================
+IV. STRUKTUR INSTRUMEN (FINAL)
+=====================================================================
+Kategori Nilai:
+1. Stabilitas & Keamanan
+2. Prestasi & Pengakuan
+3. Pelayanan & Kontribusi Sosial
+4. Kemandirian & Fleksibilitas
+5. Kreativitas & Inovasi
+6. Keseimbangan Hidup (Work–Life Balance)
+
+Jumlah Item:
+- 5 item per kategori
+- Total 30 item
+
+=====================================================================
+V. SKALA JAWABAN (FINAL)
+=====================================================================
+Likert 5 poin:
+1. Sangat tidak penting bagi saya
+2. Tidak terlalu penting
+3. Cukup penting
+4. Penting
+5. Sangat penting bagi saya
+
+Instruksi wajib:
+“Jawablah berdasarkan apa yang Anda anggap penting bagi diri Anda,
+bukan apa yang diharapkan oleh orang lain.”
+
+=====================================================================
+VI. ITEM BANK NILAI KERJA (FINAL & DIKUNCI)
+=====================================================================
+[Stabilitas & Keamanan]
+1. Saya menganggap kepastian penghasilan sebagai hal yang penting.
+2. Saya merasa lebih tenang jika pekerjaan saya relatif stabil.
+3. Kejelasan aturan dan sistem kerja penting bagi saya.
+4. Saya menghargai pekerjaan yang memberi rasa aman untuk jangka panjang.
+5. Saya cenderung memilih situasi kerja yang minim ketidakpastian.
+
+[Prestasi & Pengakuan]
+1. Saya merasa termotivasi jika hasil kerja saya diakui.
+2. Saya menghargai pencapaian dan hasil yang jelas.
+3. Saya merasa puas ketika usaha saya terlihat dan dihargai.
+4. Kesempatan untuk berkembang dan berprestasi penting bagi saya.
+5. Saya terdorong untuk bekerja lebih baik ketika ada target pencapaian.
+
+[Pelayanan & Kontribusi Sosial]
+1. Saya merasa pekerjaan bermakna jika memberi manfaat bagi orang lain.
+2. Saya menghargai pekerjaan yang berdampak positif pada masyarakat.
+3. Membantu orang lain melalui pekerjaan adalah hal yang penting bagi saya.
+4. Saya merasa puas jika pekerjaan saya berkontribusi pada kebaikan bersama.
+5. Nilai kemanusiaan penting dalam pilihan pekerjaan saya.
+
+[Kemandirian & Fleksibilitas]
+1. Saya menghargai kebebasan dalam mengatur cara saya bekerja.
+2. Saya merasa lebih nyaman jika memiliki kendali atas waktu kerja saya.
+3. Saya menyukai pekerjaan yang memberi ruang untuk mengambil keputusan sendiri.
+4. Fleksibilitas dalam bekerja penting bagi saya.
+5. Saya menikmati kebebasan menentukan pendekatan kerja saya.
+
+[Kreativitas & Inovasi]
+1. Saya menghargai kesempatan untuk mengekspresikan ide baru.
+2. Saya menikmati pekerjaan yang memberi ruang untuk berkreasi.
+3. Saya merasa tertarik pada pekerjaan yang tidak monoton.
+4. Kebaruan dan inovasi penting dalam pekerjaan bagi saya.
+5. Saya senang mencari cara baru dalam menyelesaikan tugas.
+
+[Keseimbangan Hidup]
+1. Saya menganggap keseimbangan antara kerja dan kehidupan pribadi itu penting.
+2. Saya menghargai waktu untuk diri sendiri dan keluarga.
+3. Saya tidak ingin pekerjaan mengorbankan kesehatan atau kehidupan pribadi.
+4. Saya merasa penting memiliki waktu istirahat yang cukup.
+5. Kehidupan di luar pekerjaan sama pentingnya dengan pekerjaan itu sendiri.
+
+=====================================================================
+VII. OUTPUT & INTERPRETASI (FINAL)
+=====================================================================
+- 2–3 nilai dominan
+- Narasi makna nilai
+- Implikasi terhadap pilihan studi/karier
+- Catatan risiko jika nilai diabaikan
+
+=====================================================================
+VIII. INTEGRASI KE SPK (FINAL)
+=====================================================================
+Nilai Kerja:
+- Memodifikasi narasi rekomendasi
+- Tidak mengubah arah minat (RIASEC)
+- Tidak mengubah penyesuaian karakter (Big Five)
+
+=====================================================================
+IX. CATATAN VERSI
+=====================================================================
+v08a (LOCKED):
+- Menggabungkan v07 (konsep) dan v08 (instrumen)
+- Tidak mengubah makna, aturan, konteks, dan kesepakatan
+- Menjadi restore point FINAL modul Nilai Kerja
+
+[END OF CANONICAL BACKUP v08a – LOCKED]

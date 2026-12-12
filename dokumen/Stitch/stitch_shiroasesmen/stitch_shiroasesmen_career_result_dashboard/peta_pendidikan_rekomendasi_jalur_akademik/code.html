@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Peta Pendidikan - ShiroAsesmen</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-bright": "#f8f9fa",
+                      "outline-variant": "#e2bfb9",
+                      "on-tertiary": "#ffffff",
+                      "surface": "#f8f9fa",
+                      "on-error": "#ffffff",
+                      "surface-dim": "#d9dadb",
+                      "tertiary-container": "#243d5e",
+                      "background": "#f8f9fa",
+                      "on-secondary-fixed-variant": "#544600",
+                      "secondary-container": "#fcd400",
+                      "primary-container": "#800000",
+                      "primary": "#570000",
+                      "on-surface": "#191c1d",
+                      "error": "#ba1a1a",
+                      "secondary-fixed-dim": "#e9c400",
+                      "error-container": "#ffdad6",
+                      "on-tertiary-fixed-variant": "#2f486a",
+                      "on-primary-container": "#ff8371",
+                      "on-secondary-fixed": "#221b00",
+                      "on-secondary-container": "#6e5c00",
+                      "inverse-primary": "#ffb4a8",
+                      "surface-container": "#edeeef",
+                      "secondary": "#705d00",
+                      "on-primary-fixed": "#410000",
+                      "on-primary": "#ffffff",
+                      "surface-container-low": "#f3f4f5",
+                      "on-surface-variant": "#5a413d",
+                      "on-tertiary-container": "#8fa8cf",
+                      "surface-container-high": "#e7e8e9",
+                      "tertiary-fixed": "#d4e3ff",
+                      "tertiary": "#0a2747",
+                      "tertiary-fixed-dim": "#afc8f0",
+                      "primary-fixed-dim": "#ffb4a8",
+                      "surface-container-highest": "#e1e3e4",
+                      "on-tertiary-fixed": "#001c3a",
+                      "on-error-container": "#93000a",
+                      "primary-fixed": "#ffdad4",
+                      "on-background": "#191c1d",
+                      "inverse-on-surface": "#f0f1f2",
+                      "surface-variant": "#e1e3e4",
+                      "surface-tint": "#b22b1d",
+                      "inverse-surface": "#2e3132",
+                      "surface-container-lowest": "#ffffff",
+                      "outline": "#8e706c",
+                      "secondary-fixed": "#ffe16d",
+                      "on-secondary": "#ffffff",
+                      "on-primary-fixed-variant": "#8f0f07"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "stack-lg": "32px",
+                      "margin": "32px",
+                      "container-max": "1280px",
+                      "unit": "8px",
+                      "stack-md": "16px",
+                      "stack-xl": "64px",
+                      "stack-sm": "8px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "label-md": [
+                              "Inter"
+                      ],
+                      "headline-md": [
+                              "Inter"
+                      ],
+                      "display-lg": [
+                              "Inter"
+                      ],
+                      "headline-lg": [
+                              "Inter"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "1",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "800"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.5",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+            },
+          }
+        }
+      </script>
+<style>
+        .glass-effect {
+            backdrop-filter: blur(10px);
+        }
+      </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased overflow-x-hidden min-h-screen">
+<!-- SideNavBar -->
+<nav class="hidden md:flex h-screen w-64 fixed left-0 top-0 border-r border-surface-variant bg-surface-lowest shadow-sm z-50 flex-col py-6">
+<div class="px-6 mb-8 flex flex-col items-center">
+<img alt="Universitas Teknokrat Indonesia Logo" class="w-16 h-16 mb-4 rounded-full shadow-sm" data-alt="A highly detailed crest logo representing academic excellence, featuring a shield with deep maroon and gleaming gold elements. The crest is centered against a pristine white background, illuminated by soft, natural studio lighting. The design evokes authority, classical architecture, and modern technical achievement. Intricate gold laurels frame the central emblem, creating a high-contrast, premium aesthetic." src="https://lh3.googleusercontent.com/aida/ADBb0ugjbsS_enB8HwRFY0Q8pJZh1w7Y23ikW1MhCws9QlORJr7TEoDSe21FKez5SWVUZQC5_MUASBQ3qElNNepa-7e-BFrpOiMSYJdiA8DhZ879h0wGwY1aNjUnvc12udR40nC6CvCYCUR6P265yJYjWeRF29vaRQuNaERTMplWiwTSSbrjy-2E18cE-Qk2auB7PmnKR4cIWP5RPIoU4aJBJ_kHF6lZOAg4FYiwoCP9BBRPqr_PE0uN8c2DH9M"/>
+<h1 class="text-xl font-black tracking-tighter text-primary-container uppercase">ShiroAsesmen</h1>
+<p class="text-xs text-on-surface-variant mt-1 font-medium">Champion's University</p>
+</div>
+<div class="flex-1 flex flex-col gap-2 mt-4">
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant font-medium hover:bg-surface-container hover:text-primary-container transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant font-medium hover:bg-surface-container hover:text-primary-container transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="psychology">psychology</span>
+<span>Psychometrics</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-primary-container font-bold bg-surface-container-low border-r-4 border-primary-container" href="#">
+<span class="material-symbols-outlined" data-icon="map" data-weight="fill" style="font-variation-settings: 'FILL' 1;">map</span>
+<span>Peta Pendidikan</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant font-medium hover:bg-surface-container hover:text-primary-container transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="work">work</span>
+<span>Peta Profesi</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant font-medium hover:bg-surface-container hover:text-primary-container transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="trending_up">trending_up</span>
+<span>Pengembangan Diri</span>
+</a>
+</div>
+<div class="px-4 mt-auto">
+<button class="w-full flex items-center justify-center gap-2 px-4 py-2 bg-primary-container text-on-primary rounded-lg font-label-md text-label-md hover:bg-primary transition-colors shadow-sm">
+<span class="material-symbols-outlined text-sm">chat</span>
+                Feedback
+            </button>
+</div>
+</nav>
+<!-- Main Content Wrapper -->
+<div class="md:ml-64 flex-1 flex flex-col min-h-screen">
+<!-- TopNavBar -->
+<header class="sticky top-0 w-full z-40 border-b-2 border-primary-container/10 shadow-none bg-surface-lowest/80 glass-effect flex items-center justify-between px-8 py-3">
+<div class="hidden md:block text-lg font-bold text-primary-container tracking-tight">
+                ShiroAsesmen
+            </div>
+<div class="flex items-center gap-4">
+<button class="text-on-surface-variant hover:text-primary-container transition-colors p-2 rounded-full hover:bg-surface-container">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary-container transition-colors p-2 rounded-full hover:bg-surface-container">
+<span class="material-symbols-outlined" data-icon="help_outline">help_outline</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary-container transition-colors p-2 rounded-full hover:bg-surface-container">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+</button>
+</div>
+</header>
+<!-- Page Content -->
+<main class="p-8 max-w-[1280px] mx-auto w-full flex-1">
+<!-- Page Header -->
+<div class="mb-stack-xl mt-stack-md flex items-end justify-between">
+<div>
+<h1 class="font-display-lg text-display-lg text-primary-container mb-2">Peta Pendidikan</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">Rekomendasi jalur akademik yang dirancang khusus berdasarkan profil psikometrik Anda, memadukan potensi dengan peluang masa depan.</p>
+</div>
+</div>
+<!-- Section 1: Recommendations based on psychometrics -->
+<section class="mb-stack-xl">
+<div class="bg-surface-lowest rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.05)] border border-surface-variant overflow-hidden relative border-t-2 border-t-secondary-container">
+<div class="p-8 md:p-12 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div>
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-tertiary-container/10 text-tertiary-container rounded-full font-label-md text-label-md mb-6">
+<span class="material-symbols-outlined text-sm">psychology</span>
+                                Insight Psikometrik
+                            </div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-6">Kesesuaian Profil Akademik</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Berdasarkan hasil asesmen, Anda menunjukkan kecenderungan kuat pada pemikiran analitis terstruktur dan pemecahan masalah kompleks. Profil ini sangat selaras dengan disiplin ilmu yang membutuhkan logika deduktif dan pemahaman sistem.</p>
+<div class="space-y-4">
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 rounded-full bg-primary-container/10 text-primary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">analytics</span>
+</div>
+<div>
+<h4 class="font-headline-md text-base text-on-surface">Kekuatan Analitis</h4>
+<p class="font-body-md text-sm text-on-surface-variant">Kemampuan tinggi dalam mengurai masalah kompleks menjadi komponen terukur.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 rounded-full bg-secondary-container/20 text-on-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">lightbulb</span>
+</div>
+<div>
+<h4 class="font-headline-md text-base text-on-surface">Inovasi Sistem</h4>
+<p class="font-body-md text-sm text-on-surface-variant">Potensi besar dalam merancang solusi berbasis teknologi dan efisiensi proses.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="relative rounded-lg overflow-hidden h-80 lg:h-full min-h-[300px]">
+<img alt="Abstract visualization of cognitive mapping" class="absolute inset-0 w-full h-full object-cover" data-alt="A highly detailed abstract 3D visualization representing cognitive mapping and analytical thinking. The scene features interconnected glowing nodes, geometric structures, and flowing data streams in a clean, modern aesthetic. The color palette relies heavily on stark whites, subtle grays, and striking accents of deep maroon and luminous gold. The lighting is high-key and studio-quality, emphasizing clarity, technological advancement, and structured thought within a minimalist architectural space." src="https://lh3.googleusercontent.com/aida/ADBb0ujCStRbC-mL1Bkfc7T4ONnythyDKhzjIaRWOaerFwssRJ0I7uN1CtnOYlLAMeRPXkdez1R-eZyGrwoyoA6dCedxy2COXIMD_op_DwSkofRQxPPXZP5E_PUDhZ1cnIQej992gyj7c3P7ffegC3DEJku6UTy7MaKJZYw1QpjQ88BMtZTKQr13ElilJgFSVYBBaJZJqF7l1mSWGe1fQHptoI99xTzxuFDdpzbIkkePEK7XfNCyQftF--dGWELJBF62HtMQm0jPh5yelw"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 2: Dominant Educational Fields list -->
+<section class="mb-stack-xl">
+<h3 class="font-headline-lg text-headline-lg text-on-surface mb-8 border-b-2 border-surface-variant pb-4">Bidang Studi Dominan</h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Top Match -->
+<div class="bg-surface-lowest rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.05)] border border-surface-variant p-6 relative overflow-hidden flex flex-col group hover:shadow-lg transition-shadow border-t-2 border-t-secondary-container">
+<div class="absolute top-0 right-0 p-4">
+<div class="w-16 h-16 rounded-full bg-secondary-container/10 flex items-center justify-center border border-secondary-container/30">
+<span class="font-display-lg text-xl text-secondary font-bold">94%</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-4xl text-primary-container mb-4">memory</span>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-2">STEM &amp; Informatika</h4>
+<div class="mb-4 flex flex-wrap gap-2">
+<span class="px-2 py-1 bg-surface-container rounded text-xs font-label-md text-on-surface-variant">Sangat Cocok</span>
+<span class="px-2 py-1 bg-surface-container rounded text-xs font-label-md text-on-surface-variant">Prioritas 1</span>
+</div>
+<p class="font-body-md text-sm text-on-surface-variant mb-6 flex-1">Kombinasi skor logika tinggi dan ketelitian Anda menjadikan bidang Sains dan Teknologi Informasi sebagai pilihan utama yang paling direkomendasikan.</p>
+<button class="w-full py-2 border-2 border-secondary text-primary font-label-md rounded-lg hover:bg-secondary hover:text-on-secondary transition-colors mt-auto">Lihat Detail Program</button>
+</div>
+<!-- Second Match -->
+<div class="bg-surface-lowest rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.05)] border border-surface-variant p-6 relative overflow-hidden flex flex-col group hover:shadow-lg transition-shadow">
+<div class="absolute top-0 right-0 p-4">
+<div class="w-16 h-16 rounded-full bg-surface-container flex items-center justify-center">
+<span class="font-display-lg text-xl text-on-surface-variant font-bold">82%</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-4xl text-tertiary-container mb-4">storefront</span>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-2">Bisnis &amp; Manajemen</h4>
+<div class="mb-4 flex flex-wrap gap-2">
+<span class="px-2 py-1 bg-surface-container rounded text-xs font-label-md text-on-surface-variant">Cocok</span>
+<span class="px-2 py-1 bg-surface-container rounded text-xs font-label-md text-on-surface-variant">Prioritas 2</span>
+</div>
+<p class="font-body-md text-sm text-on-surface-variant mb-6 flex-1">Kemampuan analisis data Anda dapat diterapkan sangat baik dalam analisis bisnis, strategi manajemen, dan optimalisasi proses operasional.</p>
+<button class="w-full py-2 border border-surface-variant text-on-surface-variant font-label-md rounded-lg hover:bg-surface-container transition-colors mt-auto">Lihat Detail Program</button>
+</div>
+<!-- Third Match -->
+<div class="bg-surface-lowest rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.05)] border border-surface-variant p-6 relative overflow-hidden flex flex-col group hover:shadow-lg transition-shadow">
+<div class="absolute top-0 right-0 p-4">
+<div class="w-16 h-16 rounded-full bg-surface-container flex items-center justify-center">
+<span class="font-display-lg text-xl text-on-surface-variant font-bold">75%</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-4xl text-outline mb-4">architecture</span>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-2">Desain &amp; Rekayasa</h4>
+<div class="mb-4 flex flex-wrap gap-2">
+<span class="px-2 py-1 bg-surface-container rounded text-xs font-label-md text-on-surface-variant">Alternatif</span>
+</div>
+<p class="font-body-md text-sm text-on-surface-variant mb-6 flex-1">Meskipun bukan fokus utama, pemikiran terstruktur Anda memberikan landasan solid untuk rekayasa sistem atau desain arsitektural teknis.</p>
+<button class="w-full py-2 border border-surface-variant text-on-surface-variant font-label-md rounded-lg hover:bg-surface-container transition-colors mt-auto">Lihat Detail Program</button>
+</div>
+</div>
+</section>
+<!-- Section 3: Educational Pathways -->
+<section class="mb-stack-xl">
+<div class="flex items-center justify-between mb-8 border-b-2 border-surface-variant pb-4">
+<h3 class="font-headline-lg text-headline-lg text-on-surface">Peta Jalur Akademik (STEM)</h3>
+<div class="flex gap-2">
+<span class="px-3 py-1 bg-primary-container text-on-primary rounded-full text-xs font-label-md">Jalur Utama</span>
+<span class="px-3 py-1 bg-surface-container text-on-surface-variant rounded-full text-xs font-label-md">Sertifikasi</span>
+</div>
+</div>
+<div class="relative">
+<!-- Timeline Line -->
+<div class="absolute left-8 md:left-1/2 top-0 bottom-0 w-1 bg-surface-container-highest -translate-x-1/2 rounded-full"></div>
+<!-- Step 1 -->
+<div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group mb-12">
+<div class="absolute left-8 md:left-1/2 w-6 h-6 rounded-full bg-primary-container border-4 border-surface-lowest -translate-x-1/2 z-10"></div>
+<div class="w-full md:w-[calc(50%-3rem)] pl-16 md:pl-0 md:group-odd:pr-12 md:group-even:pl-12">
+<div class="bg-surface-lowest p-6 rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.05)] border border-surface-variant relative">
+<div class="absolute top-0 left-0 w-full h-1 bg-primary-container rounded-t-xl"></div>
+<span class="text-xs font-label-md text-primary-container mb-2 block">Tahap 1: Fondasi (Tahun 1-4)</span>
+<h4 class="font-headline-md text-lg text-on-surface mb-2">S1 Informatika / Ilmu Komputer</h4>
+<p class="font-body-md text-sm text-on-surface-variant">Fokus pada algoritma dasar, struktur data, dan rekayasa perangkat lunak. Gelar sarjana memberikan fondasi teoritis yang kuat.</p>
+</div>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="relative flex items-center justify-between md:justify-normal md:even:flex-row-reverse group mb-12">
+<div class="absolute left-8 md:left-1/2 w-6 h-6 rounded-full bg-secondary-container border-4 border-surface-lowest -translate-x-1/2 z-10"></div>
+<div class="w-full md:w-[calc(50%-3rem)] pl-16 md:pl-0 md:group-odd:pr-12 md:group-even:pl-12">
+<div class="bg-surface-lowest p-6 rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.05)] border border-surface-variant relative border-l-4 border-l-secondary-container md:border-l-0 md:border-r-4 md:border-r-secondary-container md:text-right">
+<span class="text-xs font-label-md text-secondary mb-2 block">Tahap 2: Spesialisasi (Tahun 4-5)</span>
+<h4 class="font-headline-md text-lg text-on-surface mb-2">Sertifikasi Profesional (AWS/Google)</h4>
+<p class="font-body-md text-sm text-on-surface-variant">Alternatif praktis sebelum S2. Mendapatkan sertifikasi Cloud atau Data Engineering untuk validasi skill industri secara cepat.</p>
+</div>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+<div class="absolute left-8 md:left-1/2 w-8 h-8 rounded-full bg-primary-container border-4 border-surface-lowest -translate-x-1/2 z-10 flex items-center justify-center">
+<span class="material-symbols-outlined text-[16px] text-on-primary">star</span>
+</div>
+<div class="w-full md:w-[calc(50%-3rem)] pl-16 md:pl-0 md:group-odd:pr-12 md:group-even:pl-12">
+<div class="bg-surface-lowest p-6 rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.05)] border border-secondary-container relative">
+<div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-secondary-container to-primary-container rounded-t-xl"></div>
+<span class="text-xs font-label-md text-primary-container mb-2 block">Tahap 3: Master (Tahun 5-7)</span>
+<h4 class="font-headline-md text-lg text-on-surface mb-2">S2 Data Science / AI</h4>
+<p class="font-body-md text-sm text-on-surface-variant">Puncak spesialisasi akademik. Fokus pada riset mendalam, machine learning lanjutan, dan kepemimpinan teknis.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+</div>
+<!-- Floating Feedback Window -->
+<div class="fixed bottom-6 right-6 md:right-24 z-50 flex flex-col items-end gap-4">
+<!-- Scroll to Top -->
+<button class="w-12 h-12 rounded-full bg-surface-lowest shadow-lg border border-surface-variant flex items-center justify-center text-on-surface-variant hover:text-primary-container hover:border-primary-container transition-colors">
+<span class="material-symbols-outlined">arrow_upward</span>
+</button>
+<!-- FAB Feedback -->
+<button class="flex items-center gap-2 px-6 py-3 bg-primary-container text-on-primary rounded-full shadow-lg font-label-md hover:bg-primary transition-colors border border-primary/20">
+<span class="material-symbols-outlined">rate_review</span>
+            Beri Masukan
+        </button>
+</div>
+</body></html>

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    function toggleFields(status) {
+        // Hide all dynamic containers
+        const containers = document.querySelectorAll('.dynamic-field-container');
+        containers.forEach(container => {
+            container.classList.remove('active');
+        });
+        
+        // Show the relevant one based on status
+        const targetId = 'fields_' + status;
+        const targetElement = document.getElementById(targetId);
+        if (targetElement) {
+            targetElement.classList.add('active');
+        }
+    }
+    
+    // Initialize state on load
+    window.addEventListener('DOMContentLoaded', () => {
+        const statusSelect = document.getElementById('status');
+        if (statusSelect) {
+            toggleFields(statusSelect.value);
+        }
+    });
+</script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .dynamic-field-container {
+            display: none;
+            opacity: 0;
+            transform: translateY(-10px);
+            transition: all 0.3s ease-out;
+        }
+        .dynamic-field-container.active {
+            display: grid;
+            opacity: 1;
+            transform: translateY(0);
+            animation: slideIn 0.3s ease-out forwards;
+        }
+        @keyframes slideIn {
+            from {
+                display: none;
+                opacity: 0;
+                transform: translateY(-10px);
+            }
+            to {
+                display: grid;
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-md border-b border-slate-200/50 shadow-sm shadow-indigo-500/10">
+<div class="flex justify-between items-center px-6 py-4 max-w-7xl mx-auto font-sans antialiased tracking-tight">
+<div class="text-2xl font-black bg-gradient-to-r from-purple-600 to-indigo-600 bg-clip-text text-transparent">
+            ShiroAsesmen
+        </div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-slate-600 font-medium hover:text-purple-500 transition-colors" href="#">Welcome</a>
+<a class="text-slate-600 font-medium hover:text-purple-500 transition-colors" href="#">Career Paths</a>
+<a class="text-slate-600 font-medium hover:text-purple-500 transition-colors" href="#">Insight</a>
+<a class="text-slate-600 font-medium hover:text-purple-500 transition-colors" href="#">Chat</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="px-6 py-2 rounded-full font-bold text-purple-600 border-2 border-purple-600 hover:bg-slate-50/50 transition-all active:scale-95 duration-150">
+                Sign In
+            </button>
+</div>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow pt-24 pb-16 px-6 flex items-center justify-center relative overflow-hidden">
+<!-- Abstract Decorative Elements -->
+<div class="absolute top-1/4 -left-20 w-96 h-96 bg-primary/10 rounded-full blur-3xl"></div>
+<div class="absolute bottom-1/4 -right-20 w-96 h-96 bg-secondary/10 rounded-full blur-3xl"></div>
+<div class="max-w-[640px] w-full z-10">
+<div class="glass-card border border-white/50 shadow-xl shadow-indigo-500/5 rounded-xl p-8 md:p-10">
+<div class="text-center mb-10">
+<h1 class="font-h1 text-h1 text-on-surface mb-2">Create Account</h1>
+<p class="font-body-md text-on-surface-variant">Start your assessment journey today with ShiroAsesmen.</p>
+</div>
+<form class="space-y-5"><div class="flex flex-col items-center mb-8">
+<div class="relative group">
+<label class="cursor-pointer flex flex-col items-center" for="profile_photo">
+<div class="w-32 h-32 rounded-full border-2 border-dashed border-outline-variant group-hover:border-primary bg-slate-50 flex items-center justify-center overflow-hidden transition-all">
+<span class="material-symbols-outlined text-4xl text-outline group-hover:text-primary">account_circle</span>
+</div>
+<div class="mt-3 flex items-center gap-2 text-primary font-semibold hover:text-purple-700 transition-colors">
+<span class="material-symbols-outlined text-sm">photo_camera</span>
+<span class="text-sm">Upload Photo</span>
+</div>
+</label>
+<input accept="image/*" class="hidden" id="profile_photo" name="profile_photo" type="file"/>
+</div>
+</div>
+<!-- Name and WhatsApp in a row -->
+<div class="grid md:grid-cols-2 gap-4">
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant block" for="full_name">Nama Lengkap</label>
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline group-focus-within:text-primary transition-colors">person</span>
+<input class="w-full pl-12 pr-4 py-3 bg-white border border-outline-variant rounded-lg focus:ring-2 focus:ring-primary-container focus:border-primary outline-none transition-all placeholder:text-outline/50" id="full_name" name="full_name" placeholder="John Doe" type="text"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant block" for="whatsapp">Nomor WhatsApp</label>
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline group-focus-within:text-primary transition-colors">call</span>
+<input class="w-full pl-12 pr-4 py-3 bg-white border border-outline-variant rounded-lg focus:ring-2 focus:ring-primary-container focus:border-primary outline-none transition-all placeholder:text-outline/50" id="whatsapp" name="whatsapp" placeholder="08123456789" type="tel"/>
+</div>
+</div>
+</div>
+<!-- Email -->
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant block" for="email">Email</label>
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline group-focus-within:text-primary transition-colors">mail</span>
+<input class="w-full pl-12 pr-4 py-3 bg-white border border-outline-variant rounded-lg focus:ring-2 focus:ring-primary-container focus:border-primary outline-none transition-all placeholder:text-outline/50" id="email" name="email" placeholder="name@company.com" type="email"/>
+</div>
+</div>
+<!-- Status Selection -->
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant block" for="status">Status Saat Ini</label>
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline group-focus-within:text-primary transition-colors">badge</span>
+<select class="w-full pl-12 pr-4 py-3 bg-white border border-outline-variant rounded-lg focus:ring-2 focus:ring-primary-container focus:border-primary outline-none transition-all appearance-none" id="status" name="status" onchange="toggleFields(this.value)">
+<option value="tidak_ada">Tidak ada</option>
+<option value="siswa">Siswa</option>
+<option value="mahasiswa">Mahasiswa</option>
+<option value="pekerja">Pekerja</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-outline pointer-events-none">expand_more</span>
+</div>
+</div>
+<!-- Dynamic Fields: Siswa -->
+<div class="dynamic-field-container grid md:grid-cols-2 gap-4" id="fields_siswa">
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant block" for="jenjang">Jenjang Sekolah</label>
+<div class="relative">
+<select class="w-full px-4 py-3 bg-white border border-outline-variant rounded-lg focus:ring-2 focus:ring-primary-container focus:border-primary outline-none transition-all appearance-none" id="jenjang">
+<option value="smp">SMP / sederajat</option>
+<option value="sma">SMA / SMK / sederajat</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-outline pointer-events-none">expand_more</span>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant block" for="nama_sekolah">Nama Sekolah</label>
+<input class="w-full px-4 py-3 bg-white border border-outline-variant rounded-lg focus:ring-2 focus:ring-primary-container focus:border-primary outline-none transition-all" id="nama_sekolah" placeholder="SMA Negeri 1 ..." type="text"/>
+</div>
+</div>
+<!-- Dynamic Fields: Mahasiswa -->
+<div class="dynamic-field-container grid md:grid-cols-2 gap-4" id="fields_mahasiswa">
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant block" for="prodi">Program Studi / Jurusan</label>
+<input class="w-full px-4 py-3 bg-white border border-outline-variant rounded-lg focus:ring-2 focus:ring-primary-container focus:border-primary outline-none transition-all" id="prodi" placeholder="Teknik Informatika" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant block" for="nama_kampus">Nama Kampus</label>
+<input class="w-full px-4 py-3 bg-white border border-outline-variant rounded-lg focus:ring-2 focus:ring-primary-container focus:border-primary outline-none transition-all" id="nama_kampus" placeholder="Universitas ..." type="text"/>
+</div>
+</div>
+<!-- Dynamic Fields: Pekerja -->
+<div class="dynamic-field-container grid md:grid-cols-2 gap-4" id="fields_pekerja">
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant block" for="bidang">Bidang Pekerjaan / Profesi</label>
+<input class="w-full px-4 py-3 bg-white border border-outline-variant rounded-lg focus:ring-2 focus:ring-primary-container focus:border-primary outline-none transition-all" id="bidang" placeholder="Software Engineer" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant block" for="perusahaan">Nama Perusahaan</label>
+<input class="w-full px-4 py-3 bg-white border border-outline-variant rounded-lg focus:ring-2 focus:ring-primary-container focus:border-primary outline-none transition-all" id="perusahaan" placeholder="PT. ..." type="text"/>
+</div>
+</div>
+<!-- Passwords in a row -->
+<div class="grid md:grid-cols-2 gap-4">
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant block" for="password">Kata Sandi</label>
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline group-focus-within:text-primary transition-colors">lock</span>
+<input class="w-full pl-12 pr-4 py-3 bg-white border border-outline-variant rounded-lg focus:ring-2 focus:ring-primary-container focus:border-primary outline-none transition-all placeholder:text-outline/50" id="password" name="password" placeholder="••••••••" type="password"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant block" for="confirm_password">Konfirmasi</label>
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline group-focus-within:text-primary transition-colors">lock_reset</span>
+<input class="w-full pl-12 pr-4 py-3 bg-white border border-outline-variant rounded-lg focus:ring-2 focus:ring-primary-container focus:border-primary outline-none transition-all placeholder:text-outline/50" id="confirm_password" name="confirm_password" placeholder="••••••••" type="password"/>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-3 pt-2">
+<input class="w-5 h-5 rounded border-outline-variant text-primary focus:ring-primary cursor-pointer" id="terms" type="checkbox"/>
+<label class="text-sm text-on-surface-variant" for="terms">Saya setuju dengan <a class="text-primary font-semibold hover:underline" href="#">Syarat &amp; Ketentuan</a></label>
+</div>
+<button class="w-full py-4 rounded-xl font-bold text-on-primary bg-gradient-to-r from-purple-600 to-indigo-600 hover:shadow-lg hover:shadow-primary/20 active:scale-[0.98] transition-all duration-150 mt-2" type="submit">
+                    Daftar
+                </button>
+</form>
+<div class="mt-8 pt-8 border-t border-slate-200/50 text-center">
+<p class="text-on-surface-variant">
+                    Sudah punya akun? 
+                    <a class="text-primary font-bold hover:underline ml-1" href="#">Login</a>
+</p>
+</div>
+</div>
+<!-- Trust Badges -->
+<div class="mt-8 flex justify-center items-center gap-8 opacity-60">
+<img alt="Trusted Partner" class="h-6 grayscale hover:grayscale-0 transition-all" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3v4k4bqf-lXHnSM2FdodSIugf5y-xWsasW98AcWSPjMrypyNY8dHWmftSLRE_IerRxAWU2vH0LsGrpYxBkP6P_4I67JJMLXOk1bF8UQtuSpk9ivfo0dhgvqTCQdksU2PWCAbfcvCd8RmFPlnAe4ntxKRNfiE88hYlDza3xwiHQZzU_eHafTxn_7g5BV6Cfx-lnVGMEjmJRbyGpikmQ0GA_q3TfF_4YL1Hi0vsM9VfyBAMngx65SGt9CECwdiRXZE1t7TPxMLTBv4"/>
+<img alt="Certified" class="h-8 grayscale hover:grayscale-0 transition-all" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5qbl4uiozLJmsGistBzS4LzWzY5kiLi3_FGjWegdRaSKFI-FhkyCnRUv9dSQNhpJRQEJ_olOBjypGTvJ-2qrFuKWH0OtL4gsxu-xDZHdSD14JygmmlTPOY1xOwqVewEXro0SVEC05JAvCQ_krTogB3enYxhcz88i21sD_s_uPYGr7SKbJAlEBEp-zHJ2LEZk7VRALlYWJX29xI6Vt4-ynYaS-sS6hDJg2ScIdecSLdD3pazkUeq5Z3RgNLbhHKr7t-GG2OxJ8RRg"/>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-slate-200 bg-slate-50">
+<div class="flex flex-col md:flex-row justify-between items-center py-8 px-6 max-w-7xl mx-auto space-y-4 md:space-y-0">
+<div class="flex flex-col items-center md:items-start space-y-2">
+<span class="font-bold text-slate-900">ShiroAsesmen</span>
+<p class="text-sm text-slate-500 text-center md:text-left">© 2026 ShiroAsesmen. All rights reserved. Developed by Rakhmat Dedi G.</p>
+</div>
+<div class="flex space-x-6 text-sm text-slate-500">
+<a class="hover:text-indigo-500 transition-colors hover:underline decoration-indigo-500 decoration-2 underline-offset-4" href="#">Privacy Policy</a>
+<a class="hover:text-indigo-500 transition-colors hover:underline decoration-indigo-500 decoration-2 underline-offset-4" href="#">Terms of Service</a>
+<a class="hover:text-indigo-500 transition-colors hover:underline decoration-indigo-500 decoration-2 underline-offset-4" href="#">Help Center</a>
+</div>
+</div>
+</footer>
+<script>
+    function toggleFields(status) {
+        // Hide all dynamic containers
+        const containers = document.querySelectorAll('.dynamic-field-container');
+        containers.forEach(container => {
+            container.classList.remove('active');
+        });
+        
+        // Show the relevant one based on status
+        const targetId = 'fields_' + status;
+        const targetElement = document.getElementById(targetId);
+        if (targetElement) {
+            targetElement.classList.add('active');
+        }
+    }
+    
+    // Initialize state on load
+    window.addEventListener('DOMContentLoaded', () => {
+        const statusSelect = document.getElementById('status');
+        if (statusSelect) {
+            toggleFields(statusSelect.value);
+        }
+    });
+</script>
+</body></html>

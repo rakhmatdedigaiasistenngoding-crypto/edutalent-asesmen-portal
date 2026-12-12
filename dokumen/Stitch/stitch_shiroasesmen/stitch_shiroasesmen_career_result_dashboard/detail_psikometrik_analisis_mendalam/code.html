@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ShiroAsesmen - Psychometrics</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+    
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+                  "surface-bright": "#f8f9fa",
+                  "outline-variant": "#e2bfb9",
+                  "on-tertiary": "#ffffff",
+                  "surface": "#f8f9fa",
+                  "on-error": "#ffffff",
+                  "surface-dim": "#d9dadb",
+                  "tertiary-container": "#243d5e",
+                  "background": "#f8f9fa",
+                  "on-secondary-fixed-variant": "#544600",
+                  "secondary-container": "#fcd400",
+                  "primary-container": "#800000",
+                  "primary": "#570000",
+                  "on-surface": "#191c1d",
+                  "error": "#ba1a1a",
+                  "secondary-fixed-dim": "#e9c400",
+                  "error-container": "#ffdad6",
+                  "on-tertiary-fixed-variant": "#2f486a",
+                  "on-primary-container": "#ff8371",
+                  "on-secondary-fixed": "#221b00",
+                  "on-secondary-container": "#6e5c00",
+                  "inverse-primary": "#ffb4a8",
+                  "surface-container": "#edeeef",
+                  "secondary": "#705d00",
+                  "on-primary-fixed": "#410000",
+                  "on-primary": "#ffffff",
+                  "surface-container-low": "#f3f4f5",
+                  "on-surface-variant": "#5a413d",
+                  "on-tertiary-container": "#8fa8cf",
+                  "surface-container-high": "#e7e8e9",
+                  "tertiary-fixed": "#d4e3ff",
+                  "tertiary": "#0a2747",
+                  "tertiary-fixed-dim": "#afc8f0",
+                  "primary-fixed-dim": "#ffb4a8",
+                  "surface-container-highest": "#e1e3e4",
+                  "on-tertiary-fixed": "#001c3a",
+                  "on-error-container": "#93000a",
+                  "primary-fixed": "#ffdad4",
+                  "on-background": "#191c1d",
+                  "inverse-on-surface": "#f0f1f2",
+                  "surface-variant": "#e1e3e4",
+                  "surface-tint": "#b22b1d",
+                  "inverse-surface": "#2e3132",
+                  "surface-container-lowest": "#ffffff",
+                  "outline": "#8e706c",
+                  "secondary-fixed": "#ffe16d",
+                  "on-secondary": "#ffffff",
+                  "on-primary-fixed-variant": "#8f0f07"
+          },
+          "borderRadius": {
+                  "DEFAULT": "0.25rem",
+                  "lg": "0.5rem",
+                  "xl": "0.75rem",
+                  "full": "9999px"
+          },
+          "spacing": {
+                  "stack-lg": "32px",
+                  "margin": "32px",
+                  "container-max": "1280px",
+                  "unit": "8px",
+                  "stack-md": "16px",
+                  "stack-xl": "64px",
+                  "stack-sm": "8px",
+                  "gutter": "24px"
+          },
+          "fontFamily": {
+                  "body-lg": [
+                          "Inter"
+                  ],
+                  "label-md": [
+                          "Inter"
+                  ],
+                  "headline-md": [
+                          "Inter"
+                  ],
+                  "display-lg": [
+                          "Inter"
+                  ],
+                  "headline-lg": [
+                          "Inter"
+                  ],
+                  "body-md": [
+                          "Inter"
+                  ]
+          },
+          "fontSize": {
+                  "body-lg": [
+                          "18px",
+                          {
+                                  "lineHeight": "1.6",
+                                  "fontWeight": "400"
+                          }
+                  ],
+                  "label-md": [
+                          "14px",
+                          {
+                                  "lineHeight": "1",
+                                  "letterSpacing": "0.05em",
+                                  "fontWeight": "600"
+                          }
+                  ],
+                  "headline-md": [
+                          "24px",
+                          {
+                                  "lineHeight": "1.3",
+                                  "fontWeight": "600"
+                          }
+                  ],
+                  "display-lg": [
+                          "48px",
+                          {
+                                  "lineHeight": "1.1",
+                                  "letterSpacing": "-0.02em",
+                                  "fontWeight": "800"
+                          }
+                  ],
+                  "headline-lg": [
+                          "32px",
+                          {
+                                  "lineHeight": "1.2",
+                                  "fontWeight": "700"
+                          }
+                  ],
+                  "body-md": [
+                          "16px",
+                          {
+                                  "lineHeight": "1.5",
+                                  "fontWeight": "400"
+                          }
+                  ]
+          }
+  },
+      },
+    }
+  </script>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased min-h-screen">
+<!-- SideNavBar -->
+<aside class="hidden md:flex h-screen w-64 fixed left-0 top-0 border-r border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 flex-col py-6 font-inter antialiased tracking-tight shadow-sm z-50">
+<div class="px-6 mb-8 flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center overflow-hidden shrink-0">
+<img alt="Universitas Teknokrat Indonesia Logo" class="w-full h-full object-cover" data-alt="A highly detailed circular logo of Universitas Teknokrat Indonesia, emphasizing an authoritative, classical yet modern academic aesthetic. The logo features intricate heraldic details in deep maroon and vibrant gold colors against a pristine white background. High contrast lighting enhances the metallic sheen of the gold elements. Set in a high-key light mode environment, conveying prestige, excellence, and a Champion's University spirit." src="https://lh3.googleusercontent.com/aida/ADBb0ugjbsS_enB8HwRFY0Q8pJZh1w7Y23ikW1MhCws9QlORJr7TEoDSe21FKez5SWVUZQC5_MUASBQ3qElNNepa-7e-BFrpOiMSYJdiA8DhZ879h0wGwY1aNjUnvc12udR40nC6CvCYCUR6P265yJYjWeRF29vaRQuNaERTMplWiwTSSbrjy-2E18cE-Qk2auB7PmnKR4cIWP5RPIoU4aJBJ_kHF6lZOAg4FYiwoCP9BBRPqr_PE0uN8c2DH9M"/>
+</div>
+<div>
+<h1 class="text-xl font-black tracking-tighter text-[#800000] dark:text-white uppercase leading-none">ShiroAsesmen</h1>
+<p class="text-xs text-zinc-500 font-medium mt-1">Champion's University</p>
+</div>
+</div>
+<nav class="flex-1 flex flex-col gap-1 px-2">
+<a class="flex items-center gap-3 px-4 py-3 text-zinc-600 dark:text-zinc-400 font-medium hover:text-[#800000] dark:hover:text-white hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-colors duration-200 rounded-lg scale-95 active:scale-90 transition-transform" href="#">
+<span aria-hidden="true" class="material-symbols-outlined">dashboard</span>
+        Dashboard
+      </a>
+<a aria-current="page" class="flex items-center gap-3 px-4 py-3 text-[#800000] dark:text-amber-400 font-bold bg-zinc-50 dark:bg-zinc-900 border-r-4 border-[#800000] dark:border-amber-500 rounded-l-lg scale-95 active:scale-90 transition-transform" href="#">
+<span aria-hidden="true" class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">psychology</span>
+        Psychometrics
+      </a>
+<a class="flex items-center gap-3 px-4 py-3 text-zinc-600 dark:text-zinc-400 font-medium hover:text-[#800000] dark:hover:text-white hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-colors duration-200 rounded-lg scale-95 active:scale-90 transition-transform" href="#">
+<span aria-hidden="true" class="material-symbols-outlined">map</span>
+        Peta Pendidikan
+      </a>
+<a class="flex items-center gap-3 px-4 py-3 text-zinc-600 dark:text-zinc-400 font-medium hover:text-[#800000] dark:hover:text-white hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-colors duration-200 rounded-lg scale-95 active:scale-90 transition-transform" href="#">
+<span aria-hidden="true" class="material-symbols-outlined">work</span>
+        Peta Profesi
+      </a>
+<a class="flex items-center gap-3 px-4 py-3 text-zinc-600 dark:text-zinc-400 font-medium hover:text-[#800000] dark:hover:text-white hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-colors duration-200 rounded-lg scale-95 active:scale-90 transition-transform" href="#">
+<span aria-hidden="true" class="material-symbols-outlined">trending_up</span>
+        Pengembangan Diri
+      </a>
+</nav>
+<div class="px-6 mt-auto">
+<button class="w-full py-3 px-4 bg-primary text-on-primary font-label-md text-label-md rounded-lg flex items-center justify-center gap-2 shadow-sm hover:bg-primary-container transition-colors focus:ring-2 focus:ring-offset-2 focus:ring-primary">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+        Feedback
+      </button>
+</div>
+</aside>
+<!-- TopNavBar -->
+<header class="sticky top-0 w-full z-40 border-b border-zinc-200 dark:border-zinc-800 bg-white/80 dark:bg-zinc-950/80 backdrop-blur-md font-inter text-sm font-semibold md:ml-64 shadow-none">
+<div class="flex items-center justify-between px-8 py-3 border-b-2 border-[#800000]/10 dark:border-white/5">
+<div class="flex items-center gap-4">
+<button class="md:hidden text-zinc-500 hover:text-[#800000]">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<div class="hidden md:block text-lg font-bold text-[#800000] dark:text-white">
+           ShiroAsesmen
+         </div>
+</div>
+<div class="flex items-center gap-6">
+<div class="relative hidden sm:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-zinc-400">search</span>
+<input class="pl-10 pr-4 py-2 bg-surface-container-low border border-zinc-200 rounded-full focus:ring-2 focus:ring-[#800000] focus:border-transparent outline-none w-64 transition-all" placeholder="Search..." type="text"/>
+</div>
+<div class="flex items-center gap-4 text-zinc-500 dark:text-zinc-400">
+<button class="hover:text-[#800000] hover:opacity-80 transition-opacity focus:ring-2 focus:ring-[#800000] rounded-full p-1">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="hover:text-[#800000] hover:opacity-80 transition-opacity focus:ring-2 focus:ring-[#800000] rounded-full p-1">
+<span class="material-symbols-outlined">help_outline</span>
+</button>
+<button class="hover:text-[#800000] hover:opacity-80 transition-opacity focus:ring-2 focus:ring-[#800000] rounded-full p-1">
+<span class="material-symbols-outlined">account_circle</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Canvas -->
+<main class="md:ml-64 pt-stack-lg pb-stack-xl px-4 sm:px-8 max-w-container-max mx-auto">
+<!-- Hero / Header -->
+<div class="mb-stack-lg">
+<h1 class="font-display-lg text-display-lg text-primary mb-stack-sm">Psychometrics Profile</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl">Comprehensive analysis of your professional inclinations based on the RIASEC model, detailing your strengths, challenges, and ideal work environments.</p>
+</div>
+<!-- Section 1: Kesimpulan Kondisi (Bento Grid) -->
+<section class="mb-stack-xl">
+<div class="flex items-center gap-3 mb-stack-md">
+<span class="material-symbols-outlined text-primary text-3xl">insights</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Kesimpulan Kondisi</h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter">
+<!-- Dominant Profile Card -->
+<div class="lg:col-span-2 bg-surface-container-lowest rounded-xl border border-surface-variant p-6 relative overflow-hidden shadow-[0_4px_20px_rgba(0,0,0,0.05)] border-t-[3px] border-t-primary">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary/5 rounded-full blur-3xl -mr-20 -mt-20"></div>
+<div class="flex flex-col sm:flex-row gap-6 items-start relative z-10">
+<div class="w-24 h-24 rounded-full bg-secondary-container flex items-center justify-center shrink-0 border-4 border-white shadow-sm">
+<span class="material-symbols-outlined text-secondary text-5xl" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<div>
+<div class="inline-flex items-center px-3 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-md text-label-md mb-3">
+                 Dominant Trait
+               </div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Investigative (I) &amp; Enterprising (E)</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">You exhibit a strong blend of analytical curiosity and leadership drive. You excel in environments that require complex problem-solving combined with strategic decision-making and persuasion.</p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div>
+<h4 class="font-label-md text-label-md text-primary mb-2 flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">check_circle</span> Strengths
+                   </h4>
+<ul class="space-y-2">
+<li class="font-body-md text-body-md text-on-surface-variant flex items-start gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-primary mt-2 shrink-0"></span> Logical Analysis
+                     </li>
+<li class="font-body-md text-body-md text-on-surface-variant flex items-start gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-primary mt-2 shrink-0"></span> Strategic Planning
+                     </li>
+<li class="font-body-md text-body-md text-on-surface-variant flex items-start gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-primary mt-2 shrink-0"></span> Persuasive Communication
+                     </li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-error mb-2 flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">warning</span> Challenges
+                   </h4>
+<ul class="space-y-2">
+<li class="font-body-md text-body-md text-on-surface-variant flex items-start gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-error mt-2 shrink-0"></span> Routine Tasks
+                     </li>
+<li class="font-body-md text-body-md text-on-surface-variant flex items-start gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-error mt-2 shrink-0"></span> Highly Structured Rules
+                     </li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Visual Anchor -->
+<div class="bg-surface-container-lowest rounded-xl border border-surface-variant overflow-hidden shadow-[0_4px_20px_rgba(0,0,0,0.05)] border-t-[3px] border-t-secondary-container">
+<img alt="Abstract representation of balance" class="w-full h-48 object-cover" data-alt="An abstract 3D rendering representing psychological balance and harmony. The composition features smooth, geometric spheres and pillars delicately balanced against each other in a minimalist, light-filled environment. The color palette is strictly high-key white and soft gray, accented with rich maroon (#800000) and metallic gold (#fcd400). Soft, diffused ambient lighting creates gentle shadows, evoking a sense of structural stability, precision, and modern classical elegance." src="https://lh3.googleusercontent.com/aida/ADBb0uitZW_TAFWeWhOgoBxU8DsAa3Yu75dfrOcaCjh4tZfaKWBCJfWE2kcwWFPfk3mKNLHTDdEUPErpEaB1oCpnEPROV_hycicVHefyIiVqeWrVDfPRL86CXeHLVtr5YpE7h7U68bjQEocxltmldtpJp5wQQwdO5LzsJ28G1qA8V3i9aEOcinahbkfR9oFySFKxYVwJqbsNNHy_Be6bmD_02hYQyXgUP2_Yt_AfrwgZNlN7cDipv8uQlhF0rvs"/>
+<div class="p-6">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">RIASEC Harmony</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Your profile indicates a unique tension between analytical depth (I) and action-oriented leadership (E), requiring a dynamic work environment.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 2: Domain Score Ranking -->
+<section class="mb-stack-xl">
+<div class="flex items-center gap-3 mb-stack-md">
+<span class="material-symbols-outlined text-primary text-3xl">bar_chart</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Domain Score Ranking</h2>
+</div>
+<div class="bg-surface-container-lowest rounded-xl border border-surface-variant p-8 shadow-[0_4px_20px_rgba(0,0,0,0.05)]">
+<div class="space-y-6">
+<!-- Bar Item -->
+<div>
+<div class="flex justify-between items-end mb-2">
+<span class="font-label-md text-label-md text-on-surface">Investigative (I)</span>
+<span class="font-label-md text-label-md text-primary">88%</span>
+</div>
+<div class="w-full bg-surface-container h-3 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 88%;"></div>
+</div>
+</div>
+<!-- Bar Item -->
+<div>
+<div class="flex justify-between items-end mb-2">
+<span class="font-label-md text-label-md text-on-surface">Enterprising (E)</span>
+<span class="font-label-md text-label-md text-primary">76%</span>
+</div>
+<div class="w-full bg-surface-container h-3 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full opacity-90" style="width: 76%;"></div>
+</div>
+</div>
+<!-- Bar Item -->
+<div>
+<div class="flex justify-between items-end mb-2">
+<span class="font-label-md text-label-md text-on-surface">Artistic (A)</span>
+<span class="font-label-md text-label-md text-primary">64%</span>
+</div>
+<div class="w-full bg-surface-container h-3 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full opacity-70" style="width: 64%;"></div>
+</div>
+</div>
+<!-- Bar Item -->
+<div>
+<div class="flex justify-between items-end mb-2">
+<span class="font-label-md text-label-md text-on-surface">Social (S)</span>
+<span class="font-label-md text-label-md text-primary">52%</span>
+</div>
+<div class="w-full bg-surface-container h-3 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full opacity-50" style="width: 52%;"></div>
+</div>
+</div>
+<!-- Bar Item -->
+<div>
+<div class="flex justify-between items-end mb-2">
+<span class="font-label-md text-label-md text-on-surface">Conventional (C)</span>
+<span class="font-label-md text-label-md text-primary">35%</span>
+</div>
+<div class="w-full bg-surface-container h-3 rounded-full overflow-hidden">
+<div class="bg-surface-variant h-full rounded-full" style="width: 35%;"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Deep Dive Explanations -->
+<section class="mb-stack-xl">
+<div class="flex items-center gap-3 mb-stack-md">
+<span class="material-symbols-outlined text-primary text-3xl">menu_book</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Domain Insights</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Insight Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl border border-surface-variant p-6 shadow-[0_4px_20px_rgba(0,0,0,0.05)] border-t-[2px] border-t-secondary-container hover:-translate-y-1 transition-transform duration-300">
+<div class="w-12 h-12 rounded-lg bg-primary-container/10 flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-primary">science</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3">The Investigative Mind</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">You are naturally drawn to complex problems. Your primary approach is analytical, preferring to understand the "why" before executing the "how". This makes you well-suited for roles requiring research, data analysis, or strategic formulation.</p>
+<div class="pt-4 border-t border-surface-variant">
+<span class="font-label-md text-label-md text-secondary">Career Impact:</span>
+<span class="font-body-md text-body-md text-on-surface-variant ml-2">High aptitude for R&amp;D, Consulting, and Systems Architecture.</span>
+</div>
+</div>
+<!-- Insight Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl border border-surface-variant p-6 shadow-[0_4px_20px_rgba(0,0,0,0.05)] border-t-[2px] border-t-secondary-container hover:-translate-y-1 transition-transform duration-300">
+<div class="w-12 h-12 rounded-lg bg-primary-container/10 flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-primary">lightbulb</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3">The Enterprising Drive</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Coupled with your analytical skills is a strong desire to lead and persuade. You are not content just finding the answer; you want to implement it and rally others around your vision. You thrive in competitive environments.</p>
+<div class="pt-4 border-t border-surface-variant">
+<span class="font-label-md text-label-md text-secondary">Career Impact:</span>
+<span class="font-body-md text-body-md text-on-surface-variant ml-2">Natural fit for Management, Entrepreneurship, and Executive Leadership.</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4: Work Environment Preference -->
+<section class="mb-stack-xl">
+<div class="flex items-center gap-3 mb-stack-md">
+<span class="material-symbols-outlined text-primary text-3xl">domain</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Work Environment Preference</h2>
+</div>
+<div class="bg-surface-container-lowest rounded-xl border border-surface-variant overflow-hidden shadow-[0_4px_20px_rgba(0,0,0,0.05)] flex flex-col md:flex-row">
+<div class="md:w-1/3 relative min-h-[250px]">
+<img alt="Modern workspace" class="absolute inset-0 w-full h-full object-cover" data-alt="A bright, modern, high-end office workspace reflecting a 'techno-classical' aesthetic. The room features expansive windows letting in soft natural light, minimalist white desks, and ergonomic chairs. A prominent marble pillar subtly hints at classical architecture. Accents of maroon (#800000) in the upholstery and gold (#fcd400) desk lamps add warmth and prestige. The environment feels structured, clean, and highly professional, optimized for deep analytical work and strategic meetings." src="https://lh3.googleusercontent.com/aida/ADBb0ujCStRbC-mL1Bkfc7T4ONnythyDKhzjIaRWOaerFwssRJ0I7uN1CtnOYlLAMeRPXkdez1R-eZyGrwoyoA6dCedxy2COXIMD_op_DwSkofRQxPPXZP5E_PUDhZ1cnIQej992gyj7c3P7ffegC3DEJku6UTy7MaKJZYw1QpjQ88BMtZTKQr13ElilJgFSVYBBaJZJqF7l1mSWGe1fQHptoI99xTzxuFDdpzbIkkePEK7XfNCyQftF--dGWELJBF62HtMQm0jPh5yelw"/>
+</div>
+<div class="p-8 md:w-2/3 flex flex-col justify-center">
+<div class="inline-flex items-center px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-md text-label-md mb-4 w-fit">
+            Semi-Structured / Dynamic
+          </div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-4">The Ideal Professional Habitat</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-6">
+            Your optimal environment balances intellectual freedom with clear, strategic goals. You require autonomy to investigate and innovate, but you also need a platform to present ideas and lead initiatives. Highly rigid, bureaucratic structures will stifle your drive, while completely unstructured environments may lack the strategic focus you crave.
+          </p>
+<ul class="space-y-3">
+<li class="flex items-center gap-3 font-body-md text-on-surface">
+<span class="material-symbols-outlined text-primary">done</span> Access to data and strategic resources
+             </li>
+<li class="flex items-center gap-3 font-body-md text-on-surface">
+<span class="material-symbols-outlined text-primary">done</span> Opportunities for leadership and persuasion
+             </li>
+<li class="flex items-center gap-3 font-body-md text-on-surface">
+<span class="material-symbols-outlined text-primary">done</span> Minimal repetitive, administrative tasks
+             </li>
+</ul>
+</div>
+</div>
+</section>
+</main>
+<!-- Floating Feedback Button (UI Request) -->
+<button aria-label="Provide Feedback" class="fixed bottom-6 right-6 w-14 h-14 bg-primary text-on-primary rounded-full shadow-[0_0_15px_rgba(252,212,0,0.3)] flex items-center justify-center hover:bg-primary-container transition-transform hover:scale-105 z-50 focus:ring-4 focus:ring-secondary-container/50 border-2 border-secondary-container">
+<span class="material-symbols-outlined text-2xl">rate_review</span>
+</button>
+<!-- Scroll to Top Button (UI Request) -->
+<button aria-label="Scroll to top" class="fixed bottom-24 right-6 w-10 h-10 bg-surface-container text-on-surface-variant rounded-full shadow-sm flex items-center justify-center hover:bg-surface-variant transition-colors z-50 focus:ring-2 focus:ring-primary">
+<span class="material-symbols-outlined text-xl">arrow_upward</span>
+</button>
+</body></html>

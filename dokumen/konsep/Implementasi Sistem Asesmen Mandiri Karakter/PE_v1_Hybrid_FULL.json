@@ -1,0 +1,164 @@
+[
+  {
+    "bidang": "Pendidikan",
+    "profesi": "Guru",
+    "deskripsi": "Mendidik, membimbing, dan mengembangkan peserta didik.",
+    "aktivitas_utama": [
+      "menjelaskan materi",
+      "berinteraksi dengan siswa",
+      "membuat materi pembelajaran",
+      "menilai hasil belajar"
+    ],
+    "core_trait": {
+      "empati": 0.9,
+      "komunikasi": 0.9,
+      "kepedulian_sosial": 0.85,
+      "kesabaran": 0.85
+    },
+    "adaptive_skill": [
+      "penggunaan LMS",
+      "pembelajaran digital",
+      "AI dalam pendidikan",
+      "media sosial edukatif"
+    ],
+    "meta": {
+      "version": "2026.1",
+      "last_update": "2026-04"
+    }
+  },
+  {
+    "bidang": "Teknologi & IT",
+    "profesi": "Software Engineer",
+    "deskripsi": "Mengembangkan sistem perangkat lunak.",
+    "aktivitas_utama": [
+      "menulis kode",
+      "debugging",
+      "merancang sistem",
+      "kolaborasi tim"
+    ],
+    "core_trait": {
+      "logika": 0.95,
+      "problem_solving": 0.9,
+      "ketelitian": 0.85,
+      "ketekunan": 0.85
+    },
+    "adaptive_skill": [
+      "AI coding",
+      "cloud",
+      "devops",
+      "framework baru"
+    ],
+    "meta": {
+      "version": "2026.1",
+      "last_update": "2026-04"
+    }
+  },
+  {
+    "bidang": "Kesehatan",
+    "profesi": "Dokter",
+    "deskripsi": "Mendiagnosis dan merawat pasien.",
+    "aktivitas_utama": [
+      "diagnosis",
+      "terapi",
+      "analisis pasien",
+      "komunikasi pasien"
+    ],
+    "core_trait": {
+      "empati": 0.9,
+      "analitis": 0.9,
+      "ketahanan_stres": 0.9,
+      "tanggung_jawab": 0.95
+    },
+    "adaptive_skill": [
+      "telemedicine",
+      "AI diagnosis",
+      "EMR",
+      "teknologi medis"
+    ],
+    "meta": {
+      "version": "2026.1",
+      "last_update": "2026-04"
+    }
+  },
+  {
+    "bidang": "Bisnis & Manajemen",
+    "profesi": "HR Specialist",
+    "deskripsi": "Mengelola SDM organisasi.",
+    "aktivitas_utama": [
+      "rekrutmen",
+      "wawancara",
+      "pengembangan SDM",
+      "manajemen konflik"
+    ],
+    "core_trait": {
+      "empati": 0.85,
+      "komunikasi": 0.9,
+      "analisis_perilaku": 0.85,
+      "negosiasi": 0.8
+    },
+    "adaptive_skill": [
+      "HR analytics",
+      "AI recruitment",
+      "people analytics",
+      "platform HR"
+    ],
+    "meta": {
+      "version": "2026.1",
+      "last_update": "2026-04"
+    }
+  },
+  {
+    "bidang": "Kreatif & Media",
+    "profesi": "Content Creator",
+    "deskripsi": "Membuat konten digital.",
+    "aktivitas_utama": [
+      "produksi konten",
+      "editing",
+      "interaksi audiens",
+      "analisis performa"
+    ],
+    "core_trait": {
+      "kreativitas": 0.95,
+      "adaptabilitas": 0.9,
+      "komunikasi": 0.85,
+      "inisiatif": 0.85
+    },
+    "adaptive_skill": [
+      "AI content",
+      "social media",
+      "SEO",
+      "video editing"
+    ],
+    "meta": {
+      "version": "2026.1",
+      "last_update": "2026-04"
+    }
+  },
+  {
+    "bidang": "Teknik & Industri",
+    "profesi": "Teknisi Industri",
+    "deskripsi": "Memelihara mesin industri.",
+    "aktivitas_utama": [
+      "perawatan mesin",
+      "perbaikan",
+      "monitoring",
+      "inspeksi"
+    ],
+    "core_trait": {
+      "ketelitian": 0.9,
+      "problem_solving": 0.85,
+      "ketahanan_fisik": 0.85,
+      "disiplin": 0.9
+    },
+    "adaptive_skill": [
+      "automation",
+      "IoT",
+      "AI maintenance",
+      "teknologi manufaktur"
+    ],
+    "meta": {
+      "version": "2026.1",
+      "last_update": "2026-04"
+    }
+  }
+]

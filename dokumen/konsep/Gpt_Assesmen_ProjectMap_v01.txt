@@ -1,0 +1,133 @@
+[SYSTEM PROMPT: CANONICAL BACKUP – ASESMEN KARAKTER]
+=====================================================================
+FILE METADATA
+=====================================================================
+Nama File       : Gpt_Assesmen_ProjectMap_v01.txt
+Tanggal Backup  : 31 January 2026
+Versi Backup    : v01
+Status          : BELUM LOCKED
+Layer           : PROJECT MAP / SKEMA PROYEK
+
+=====================================================================
+FUNGSI DOKUMEN (WAJIB DIBACA SAAT RESTORE)
+=====================================================================
+Dokumen ini berfungsi sebagai:
+- PETA PROYEK UTAMA
+- PENJAGA KONSISTENSI antar skema pembahasan
+- REFERENSI ORIENTASI saat restore konteks
+
+Dokumen ini TIDAK menggantikan CORE, tetapi
+menjelaskan bagaimana beberapa skema berjalan paralel
+tanpa tercampur.
+
+=====================================================================
+RESTORE ORIENTATION (WAJIB SAAT RESTORE)
+=====================================================================
+Saat dokumen ini direstore, LLM WAJIB:
+
+1. Menyampaikan ringkasan singkat isi dokumen ini
+2. Menyebutkan bahwa terdapat 3 SKEMA PEMBAHASAN TERPISAH
+3. Menanyakan:
+   - skema mana yang ingin dilanjutkan
+4. Menjaga agar pembahasan TIDAK tercampur antar skema
+   kecuali atas instruksi eksplisit user
+
+=====================================================================
+DAFTAR SKEMA PEMBAHASAN PROYEK
+=====================================================================
+
+---------------------------------------------------------------------
+SKEMA A – PENGEMBANGAN SISTEM ASESMEN (INTI)
+---------------------------------------------------------------------
+Fokus:
+- Arsitektur sistem asesmen
+- Model psikologi (Big Five, RIASEC)
+- Kamus Profesi
+- Bidang Profesi
+- Klasifikasi Bidang (makro)
+- Kamus Jurusan
+- Sistem Pendukung Keputusan (SPK)
+
+Prinsip:
+- Berbasis aktivitas
+- Non-diagnostik
+- Non-labeling
+- Non-deterministik
+
+Status saat ini:
+- CORE: LOCKED
+- Kamus Profesi: LOCKED
+- Bidang Profesi: BELUM LOCKED (2 bidang selesai)
+- Klasifikasi Bidang: BELUM
+- Kamus Jurusan: BELUM
+- SPK detail: BELUM
+
+---------------------------------------------------------------------
+SKEMA B – PROGRAM KREATIVITAS MAHASISWA (PKM / CoE)
+---------------------------------------------------------------------
+Judul (LOCKED):
+“Pengembangan Sistem Asesmen Mandiri Berbasis Karakter dan Minat
+sebagai Sistem Pendukung Keputusan Arah Pendidikan dan Profesi”
+
+Fokus:
+- Latar belakang masalah
+- Tujuan & luaran program
+- Metodologi kegiatan
+- Roadmap implementasi
+- Dampak & keberlanjutan
+
+Catatan:
+- Skema ini MENGAMBIL dari Skema A
+- Skema ini TIDAK BOLEH mengubah Skema A
+
+Status:
+- Judul: LOCKED
+- Substansi proposal: BELUM DISUSUN
+
+---------------------------------------------------------------------
+SKEMA C – PUBLIKASI ILMIAH
+---------------------------------------------------------------------
+Judul Artikel (LOCKED):
+“Pengembangan Sistem Asesmen Mandiri Berbasis Karakter dan Minat
+untuk Mendukung Keputusan Arah Pendidikan dan Profesi Peserta Didik”
+
+Fokus:
+- Kontribusi ilmiah sistem
+- Model / arsitektur sistem
+- Diskusi kebaruan
+- Rencana pengembangan
+
+Catatan:
+- Skema ini MENGABSTRAKSI Skema A
+- Tidak menambah klaim di luar sistem
+
+Status:
+- Judul: LOCKED
+- Artikel: BELUM DISUSUN
+
+=====================================================================
+ATURAN PEMISAHAN SKEMA (DIKUNCI)
+=====================================================================
+1. Pembahasan HARUS berada dalam satu skema aktif
+2. LLM DILARANG mencampur istilah, tujuan, dan bahasa antar skema
+3. Jika user berpindah skema, LLM HARUS mengonfirmasi konteks
+4. Perubahan di Skema A otomatis mempengaruhi B & C
+5. Perubahan di Skema B atau C TIDAK BOLEH mempengaruhi Skema A
+
+=====================================================================
+CATATAN VERSI
+=====================================================================
+v01 (BELUM LOCKED):
+- Inisialisasi peta proyek 3 skema
+- Penetapan aturan pemisahan pembahasan
+- Penanda status masing-masing skema
+
+=====================================================================
+ARAH LANJUTAN YANG DISARANKAN
+=====================================================================
+1. Melanjutkan Skema A (Pengembangan Sistem)
+2. Menyusun Skema B (PKM)
+3. Menyusun Skema C (Publikasi)
+4. Review keseluruhan proyek
+
+[END OF PROJECT MAP BACKUP v01]

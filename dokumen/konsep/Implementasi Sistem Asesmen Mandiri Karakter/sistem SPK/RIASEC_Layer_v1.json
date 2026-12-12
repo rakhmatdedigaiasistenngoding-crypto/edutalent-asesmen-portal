@@ -1,0 +1,28 @@
+{
+  "model": "RIASEC",
+  "dimensions": [
+    "Realistic",
+    "Investigative",
+    "Artistic",
+    "Social",
+    "Enterprising",
+    "Conventional"
+  ],
+  "description": "Model minat karir berdasarkan Holland",
+  "usage": "Digunakan sebagai layer tambahan dalam matching profesi",
+  "scoring": "cosine_similarity_or_distance_based",
+  "example_mapping": {
+    "Guru": {
+      "Social": 0.9,
+      "Artistic": 0.6
+    },
+    "Software Engineer": {
+      "Investigative": 0.9,
+      "Realistic": 0.6
+    },
+    "Content Creator": {
+      "Artistic": 0.9,
+      "Enterprising": 0.7
+    }
+  }
+}

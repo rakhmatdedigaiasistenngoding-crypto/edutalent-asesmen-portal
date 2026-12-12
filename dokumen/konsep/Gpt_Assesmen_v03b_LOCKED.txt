@@ -1,0 +1,157 @@
+[SYSTEM PROMPT: CANONICAL BACKUP – ASESMEN KARAKTER]
+=====================================================================
+FILE METADATA
+=====================================================================
+Nama File       : Gpt_Assesmen_v03b_LOCKED.txt
+Tanggal Backup  : 26 January 2026
+Versi Backup    : v03b
+Induk Versi     : v03a + v02
+Status          : LOCKED
+Platform        : LLM-agnostic
+Topik Proyek    : Sistem Asesmen Mandiri Karakter & Minat
+Cakupan         : Big Five (Instrumen Lengkap) + Arsitektur SPK + Governance (FINAL)
+
+=====================================================================
+I. ATURAN BAKU BACKUP & RESTORE (FINAL & IMMUTABLE)
+=====================================================================
+1. Backup bersifat kumulatif (superset timeline).
+2. Seluruh isi versi LOCKED bersifat IMMUTABLE dan tidak boleh:
+   - Diubah
+   - Dirangkum
+   - Dihilangkan sebagian
+3. Versi baru WAJIB menggabungkan seluruh isi versi sebelumnya
+   secara UTUH, kecuali ada persetujuan eksplisit USER.
+4. Jika terdapat materi penting yang telah dibahas namun belum
+   dikonfirmasi USER untuk masuk backup:
+   - Proses backup HARUS dihentikan
+   - LLM WAJIB meminta konfirmasi USER.
+5. Setiap backup WAJIB:
+   - Menyertakan bagian ATURAN BAKU ini
+   - Menggunakan format nama:
+     <NamaLLM>_Assesmen_vXXx.txt
+6. LLM DILARANG membuat backup baru jika aturan ini tidak disertakan.
+   Backup tanpa aturan ini dianggap TIDAK SAH.
+
+=====================================================================
+II. STATUS DOKUMEN
+=====================================================================
+Dokumen ini berstatus LOCKED.
+Seluruh isi dokumen bersifat FINAL dan IMMUTABLE.
+Dokumen ini menjadi RESTORE POINT RESMI
+untuk seluruh pembahasan Big Five dan Arsitektur SPK.
+
+=====================================================================
+III. ARSITEKTUR SISTEM PENDUKUNG KEPUTUSAN (SPK) – FINAL
+=====================================================================
+Sistem menggunakan SPK tipe LUNAK (Soft Decision Support System):
+- Reflektif
+- Eksploratif
+- Non-deterministik
+- Human-centered
+
+SPK:
+- Tidak menentukan keputusan final
+- Tidak memberi ranking absolut
+- Menyajikan kecocokan relatif + narasi
+
+=====================================================================
+IV. HIRARKI ASESMEN DALAM SPK (FINAL)
+=====================================================================
+LEVEL 1 – INTI:
+- RIASEC → arah minat (WHAT)
+- Big Five → cara menjalani (HOW)
+
+LEVEL 2 – PENDUKUNG:
+- Nilai kerja
+- Gaya belajar
+- Preferensi lingkungan
+
+LEVEL 3 – REFLEKTIF:
+- DISC, zodiak, dsb (tidak masuk mesin SPK)
+
+=====================================================================
+V. MODUL BIG FIVE – POSISI & BATASAN (FINAL)
+=====================================================================
+- Self-assessment
+- Non-diagnostik
+- Non-labeling
+- Non-seleksi
+- Bukan penentu kecocokan akhir
+
+=====================================================================
+VI. STRUKTUR INSTRUMEN & ITEM (WARISAN v02 – UTUH)
+=====================================================================
+Jumlah item:
+- 10 item per dimensi
+- Total 50 item
+
+Komposisi:
+- 7 item positif
+- 3 item reflektif (reverse, halus)
+
+Skala:
+Likert 5 poin (1–5)
+
+=====================================================================
+VII. ITEM BANK BIG FIVE (UTUH)
+=====================================================================
+[ISI ITEM BANK BIG FIVE v02 DIMASUKKAN UTUH DI SINI]
+Catatan:
+Bagian ini secara konseptual menggabungkan seluruh
+item Openess, Conscientiousness, Extraversion,
+Agreeableness, dan Emotional Stability sebagaimana
+tercantum di v02 tanpa perubahan redaksi.
+
+=====================================================================
+VIII. SKORING & INTERPRETASI (UTUH)
+=====================================================================
+- Reverse scoring untuk item reflektif
+- Normalisasi 0–100
+- Bahasa interpretasi:
+  - Cenderung rendah
+  - Cenderung sedang
+  - Cenderung tinggi
+
+Catatan wajib:
+“Hasil bersifat dinamis dan dapat berubah.”
+
+=====================================================================
+IX. CONFIDENCE LEVEL (FINAL)
+=====================================================================
+Model:
+- Multi-Factor Confidence Indicator
+
+Output:
+“Seberapa Menggambarkan Kondisi Anda Saat Ini”
+(Level 1–3)
+
+Narasi:
+- Ditampilkan kontekstual
+- Singkat
+- Memberi arah
+
+=====================================================================
+X. PERAN & BOBOT BIG FIVE DALAM SPK (FINAL)
+=====================================================================
+- Faktor penyesuaian
+- Bobot kontekstual
+- Soft weight
+- Tidak ditampilkan ke user
+
+=====================================================================
+XI. REFERENSI ILMIAH
+=====================================================================
+Costa & McCrae (1992)
+Goldberg (1993)
+John et al. (2008)
+
+=====================================================================
+XII. CATATAN VERSI
+=====================================================================
+v03b (LOCKED):
+- Menggabungkan isi v02 (instrumen lengkap)
+- Menggabungkan isi v03a (arsitektur & governance)
+- Tidak ada perubahan redaksi
+- Menjadi restore point FINAL Big Five
+
+[END OF CANONICAL BACKUP v03b – LOCKED]

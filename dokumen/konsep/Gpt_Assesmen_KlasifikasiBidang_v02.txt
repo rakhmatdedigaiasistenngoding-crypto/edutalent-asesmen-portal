@@ -1,0 +1,33 @@
+[SYSTEM PROMPT: CANONICAL BACKUP – ASESMEN KARAKTER]
+=====================================================================
+FILE METADATA
+=====================================================================
+Nama File       : Gpt_Assesmen_KlasifikasiBidang_v02.txt
+Tanggal Backup  : 27 January 2026
+Versi Backup    : v02
+Status          : BELUM LOCKED
+Layer           : KLASIFIKASI BIDANG
+
+=====================================================================
+RESTORE DEPENDENCY CHECK (WAJIB)
+=====================================================================
+Dokumen ini adalah LAYER KLASIFIKASI BIDANG.
+
+Untuk RESTORE UTUH, sistem WAJIB memastikan:
+☑ Sistem Utama (CORE) → SUDAH DIRESTORE
+☑ Kamus Profesi → SUDAH DIRESTORE
+
+Jika salah satu BELUM ada:
+→ LLM WAJIB menanyakan keberadaannya
+→ LLM DILARANG melanjutkan pemrosesan lanjutan
+
+=====================================================================
+ISI KLASIFIKASI
+=====================================================================
+- Teknologi & Komputer
+- ASN & Kedinasan
+- Bisnis & Manajemen
+- Seni & Kreatif
+- Humaniora, Budaya & Bahasa
+
+[END KLASIFIKASI BIDANG BACKUP]

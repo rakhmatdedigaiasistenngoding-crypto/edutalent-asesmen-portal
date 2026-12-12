@@ -1,0 +1,11 @@
+{
+  "model": "weighted_matching",
+  "description": "Menghitung kecocokan antara user trait dan core_trait profesi",
+  "formula": "score = sum(user_trait[i] * profession_trait[i]) / sum(weight)",
+  "normalization": "0-1",
+  "threshold": {
+    "high_match": 0.8,
+    "medium_match": 0.6,
+    "low_match": 0.4
+  }
+}

@@ -1,0 +1,136 @@
+Gpt_Assesmen_ProfessionEngine_v04_LOCKED Status: LOCKED Tanggal: 2026
+Cakupan: Domain Bisnis & Manajemen
+
+==================================================== I. TUJUAN DOMAIN
+====================================================
+
+Domain Bisnis & Manajemen menampung profesi yang berorientasi pada:
+
+-   Nilai ekonomi
+-   Strategi & pengambilan keputusan
+-   Pengelolaan sumber daya
+-   Pertumbuhan usaha
+-   Manajemen tim & target
+
+Domain ini dibedakan berdasarkan fungsi ekonomi nyata, bukan sekadar
+jabatan organisasi.
+
+==================================================== II. STRUKTUR
+PROFESI (FINAL LOCKED)
+====================================================
+
+1.  Entrepreneur Critical:
+    -   I14 (Analisis & strategi)
+    -   I15 (Tekanan & risiko finansial)
+
+    Informative:
+    -   I7 (Interaksi sosial)
+    -   I10 (Jam fleksibel)
+    -   I12 (Mobilitas)
+
+------------------------------------------------------------------------
+
+2.  Business Manager Critical:
+    -   I7 (Interaksi & koordinasi)
+    -   I15 (Tekanan target)
+
+    Informative:
+    -   I14 (Analisis)
+    -   I11 (Statis lama)
+
+------------------------------------------------------------------------
+
+3.  Akuntan Critical:
+    -   I14 (Ketelitian & konsentrasi)
+
+    Informative:
+    -   I15 (Deadline laporan)
+    -   I11 (Duduk lama)
+
+------------------------------------------------------------------------
+
+4.  Marketing Strategist Critical:
+    -   I14 (Analisis pasar)
+    -   I15 (Target bisnis)
+
+    Informative:
+    -   I7 (Presentasi)
+    -   I11 (Statis lama)
+
+------------------------------------------------------------------------
+
+5.  Sales (Lapangan) Critical:
+    -   I7 (Interaksi sosial intens)
+    -   I15 (Target penjualan)
+
+    Informative:
+    -   I12 (Mobilitas)
+    -   I1 (Outdoor)
+
+------------------------------------------------------------------------
+
+6.  HR (Human Resource) Critical:
+    -   I7 (Interaksi interpersonal)
+
+    Informative:
+    -   I14 (Analisis SDM)
+    -   I11 (Administratif)
+
+------------------------------------------------------------------------
+
+7.  Investment Analyst Critical:
+    -   I14 (Analisis finansial)
+    -   I15 (Risiko keputusan)
+
+    Informative:
+    -   I7 (Presentasi klien)
+    -   I11 (Duduk lama)
+
+------------------------------------------------------------------------
+
+8.  Supply Chain Manager (SCM) Critical:
+    -   I14 (Analisis & perencanaan)
+    -   I15 (Tekanan ketersediaan & efisiensi biaya)
+
+    Informative:
+    -   I7 (Negosiasi vendor)
+    -   I12 (Mobilitas gudang/lokasi)
+
+------------------------------------------------------------------------
+
+9.  Business Development (BD) Critical:
+    -   I14 (Analisis strategi)
+    -   I7 (Negosiasi & relasi kemitraan)
+
+    Informative:
+    -   I15 (Tekanan pertumbuhan)
+    -   I12 (Mobilitas)
+
+==================================================== III. CATATAN
+STRUKTURAL ====================================================
+
+-   Business Development dibedakan dari Marketing Strategist.
+-   Sales dipisahkan dari Marketing karena karakter psikologis berbeda.
+-   SCM berdiri sebagai fungsi operasional-strategis tersendiri.
+-   Tidak ada indikator baru di luar I1–I15.
+-   Tidak ada perubahan terhadap CORE_v05_LOCKED.
+
+==================================================== IV. ATURAN RESTORE
+WAJIB ====================================================
+
+1.  Wajib memastikan CORE_v05_LOCKED tersedia.
+2.  Wajib memastikan ProfessionEngine_v01_LOCKED tersedia.
+3.  Wajib memastikan ProfessionEngine_v02_LOCKED tersedia.
+4.  Wajib memastikan ProfessionEngine_v03_LOCKED tersedia.
+5.  Wajib memastikan KamusProfesi_v03a_LOCKED tersedia.
+6.  Jika salah satu tidak tersedia, sistem harus meminta file tersebut
+    sebelum melanjutkan.
+7.  LLM lain wajib memuat isi file ini tanpa ringkasan atau modifikasi.
+8.  Versi berikutnya wajib menggabungkan isi file ini secara utuh
+    kecuali ada pembukaan versi resmi.
+
+==================================================== STATUS
+====================================================
+
+ProfessionEngine_v04 (Domain Bisnis & Manajemen) telah dikunci (LOCKED).
+Siap untuk ekspansi domain berikutnya.

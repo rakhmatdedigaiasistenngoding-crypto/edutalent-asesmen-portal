@@ -1,0 +1,94 @@
+{
+  "traits": [
+    {
+      "name": "empati",
+      "definition": "Kemampuan memahami dan merasakan kondisi orang lain",
+      "scale": "0-1"
+    },
+    {
+      "name": "komunikasi",
+      "definition": "Kemampuan menyampaikan dan menerima informasi secara efektif",
+      "scale": "0-1"
+    },
+    {
+      "name": "logika",
+      "definition": "Kemampuan berpikir rasional dan sistematis",
+      "scale": "0-1"
+    },
+    {
+      "name": "analitis",
+      "definition": "Kemampuan menganalisis informasi dan menarik kesimpulan",
+      "scale": "0-1"
+    },
+    {
+      "name": "kreativitas",
+      "definition": "Kemampuan menghasilkan ide baru dan inovatif",
+      "scale": "0-1"
+    },
+    {
+      "name": "ketelitian",
+      "definition": "Kemampuan bekerja secara detail dan minim kesalahan",
+      "scale": "0-1"
+    },
+    {
+      "name": "problem_solving",
+      "definition": "Kemampuan menyelesaikan masalah secara efektif",
+      "scale": "0-1"
+    },
+    {
+      "name": "adaptabilitas",
+      "definition": "Kemampuan beradaptasi dengan perubahan",
+      "scale": "0-1"
+    },
+    {
+      "name": "kepedulian_sosial",
+      "definition": "Kepedulian terhadap kondisi sosial orang lain",
+      "scale": "0-1"
+    },
+    {
+      "name": "ketahanan_stres",
+      "definition": "Kemampuan menghadapi tekanan",
+      "scale": "0-1"
+    },
+    {
+      "name": "inisiatif",
+      "definition": "Kemauan untuk bertindak tanpa disuruh",
+      "scale": "0-1"
+    },
+    {
+      "name": "disiplin",
+      "definition": "Kepatuhan terhadap aturan dan konsistensi kerja",
+      "scale": "0-1"
+    },
+    {
+      "name": "negosiasi",
+      "definition": "Kemampuan mencapai kesepakatan",
+      "scale": "0-1"
+    },
+    {
+      "name": "analisis_perilaku",
+      "definition": "Kemampuan memahami perilaku manusia",
+      "scale": "0-1"
+    },
+    {
+      "name": "visual",
+      "definition": "Kemampuan memahami dan membuat representasi visual",
+      "scale": "0-1"
+    },
+    {
+      "name": "ketahanan_fisik",
+      "definition": "Kemampuan fisik dalam pekerjaan",
+      "scale": "0-1"
+    },
+    {
+      "name": "kesabaran",
+      "definition": "Kemampuan menahan emosi dan tetap tenang",
+      "scale": "0-1"
+    },
+    {
+      "name": "tanggung_jawab",
+      "definition": "Komitmen terhadap tugas dan hasil kerja",
+      "scale": "0-1"
+    }
+  ]
+}

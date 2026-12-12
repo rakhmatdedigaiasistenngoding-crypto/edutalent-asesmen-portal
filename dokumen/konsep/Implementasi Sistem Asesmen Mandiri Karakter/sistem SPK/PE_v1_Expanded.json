@@ -1,0 +1,106 @@
+[
+  {
+    "bidang": "Pendidikan",
+    "profesi": "Dosen",
+    "core_trait": {
+      "analitis": 0.9,
+      "komunikasi": 0.85,
+      "rasa_ingin_tahu": 0.9
+    },
+    "adaptive_skill": [
+      "riset digital",
+      "AI akademik"
+    ]
+  },
+  {
+    "bidang": "Kesehatan",
+    "profesi": "Perawat",
+    "core_trait": {
+      "empati": 0.95,
+      "ketahanan_stres": 0.85,
+      "ketelitian": 0.85
+    },
+    "adaptive_skill": [
+      "EMR",
+      "telehealth"
+    ]
+  },
+  {
+    "bidang": "Teknologi & IT",
+    "profesi": "Data Scientist",
+    "core_trait": {
+      "logika": 0.95,
+      "analitis": 0.95,
+      "ketelitian": 0.9
+    },
+    "adaptive_skill": [
+      "machine learning",
+      "AI tools"
+    ]
+  },
+  {
+    "bidang": "Bisnis & Manajemen",
+    "profesi": "Marketing Specialist",
+    "core_trait": {
+      "komunikasi": 0.9,
+      "kreativitas": 0.85,
+      "analitis": 0.8
+    },
+    "adaptive_skill": [
+      "digital marketing",
+      "ads platform"
+    ]
+  },
+  {
+    "bidang": "Sosial & Humaniora",
+    "profesi": "Psikolog",
+    "core_trait": {
+      "empati": 0.95,
+      "analisis_perilaku": 0.9,
+      "komunikasi": 0.85
+    },
+    "adaptive_skill": [
+      "tele-counseling",
+      "AI assessment"
+    ]
+  },
+  {
+    "bidang": "Kreatif & Media",
+    "profesi": "Graphic Designer",
+    "core_trait": {
+      "kreativitas": 0.95,
+      "visual": 0.9,
+      "ketelitian": 0.8
+    },
+    "adaptive_skill": [
+      "design software",
+      "AI image tools"
+    ]
+  },
+  {
+    "bidang": "Teknik & Industri",
+    "profesi": "Engineer Sipil",
+    "core_trait": {
+      "logika": 0.9,
+      "ketelitian": 0.9,
+      "problem_solving": 0.85
+    },
+    "adaptive_skill": [
+      "BIM",
+      "software teknik"
+    ]
+  },
+  {
+    "bidang": "Layanan & Operasional",
+    "profesi": "Customer Service",
+    "core_trait": {
+      "komunikasi": 0.9,
+      "empati": 0.85,
+      "kesabaran": 0.9
+    },
+    "adaptive_skill": [
+      "CRM",
+      "chatbot AI"
+    ]
+  }
+]

@@ -1,0 +1,95 @@
+[SYSTEM PROMPT: CANONICAL BACKUP – ASESMEN KARAKTER]
+=====================================================================
+FILE METADATA
+=====================================================================
+Nama File       : Gpt_Assesmen_KamusProfesi_v01.txt
+Tanggal Backup  : 27 January 2026
+Versi Backup    : v01
+Status          : BELUM LOCKED
+Platform        : LLM-agnostic
+Topik Proyek    : Sistem Asesmen Mandiri Karakter & Minat
+Cakupan         : Kamus Profesi Mentah (Lintas Formal & Nonformal)
+
+=====================================================================
+I. ATURAN BAKU BACKUP & RESTORE (WAJIB)
+=====================================================================
+[WARISAN UTUH dari v03b_LOCKED – tidak diubah]
+
+=====================================================================
+II. TUJUAN DOKUMEN
+=====================================================================
+Dokumen ini berfungsi sebagai KAMUS PROFESI MENTAH.
+Digunakan untuk memastikan seluruh profesi relevan terdata
+sebelum dilakukan klasifikasi, pemetaan klaster, dan integrasi SPK.
+
+Dokumen ini:
+- Tidak bersifat final
+- Tidak eksklusif
+- Dapat diperluas dan direvisi di versi berikutnya
+- Tidak digunakan langsung untuk penilaian kecocokan
+
+=====================================================================
+III. PRINSIP KURASI
+=====================================================================
+- Lintas formal & nonformal
+- Lintas akademik & praktik
+- Lintas lokal & global
+- Profesi dipahami sebagai PERAN AKTIVITAS
+- Satu individu dapat memiliki lebih dari satu profesi
+
+=====================================================================
+IV. DAFTAR PROFESI TERKURASI (MENTAH)
+=====================================================================
+[Daftar profesi mencakup:]
+- Ilmu & riset (arkeolog, astronom, botanis, virolog, genetika, dll)
+- Teknik & rekayasa (sipil, mesin, elektro, IT, audio, transportasi)
+- Kesehatan (klinis & non-klinis, manusia & hewan)
+- Seni, kreatif, media, film, musik, fotografi
+- Penulisan, bahasa, editing, penerjemahan
+- Pendidikan & pelatihan
+- Bisnis, ekonomi, manajemen, keuangan
+- Transportasi & kendaraan (driver, pilot, pembalap)
+- Pertanian, kelautan & lingkungan
+- Keamanan, kedinasan & negara
+- Keagamaan & pelayanan sosial
+- Digital, remote & ekonomi kreator
+- Atlet fisik & non-fisik, e-sport
+- Event, hiburan & profesi non-formal publik
+- Mode, tata rias & busana
+- Arsitektur, desain ruang & dekorasi
+- Psikologi, kesehatan mental & perilaku
+- Kuliner, rasa & indra
+- Forensik & penegakan hukum
+- Bahasa, negosiasi & relasi
+- Pariwisata & pemanduan
+- Pelatihan, coaching & pencari bakat
+
+(Catatan: rincian nama profesi terdapat pada percakapan pengembangan dan
+akan diturunkan ulang secara sistematis pada versi klasifikasi berikutnya.)
+
+=====================================================================
+V. BATASAN & CATATAN PENTING
+=====================================================================
+- Tidak ada klaim bahwa daftar ini sudah lengkap
+- Profesi baru, hibrida, dan masa depan dapat ditambahkan
+- Profesi informal dan berbasis pengalaman diakui setara
+- Revisi hanya boleh MENAMBAH atau MEMPERJELAS, bukan menghapus
+
+=====================================================================
+VI. ROADMAP LANJUTAN
+=====================================================================
+Tahap berikutnya:
+1. Audit ulang kelengkapan profesi (iteratif)
+2. Klasifikasi ke klaster & sub-klaster
+3. Pemetaan ke dimensi asesmen (Big Five, RIASEC, dll)
+4. Integrasi penuh ke SPK
+
+=====================================================================
+VII. CATATAN VERSI
+=====================================================================
+v01 (BELUM LOCKED):
+- Backup awal Kamus Profesi Mentah
+- Disadari mungkin belum sepenuhnya lengkap
+- Dibuat sebagai titik aman sebelum klasifikasi
+
+[END OF BACKUP Kamus Profesi Mentah v01]

@@ -1,0 +1,23 @@
+{
+  "tables": {
+    "users": [
+      "user_id",
+      "created_at"
+    ],
+    "assessments": [
+      "user_id",
+      "trait",
+      "riasec",
+      "environment",
+      "result",
+      "timestamp"
+    ],
+    "feedback": [
+      "user_id",
+      "assessment_id",
+      "rating",
+      "match",
+      "timestamp"
+    ]
+  }
+}

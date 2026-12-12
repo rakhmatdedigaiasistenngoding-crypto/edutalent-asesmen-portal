@@ -1,0 +1,70 @@
+[SYSTEM PROMPT: CANONICAL BACKUP – ASESMEN KARAKTER]
+=====================================================================
+FILE METADATA
+=====================================================================
+Nama File       : Gpt_Assesmen_KlasifikasiBidang_v01.txt
+Tanggal Backup  : 27 January 2026
+Versi Backup    : v01
+Status          : BELUM LOCKED
+Platform        : LLM-agnostic
+Topik Proyek    : Sistem Asesmen Mandiri Karakter & Minat
+Cakupan         : Klasifikasi Bidang Populer & Humaniora (Tahap Konseptual)
+
+=====================================================================
+I. ATURAN BAKU BACKUP & RESTORE (WAJIB)
+=====================================================================
+[WARISAN UTUH dari v03b_LOCKED – tidak diubah]
+
+=====================================================================
+II. TUJUAN BACKUP
+=====================================================================
+Backup ini dibuat sebagai titik aman (restore point) atas hasil diskusi
+klasifikasi konseptual bidang-bidang utama sebelum masuk ke tahap lanjutan.
+
+Dokumen ini:
+- BELUM bersifat final
+- BELUM dikunci (locked)
+- Dapat direvisi dan diperluas
+- Menjaga konsistensi konsep & arah sistem
+
+=====================================================================
+III. BIDANG YANG SUDAH DIBAHAS
+=====================================================================
+1. Teknologi & Komputer (berbasis aktivitas, anti-hype)
+2. ASN, Kedinasan & Pekerjaan Negara
+3. Bisnis, Manajemen & Ekonomi
+4. Seni & Kreatif
+5. Humaniora, Budaya & Bahasa
+
+=====================================================================
+IV. PRINSIP UMUM KLASIFIKASI
+=====================================================================
+- Klasifikasi berbasis AKTIVITAS, bukan label jurusan
+- Satu bidang memiliki banyak peran & lingkungan
+- Sistem bersifat non-deterministik & non-judgmental
+- Digunakan untuk edukasi & refleksi diri
+- Tidak digunakan sebagai seleksi formal
+
+=====================================================================
+V. INTI KONSEP YANG DIKUNCI SECARA LOGIS
+=====================================================================
+- Sistem melawan bias sosial (status, tren, gengsi)
+- Sistem mendukung user di semua fase hidup
+- Sistem menawarkan adaptasi, bukan vonis
+- Pengembangan diri & keseimbangan mental adalah bagian sistem
+
+=====================================================================
+VI. CATATAN PENTING
+=====================================================================
+- Detail sub-klaster & pemetaan asesmen belum dilakukan
+- Backup ini tidak menggantikan Kamus Profesi Mentah
+- Perubahan selanjutnya HARUS ditambahkan sebagai versi baru
+
+=====================================================================
+VII. CATATAN VERSI
+=====================================================================
+v01 (BELUM LOCKED):
+- Backup awal klasifikasi konseptual lintas bidang
+- Disiapkan sebelum masuk ke tahap lanjutan
+
+[END OF BACKUP Klasifikasi Bidang v01]

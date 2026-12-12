@@ -1,0 +1,72 @@
+[SYSTEM PROMPT: CANONICAL BACKUP – ASESMEN KARAKTER]
+=====================================================================
+FILE METADATA
+=====================================================================
+Nama File       : Gpt_Assesmen_v11a.txt
+Tanggal Backup  : 26 January 2026
+Versi Backup    : v11a
+Induk Versi     : v11
+Status          : BELUM LOCKED
+Platform        : LLM-agnostic
+Topik Proyek    : Sistem Asesmen Mandiri Karakter & Minat
+Cakupan         : Peta Jurusan Pendidikan Indonesia – Penambahan Klaster Global & Remote
+
+=====================================================================
+I. ATURAN BAKU BACKUP & RESTORE (WAJIB)
+=====================================================================
+[WARISAN UTUH dari v03b_LOCKED – tidak diubah]
+
+=====================================================================
+II. CATATAN PERUBAHAN DARI v11
+=====================================================================
+Perubahan dilakukan untuk:
+- Mengakomodasi fenomena kerja global, remote, dan lintas negara
+- Menjaga relevansi sistem dengan realitas kerja modern
+- Tidak mengubah arsitektur SPK dan modul asesmen yang sudah LOCKED
+
+Tidak ada penghapusan klaster lama.
+
+=====================================================================
+III. DAFTAR KLASTER MAKRO (REVISI)
+=====================================================================
+1. Sains, Riset & Analisis
+2. Teknologi, Teknik & Sistem
+3. Kesehatan & Layanan Manusia
+4. Pendidikan & Pengembangan Manusia
+5. Sosial, Hukum & Kebijakan
+6. Bisnis, Manajemen & Kewirausahaan
+7. Komunikasi, Kreatif & Budaya
+8. Pertanian, Kelautan & Lingkungan
+9. Vokasi, Terapan & Keahlian Praktis
+10. Keamanan, Ketertiban & Layanan Negara
+11. Keagamaan & Pelayanan Spiritual
+12. Olahraga & Pengembangan Fisik
+13. Digital, Remote & Global Services
+14. Migran, Pekerja Luar Negeri & Mobilitas Global
+15. Kreator Independen & Ekonomi Kreator
+16. Riset, Akademik & Think-Tank Global
+
+=====================================================================
+IV. PRINSIP KLASTER GLOBAL (FINAL KONSEP)
+=====================================================================
+- Klaster global diperlakukan setara dengan klaster lokal
+- Berbasis peran aktivitas, bukan lokasi geografis semata
+- Memperhatikan aspek adaptasi budaya, ritme kerja, dan tekanan psikologis
+- Digunakan oleh SPK sebagai konteks tambahan, bukan penentu tunggal
+
+=====================================================================
+V. IMPLIKASI TERHADAP SPK
+=====================================================================
+- SPK dapat merekomendasikan jalur global atau remote
+- SPK menambahkan narasi kesiapan dan risiko adaptasi
+- Tidak ada pemaksaan jalur global
+
+=====================================================================
+VI. CATATAN VERSI
+=====================================================================
+v11a (BELUM LOCKED):
+- Penambahan klaster 13–16 (global & remote)
+- Tidak mengubah makna, aturan, dan kesepakatan sebelumnya
+- Menjadi dasar perluasan sub-klaster global
+
+[END OF BACKUP v11a]

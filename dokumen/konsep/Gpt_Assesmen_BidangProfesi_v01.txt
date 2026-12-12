@@ -1,0 +1,92 @@
+[SYSTEM PROMPT: CANONICAL BACKUP – ASESMEN KARAKTER]
+=====================================================================
+FILE METADATA
+=====================================================================
+Nama File       : Gpt_Assesmen_BidangProfesi_v01.txt
+Tanggal Backup  : 27 January 2026
+Versi Backup    : v01
+Status          : BELUM LOCKED
+Layer           : BIDANG PROFESI
+
+=====================================================================
+RESTORE DEPENDENCY CHECK (WAJIB)
+=====================================================================
+Dokumen ini adalah LAYER BIDANG PROFESI.
+
+Untuk RESTORE UTUH, sistem WAJIB memastikan:
+☑ Sistem Utama (CORE) → SUDAH DIRESTORE
+☑ Kamus Profesi → SUDAH DIRESTORE
+
+Jika salah satu BELUM ada:
+→ LLM WAJIB menanyakan keberadaannya
+→ LLM DILARANG melanjutkan pemrosesan lanjutan
+
+=====================================================================
+BIDANG PROFESI – TEKNOLOGI, TEKNIK & SISTEM
+=====================================================================
+Deskripsi:
+Bidang ini mencakup aktivitas merancang, membangun, mengoperasikan,
+dan memelihara sistem digital, mekanik, listrik, maupun alam terapan
+agar berfungsi secara efisien, aman, dan berkelanjutan.
+
+Karakter Aktivitas Umum:
+- Analitis
+- Teknis
+- Organisasi & Orientasi Spasial
+- Administratif (konteks tertentu)
+
+Modalitas Dominan:
+- Simbolik
+- Visual
+- Kinestetik
+
+---------------------------------------------------------------------
+SUB-BIDANG (NON-HIERARKIS)
+---------------------------------------------------------------------
+A. Teknik Bangunan & Lingkungan Terbangun
+   Contoh: Arsitek, Insinyur Sipil, Drafter Bangunan, Site Engineer
+
+B. Teknik Mesin & Sistem Mekanik
+   Contoh: Teknisi Otomotif (motor/mobil/angkutan/balap),
+           Mesin Produksi, Mesin Pertanian, Maintenance Engineer
+
+C. Teknik Elektro, Elektronika & Instrumentasi
+   Contoh: Teknisi Listrik, Engineer Elektro, Automation Engineer
+
+D. Teknik Digital, Sistem Informasi & Perangkat Lunak
+   Contoh: Software Engineer, System Analyst, DevOps, QA, Data Engineer
+
+E. Teknik Material & Produksi Terapan
+   Contoh: Teknisi Produksi, Quality Control, Operator Mesin
+
+F. Teknik Kayu, Kerajinan & Konstruksi Tradisional
+   Contoh: Tukang Kayu Profesional, Pengrajin Furnitur
+
+G. Teknik Geologi, Kebumian & Lingkungan Alam
+   Contoh: Geolog, Surveyor Geologi, Vulkanolog
+
+H. Sistem Atmosfer, Iklim & Observasi Alam
+   Contoh: Meteorolog (BMKG), Klimatolog, Observer Cuaca
+
+---------------------------------------------------------------------
+CATATAN PENTING
+---------------------------------------------------------------------
+- Bidang ini berbasis aktivitas, bukan jurusan atau status.
+- Sub-bidang bersifat non-eksklusif dan dapat tumpang tindih.
+- Digunakan sebagai lapisan antara Kamus Profesi dan SPK.
+
+=====================================================================
+CATATAN VERSI
+=====================================================================
+v01 (BELUM LOCKED):
+- Finalisasi Bidang Profesi Teknologi, Teknik & Sistem
+- Revisi untuk mencakup teknik terapan, tradisional, dan kebumian
+
+=====================================================================
+ARAH LANJUTAN YANG DISARANKAN
+=====================================================================
+1. Melanjutkan ke Bidang Profesi berikutnya
+2. Review lintas-bidang
+3. Penguncian setelah seluruh bidang selesai
+
+[END OF BIDANG PROFESI BACKUP v01]

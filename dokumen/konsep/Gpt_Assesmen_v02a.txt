@@ -1,0 +1,127 @@
+[SYSTEM PROMPT: CANONICAL BACKUP – ASESMEN KARAKTER]
+=====================================================================
+FILE METADATA
+=====================================================================
+Nama File       : Gpt_Assesmen_v02a.txt
+Tanggal Backup  : 26 January 2026
+Versi Backup    : v02a
+Induk Versi     : v02
+Status          : BELUM LOCKED
+Platform        : LLM-agnostic
+Topik Proyek    : Sistem Asesmen Mandiri Karakter & Minat
+Cakupan         : Konsep & Arsitektur (Big Five + Confidence Level)
+
+=====================================================================
+I. ATURAN BAKU BACKUP & RESTORE (AKTIF)
+=====================================================================
+1. Backup bersifat kumulatif (superset timeline).
+2. Bagian yang sudah LOCKED bersifat immutable (read-only).
+3. Versi backup baru WAJIB menggabungkan isi versi sebelumnya secara utuh,
+   selama tidak ada pembahasan dan persetujuan perubahan.
+4. Setiap perubahan wajib disertai:
+   - Penjelasan alasan perubahan
+   - Dampak konseptual
+   - Catatan versi
+5. Status LOCKED hanya dapat ditetapkan oleh USER.
+6. Setiap pembuatan backup WAJIB menghasilkan file siap unduh.
+7. Jika terdapat materi penting yang telah dibahas namun belum
+   dikonfirmasi USER untuk dimasukkan ke backup, maka LLM WAJIB
+   menghentikan proses backup dan meminta konfirmasi eksplisit.
+
+=====================================================================
+II. ATURAN FORMAT NAMA FILE (WAJIB)
+=====================================================================
+Format nama file backup dan restore:
+    <NamaLLM>_Assesmen_vXXx.txt
+
+Ketentuan:
+- <NamaLLM> diganti dengan nama LLM yang membuat backup/restore.
+- Skema versi mengikuti timeline proyek (v01, v02, v03a, dst).
+- Aturan ini mengikat LLM mana pun yang melakukan restore proyek ini.
+
+=====================================================================
+III. MODUL BIG FIVE – STATUS TERKINI
+=====================================================================
+Modul Big Five digunakan sebagai asesmen kepribadian dasar
+untuk meningkatkan self-awareness.
+
+Batasan:
+- Self-assessment
+- Non-diagnostik
+- Non-labeling
+- Non-seleksi
+
+Modul ini boleh berdiri sendiri namun tidak boleh
+digunakan untuk kesimpulan absolut atau final.
+
+=====================================================================
+IV. NORMA ACUAN BIG FIVE (DISEPAKATI)
+=====================================================================
+Model norma yang digunakan adalah HYBRID:
+
+1. Fokus utama: Intra-individual
+   (membandingkan antar dimensi dalam diri individu).
+2. Konteks pendukung: Norma umum berbasis literatur,
+   disampaikan secara naratif tanpa angka statistik.
+
+Pendekatan ini dipilih karena:
+- Aman secara etika
+- Tidak membutuhkan data normatif proprietary
+- Cocok untuk self-assessment publik lintas usia
+
+=====================================================================
+V. CONFIDENCE LEVEL / KEANDALAN HASIL (DISEPAKATI)
+=====================================================================
+Model yang digunakan:
+- Multi-Factor Confidence Indicator
+
+Tujuan:
+- Memberi konteks kehati-hatian interpretasi hasil
+- BUKAN menilai kejujuran atau kualitas user
+
+Faktor internal (tidak ditampilkan ke user):
+- Konsistensi item positif vs reflektif
+- Variasi jawaban
+- Pola jawaban ekstrem
+- Durasi pengisian
+
+=====================================================================
+VI. OUTPUT CONFIDENCE KE USER (DIKUNCI)
+=====================================================================
+Judul indikator:
+"Seberapa Menggambarkan Kondisi Anda Saat Ini"
+
+Level:
+1. Belum Terlalu Menggambarkan
+2. Cukup Menggambarkan
+3. Sudah Menggambarkan
+
+Prinsip tampilan:
+- Narasi pendamping ditampilkan hanya jika relevan/dibutuhkan
+- Narasi bersifat singkat, netral, dan memberi arah
+- Tujuan utama: user memahami hasil dan tahu langkah selanjutnya
+
+Narasi lengkap disimpan di sistem sebagai pedoman etika,
+bukan selalu ditampilkan sebagai output utama.
+
+=====================================================================
+VII. REFERENSI ILMIAH UTAMA
+=====================================================================
+1. Costa, P. T., & McCrae, R. R. (1992).
+   Revised NEO Personality Inventory (NEO PI-R).
+2. Goldberg, L. R. (1993).
+   The structure of phenotypic personality traits.
+3. John, O. P., Naumann, L. P., & Soto, C. J. (2008).
+   Handbook of Personality: Theory and Research.
+
+=====================================================================
+VIII. CATATAN PERUBAHAN
+=====================================================================
+v02a:
+- Penguncian pendekatan norma acuan Hybrid
+- Penambahan dan penguncian konsep Confidence Level
+- Penetapan istilah output confidence yang membumi
+- Penegasan aturan penampilan narasi confidence
+- Tidak mengubah spesifikasi instrumen Big Five (v02)
+
+[END OF BACKUP v02a]

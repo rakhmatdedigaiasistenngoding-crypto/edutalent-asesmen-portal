@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ShiroAsesmen - Pengembangan Diri</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-bright": "#f8f9fa",
+            "outline-variant": "#e2bfb9",
+            "on-tertiary": "#ffffff",
+            "surface": "#f8f9fa",
+            "on-error": "#ffffff",
+            "surface-dim": "#d9dadb",
+            "tertiary-container": "#243d5e",
+            "background": "#f8f9fa",
+            "on-secondary-fixed-variant": "#544600",
+            "secondary-container": "#fcd400",
+            "primary-container": "#800000",
+            "primary": "#570000",
+            "on-surface": "#191c1d",
+            "error": "#ba1a1a",
+            "secondary-fixed-dim": "#e9c400",
+            "error-container": "#ffdad6",
+            "on-tertiary-fixed-variant": "#2f486a",
+            "on-primary-container": "#ff8371",
+            "on-secondary-fixed": "#221b00",
+            "on-secondary-container": "#6e5c00",
+            "inverse-primary": "#ffb4a8",
+            "surface-container": "#edeeef",
+            "secondary": "#705d00",
+            "on-primary-fixed": "#410000",
+            "on-primary": "#ffffff",
+            "surface-container-low": "#f3f4f5",
+            "on-surface-variant": "#5a413d",
+            "on-tertiary-container": "#8fa8cf",
+            "surface-container-high": "#e7e8e9",
+            "tertiary-fixed": "#d4e3ff",
+            "tertiary": "#0a2747",
+            "tertiary-fixed-dim": "#afc8f0",
+            "primary-fixed-dim": "#ffb4a8",
+            "surface-container-highest": "#e1e3e4",
+            "on-tertiary-fixed": "#001c3a",
+            "on-error-container": "#93000a",
+            "primary-fixed": "#ffdad4",
+            "on-background": "#191c1d",
+            "inverse-on-surface": "#f0f1f2",
+            "surface-variant": "#e1e3e4",
+            "surface-tint": "#b22b1d",
+            "inverse-surface": "#2e3132",
+            "surface-container-lowest": "#ffffff",
+            "outline": "#8e706c",
+            "secondary-fixed": "#ffe16d",
+            "on-secondary": "#ffffff",
+            "on-primary-fixed-variant": "#8f0f07"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "stack-lg": "32px",
+            "margin": "32px",
+            "container-max": "1280px",
+            "unit": "8px",
+            "stack-md": "16px",
+            "stack-xl": "64px",
+            "stack-sm": "8px",
+            "gutter": "24px"
+          },
+          "fontFamily": {
+            "body-lg": ["Inter"],
+            "label-md": ["Inter"],
+            "headline-md": ["Inter"],
+            "display-lg": ["Inter"],
+            "headline-lg": ["Inter"],
+            "body-md": ["Inter"]
+          },
+          "fontSize": {
+            "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+            "label-md": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+            "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+            "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+            "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+            "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}]
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- SideNavBar -->
+<aside class="hidden md:flex flex-col h-full py-6 bg-white dark:bg-zinc-950 font-inter antialiased tracking-tight h-screen w-64 fixed left-0 top-0 border-r border-zinc-200 dark:border-zinc-800 border-r border-zinc-100 dark:border-zinc-800 shadow-sm z-50">
+<div class="px-6 mb-8 flex items-center gap-3">
+<img alt="Universitas Teknokrat Indonesia Logo" class="h-8 object-contain" data-alt="A modern, high-contrast flat logo for Universitas Teknokrat Indonesia. The logo should feature a distinct maroon and gold color scheme, conveying an authoritative, monumental, and high-performance identity. It sits cleanly on a stark white background." src="https://lh3.googleusercontent.com/aida/ADBb0ugQcCDEvXK0gs4g6rne4adwCsmwvlwloTdWYrjbqgPvcs9aIjOF5bZbwYgBMssrJA8HGBzb5n38iIRdE6PRwqHOnwVh1XY91Nm6IskV9bBI5s8YbTqNFUEWxavDL5FIRAmnONIY-zZi-yz9jjHU9miqTGDudSgZfUGE6BoemFVKXCSP1rw-wFW5yYY63e-asLbU0iWnbYqKxAjnQf7OFvPFx3KR44GXTetp4WcP3tO9xL8uCSZi3_wzP__Pw3pzhpcq-fwaKlUg3A"/>
+<div>
+<h1 class="text-xl font-black tracking-tighter text-[#800000] dark:text-white uppercase">ShiroAsesmen</h1>
+<p class="text-xs text-zinc-500 font-medium">Champion's University</p>
+</div>
+</div>
+<nav class="flex-1 flex flex-col gap-1 px-2">
+<!-- Inactive -->
+<a class="flex items-center gap-3 px-4 py-3 text-zinc-600 dark:text-zinc-400 font-medium hover:text-[#800000] dark:hover:text-white hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-colors duration-200 scale-95 active:scale-90 transition-transform rounded-xl" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-label-md text-label-md">Dashboard</span>
+</a>
+<!-- Inactive -->
+<a class="flex items-center gap-3 px-4 py-3 text-zinc-600 dark:text-zinc-400 font-medium hover:text-[#800000] dark:hover:text-white hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-colors duration-200 scale-95 active:scale-90 transition-transform rounded-xl" href="#">
+<span class="material-symbols-outlined">psychology</span>
+<span class="font-label-md text-label-md">Psychometrics</span>
+</a>
+<!-- Inactive -->
+<a class="flex items-center gap-3 px-4 py-3 text-zinc-600 dark:text-zinc-400 font-medium hover:text-[#800000] dark:hover:text-white hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-colors duration-200 scale-95 active:scale-90 transition-transform rounded-xl" href="#">
+<span class="material-symbols-outlined">map</span>
+<span class="font-label-md text-label-md">Peta Pendidikan</span>
+</a>
+<!-- Inactive -->
+<a class="flex items-center gap-3 px-4 py-3 text-zinc-600 dark:text-zinc-400 font-medium hover:text-[#800000] dark:hover:text-white hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-colors duration-200 scale-95 active:scale-90 transition-transform rounded-xl" href="#">
+<span class="material-symbols-outlined">work</span>
+<span class="font-label-md text-label-md">Peta Profesi</span>
+</a>
+<!-- Active -->
+<a class="flex items-center gap-3 px-4 py-3 text-[#800000] dark:text-amber-400 font-bold bg-zinc-50 dark:bg-zinc-900 border-r-4 border-[#800000] dark:border-amber-500 scale-95 active:scale-90 transition-transform rounded-l-xl" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">trending_up</span>
+<span class="font-label-md text-label-md">Pengembangan Diri</span>
+</a>
+</nav>
+<div class="px-6 mt-auto">
+<button class="w-full py-3 bg-white border border-outline text-primary font-label-md text-label-md rounded-lg shadow-sm hover:bg-surface-dim transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">chat_bubble</span>
+        Feedback
+      </button>
+</div>
+</aside>
+<!-- TopNavBar -->
+<header class="hidden md:flex items-center justify-between px-8 py-3 ml-64 bg-white/80 dark:bg-zinc-950/80 backdrop-blur-md sticky top-0 w-full z-40 border-b border-zinc-200 dark:border-zinc-800 border-b-2 border-[#800000]/10 dark:border-white/5 shadow-none font-inter text-sm font-semibold transition-opacity focus:ring-2 focus:ring-[#800000]">
+<div class="text-lg font-bold text-[#800000] dark:text-white hidden md:block">
+      ShiroAsesmen
+    </div>
+<div class="flex items-center gap-4">
+<div class="relative hidden lg:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-zinc-400 text-xl">search</span>
+<input class="pl-10 pr-4 py-2 bg-surface-container-low border-b-2 border-transparent focus:border-primary focus:bg-white rounded-t-md outline-none transition-all w-64 text-on-surface" placeholder="Search..." type="text"/>
+</div>
+<button class="text-zinc-500 dark:text-zinc-400 hover:text-[#800000] hover:opacity-80 transition-opacity p-2 rounded-full hover:bg-surface-dim">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="text-zinc-500 dark:text-zinc-400 hover:text-[#800000] hover:opacity-80 transition-opacity p-2 rounded-full hover:bg-surface-dim">
+<span class="material-symbols-outlined">help_outline</span>
+</button>
+<button class="text-zinc-500 dark:text-zinc-400 hover:text-[#800000] hover:opacity-80 transition-opacity p-2 rounded-full hover:bg-surface-dim">
+<span class="material-symbols-outlined">account_circle</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="md:ml-64 p-8 pt-stack-xl max-w-container-max mx-auto space-y-stack-xl">
+<!-- Header Section -->
+<header class="flex flex-col gap-4">
+<div class="inline-flex items-center gap-2 text-secondary px-3 py-1 bg-secondary-container rounded-full w-max text-sm font-bold uppercase tracking-wider">
+<span class="material-symbols-outlined text-sm">stars</span>
+        Growth &amp; Excellence
+      </div>
+<h1 class="font-display-lg text-display-lg text-on-surface">Pengembangan Diri</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">Strategic pathways to maximize your potential based on your psychometric profile. Focus on cultivating your strengths and fortifying critical development areas.</p>
+</header>
+<!-- Bento Grid: Overview & Growth Areas -->
+<section class="grid grid-cols-1 lg:grid-cols-3 gap-gutter">
+<!-- Section 1: Growth Areas Highlight -->
+<div class="lg:col-span-2 bg-surface-container-lowest rounded-xl shadow-[0px_4px_20px_rgba(0,0,0,0.05)] border border-surface-variant overflow-hidden relative group">
+<div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-primary to-secondary"></div>
+<div class="p-8 h-full flex flex-col justify-between z-10 relative">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-2">Key Growth Areas</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Identified high-impact domains requiring immediate focus to align with your career trajectory.</p>
+<div class="flex flex-wrap gap-3 mb-8">
+<span class="px-4 py-2 bg-surface-container rounded-lg font-label-md text-label-md text-on-surface border border-outline-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-sm">public</span>
+                Public Speaking
+              </span>
+<span class="px-4 py-2 bg-surface-container rounded-lg font-label-md text-label-md text-on-surface border border-outline-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-sm">group</span>
+                Team Leadership
+              </span>
+<span class="px-4 py-2 bg-surface-container rounded-lg font-label-md text-label-md text-on-surface border border-outline-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-sm">timeline</span>
+                Strategic Planning
+              </span>
+</div>
+</div>
+<div class="flex items-end justify-between mt-8">
+<div class="space-y-1">
+<div class="text-sm font-semibold text-secondary uppercase tracking-widest">Growth Potential</div>
+<div class="text-3xl font-bold text-primary">High</div>
+</div>
+<button class="bg-primary text-white px-6 py-3 rounded-lg font-label-md text-label-md hover:bg-on-primary-fixed transition-colors shadow-sm">
+              View Detailed Report
+            </button>
+</div>
+</div>
+<!-- Decorative bg image -->
+<div class="absolute right-0 bottom-0 w-1/2 h-full opacity-10 mix-blend-multiply pointer-events-none bg-cover bg-left" data-alt="A subtle, abstract geometric background featuring intersecting lines and light architectural forms. The image is mostly grayscale with a very faint, elegant gold tint, designed to sit behind text without distracting from it. It conveys a sense of structure, planning, and sophisticated classical design in a bright, modern setting." style="background-image: url('https://lh3.googleusercontent.com/aida/ADBb0uimfdISRv3C_Ok1mtaU6cptz_XC3vayps2VyoOAgNLIn5HfsZm7yXS6x1uBuM6iXZFzRJi__hNlBRe3ca94coGxe9-qCZ43Evng7_3e9-oRpUJ5SH0S04v7VxvOUB2iStBkg4qoUBi-_z6PacHWBnJT1MCZeAa5QDz9Rz58QmSDSj_-2UZKy1X4QKl_FdIElRyf9-zoo3Wln7aOLU9-I9PWp5vx7m2E_Magsowi-yTiJTaaaJOLijKH_7A');"></div>
+</div>
+<!-- Section 2: Categorized Items -->
+<div class="bg-surface-container-lowest rounded-xl shadow-[0px_4px_20px_rgba(0,0,0,0.05)] border border-surface-variant p-6 relative">
+<div class="absolute top-0 left-0 w-full h-[2px] bg-secondary"></div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-6">Development Focus</h3>
+<div class="space-y-6">
+<div>
+<h4 class="text-sm font-bold text-tertiary-container uppercase tracking-wider mb-3 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">build</span> Main Domain Support
+            </h4>
+<ul class="space-y-2">
+<li class="flex items-start gap-3 text-body-md text-on-surface-variant bg-surface-container-low p-3 rounded-lg border border-surface-variant/50">
+<span class="material-symbols-outlined text-primary mt-0.5">check_circle</span>
+<span>Advanced Project Management Certification</span>
+</li>
+<li class="flex items-start gap-3 text-body-md text-on-surface-variant bg-surface-container-low p-3 rounded-lg border border-surface-variant/50">
+<span class="material-symbols-outlined text-primary mt-0.5">check_circle</span>
+<span>Cross-functional Communication Workshops</span>
+</li>
+</ul>
+</div>
+<div>
+<h4 class="text-sm font-bold text-outline uppercase tracking-wider mb-3 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">self_improvement</span> Stress Relievers
+            </h4>
+<ul class="space-y-2">
+<li class="flex items-start gap-3 text-body-md text-on-surface-variant bg-surface-container-low p-3 rounded-lg border border-surface-variant/50">
+<span class="material-symbols-outlined text-secondary mt-0.5">spa</span>
+<span>Mindfulness and Meditation Practice</span>
+</li>
+<li class="flex items-start gap-3 text-body-md text-on-surface-variant bg-surface-container-low p-3 rounded-lg border border-surface-variant/50">
+<span class="material-symbols-outlined text-secondary mt-0.5">directions_run</span>
+<span>Structured Physical Activity Routine</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Pathways Grid -->
+<section>
+<div class="mb-8 border-b-2 border-surface-variant pb-4">
+<h2 class="font-headline-lg text-headline-lg text-on-surface flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-3xl">route</span>
+          Developmental Pathways
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">Recommended routes to acquire necessary skills, ranging from formal education to self-directed learning.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Formal -->
+<div class="bg-surface-container-lowest rounded-xl border border-surface-variant p-6 hover:shadow-[0px_4px_20px_rgba(0,0,0,0.08)] transition-shadow group">
+<div class="w-12 h-12 bg-primary-container/10 rounded-full flex items-center justify-center text-primary mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-2xl">school</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Formal</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Structured institutional learning for accredited qualifications.</p>
+<ul class="space-y-3 border-t border-surface-variant pt-4">
+<li class="flex items-center gap-2 text-sm text-on-surface">
+<span class="w-1.5 h-1.5 bg-primary rounded-full"></span> Master's Degree in Mgt.
+            </li>
+<li class="flex items-center gap-2 text-sm text-on-surface">
+<span class="w-1.5 h-1.5 bg-primary rounded-full"></span> Executive Leadership Prog.
+            </li>
+</ul>
+</div>
+<!-- Informal -->
+<div class="bg-surface-container-lowest rounded-xl border border-surface-variant p-6 hover:shadow-[0px_4px_20px_rgba(0,0,0,0.08)] transition-shadow group">
+<div class="w-12 h-12 bg-secondary-container/20 rounded-full flex items-center justify-center text-secondary mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-2xl">groups</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Informal</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Community-driven learning and peer mentorship.</p>
+<ul class="space-y-3 border-t border-surface-variant pt-4">
+<li class="flex items-center gap-2 text-sm text-on-surface">
+<span class="w-1.5 h-1.5 bg-secondary rounded-full"></span> Industry Meetups
+            </li>
+<li class="flex items-center gap-2 text-sm text-on-surface">
+<span class="w-1.5 h-1.5 bg-secondary rounded-full"></span> Professional Associations
+            </li>
+</ul>
+</div>
+<!-- Self-taught -->
+<div class="bg-surface-container-lowest rounded-xl border border-surface-variant p-6 hover:shadow-[0px_4px_20px_rgba(0,0,0,0.08)] transition-shadow group">
+<div class="w-12 h-12 bg-tertiary-container/10 rounded-full flex items-center justify-center text-tertiary-container mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-2xl">menu_book</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Self-taught</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Autonomous skill acquisition through curated resources.</p>
+<ul class="space-y-3 border-t border-surface-variant pt-4">
+<li class="flex items-center gap-2 text-sm text-on-surface">
+<span class="w-1.5 h-1.5 bg-tertiary-container rounded-full"></span> Online MOOCs
+            </li>
+<li class="flex items-center gap-2 text-sm text-on-surface">
+<span class="w-1.5 h-1.5 bg-tertiary-container rounded-full"></span> Industry Publications
+            </li>
+</ul>
+</div>
+</div>
+</section>
+<!-- Sections 4 & 5: Impact & Mitigation -->
+<section class="grid grid-cols-1 lg:grid-cols-2 gap-stack-lg">
+<!-- Section 4: Impact Analysis -->
+<div class="bg-surface-container-lowest rounded-xl shadow-[0px_4px_20px_rgba(0,0,0,0.05)] border border-surface-variant overflow-hidden flex flex-col">
+<div class="h-48 bg-cover bg-center" data-alt="A clean, minimalist abstract visualization representing growth and impact. The image features upward-trending geometric charts or light rays in subtle maroon and gold tones against a pristine white background. It conveys a professional, high-performance SaaS aesthetic fitting for an impact analysis section." style="background-image: url('https://lh3.googleusercontent.com/aida/ADBb0ujCStRbC-mL1Bkfc7T4ONnythyDKhzjIaRWOaerFwssRJ0I7uN1CtnOYlLAMeRPXkdez1R-eZyGrwoyoA6dCedxy2COXIMD_op_DwSkofRQxPPXZP5E_PUDhZ1cnIQej992gyj7c3P7ffegC3DEJku6UTy7MaKJZYw1QpjQ88BMtZTKQr13ElilJgFSVYBBaJZJqF7l1mSWGe1fQHptoI99xTzxuFDdpzbIkkePEK7XfNCyQftF--dGWELJBF62HtMQm0jPh5yelw');"></div>
+<div class="p-8 flex-1">
+<div class="inline-block px-3 py-1 bg-surface-container text-xs font-bold uppercase tracking-wider text-on-surface-variant rounded mb-4">Impact Analysis</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-4">Projected Developmental Impact</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Executing the developmental pathways will result in a compounded enhancement of your core competencies. Expect significant improvements in leadership efficacy and operational execution within 6-12 months.</p>
+<div class="space-y-4">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded bg-primary-container/10 flex items-center justify-center text-primary font-bold">1</div>
+<div class="flex-1">
+<div class="text-sm font-semibold text-on-surface">Leadership Readiness</div>
+<div class="w-full bg-surface-container rounded-full h-1.5 mt-1">
+<div class="bg-primary h-1.5 rounded-full" style="width: 85%"></div>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded bg-secondary-container/20 flex items-center justify-center text-secondary font-bold">2</div>
+<div class="flex-1">
+<div class="text-sm font-semibold text-on-surface">Operational Efficiency</div>
+<div class="w-full bg-surface-container rounded-full h-1.5 mt-1">
+<div class="bg-secondary h-1.5 rounded-full" style="width: 70%"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 5: Mitigation -->
+<div class="bg-surface-container-lowest rounded-xl shadow-[0px_4px_20px_rgba(0,0,0,0.05)] border border-surface-variant p-8 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-secondary-container/10 rounded-bl-full -mr-16 -mt-16"></div>
+<div class="inline-block px-3 py-1 bg-surface-container text-xs font-bold uppercase tracking-wider text-on-surface-variant rounded mb-4">Risk Management</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-4">Non-Dominant Domain Mitigation</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">Improving specific secondary traits can act as a buffer against potential weaknesses in high-pressure scenarios.</p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="p-4 bg-surface rounded-lg border border-outline-variant hover:border-primary transition-colors cursor-default">
+<span class="material-symbols-outlined text-outline mb-2">psychology_alt</span>
+<h4 class="font-label-md text-label-md text-on-surface mb-1">Emotional Intelligence</h4>
+<p class="text-xs text-on-surface-variant">Mitigates conflict escalation during strict project timelines.</p>
+</div>
+<div class="p-4 bg-surface rounded-lg border border-outline-variant hover:border-primary transition-colors cursor-default">
+<span class="material-symbols-outlined text-outline mb-2">adaptive_audio_mic</span>
+<h4 class="font-label-md text-label-md text-on-surface mb-1">Active Listening</h4>
+<p class="text-xs text-on-surface-variant">Reduces miscommunication risks in cross-functional teams.</p>
+</div>
+<div class="p-4 bg-surface rounded-lg border border-outline-variant hover:border-primary transition-colors cursor-default sm:col-span-2">
+<span class="material-symbols-outlined text-outline mb-2">balance</span>
+<h4 class="font-label-md text-label-md text-on-surface mb-1">Delegation &amp; Trust</h4>
+<p class="text-xs text-on-surface-variant">Prevents burnout by distributing load to capable team members, addressing the tendency to micromanage.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Floating Feedback Window -->
+<div class="fixed bottom-24 right-8 w-80 bg-surface-container-lowest rounded-xl shadow-lg border border-surface-variant overflow-hidden z-50 transform translate-y-2 opacity-90 hover:opacity-100 hover:translate-y-0 transition-all duration-300">
+<div class="bg-primary px-4 py-3 flex items-center justify-between">
+<span class="text-white font-label-md text-label-md flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">support_agent</span>
+        Need Assistance?
+      </span>
+<button class="text-white/80 hover:text-white">
+<span class="material-symbols-outlined text-sm">close</span>
+</button>
+</div>
+<div class="p-4">
+<p class="text-sm text-on-surface-variant mb-4">Have questions about your development pathways? Leave feedback or ask our counselors.</p>
+<input class="w-full bg-surface-container-low border-b-2 border-surface-variant focus:border-primary px-3 py-2 text-sm outline-none transition-colors rounded-t-md" placeholder="Type your message..." type="text"/>
+<div class="mt-3 flex justify-end">
+<button class="text-primary font-label-md text-sm hover:bg-primary-container/10 px-3 py-1.5 rounded transition-colors">Send</button>
+</div>
+</div>
+</div>
+<!-- Scroll-to-Top Button -->
+<button class="fixed bottom-8 right-8 w-12 h-12 bg-secondary text-on-secondary rounded-full shadow-lg flex items-center justify-center hover:bg-secondary-fixed-dim transition-colors z-50 border-2 border-white focus:ring-2 focus:ring-secondary focus:outline-none">
+<span class="material-symbols-outlined">arrow_upward</span>
+</button>
+</body></html>
