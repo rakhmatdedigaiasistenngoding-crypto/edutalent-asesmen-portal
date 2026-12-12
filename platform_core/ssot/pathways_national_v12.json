@@ -1,0 +1,4425 @@
+{
+  "version": "12.0.0",
+  "regulatory_references": [
+    "Permendikbudristek No. 12 Tahun 2024 (Kurikulum Merdeka & Fase F SMA/MA)",
+    "Kepmendikbudristek No. 244/M/2024 (Spektrum Keahlian 10 Bidang SMK/MAK)",
+    "Kepmendikbudristek No. 345/M/2022 (Mata Pelajaran Pendukung Program Studi SNBP)"
+  ],
+  "smk_concentrations": [
+    {
+      "id": "tjkt_tkj",
+      "code": "TJKT/TKJ",
+      "name": "Teknik Jaringan Komputer & Telekomunikasi (TKJ)",
+      "bidang": "Teknologi Informasi",
+      "program": "Teknik Jaringan Komputer & Telekomunikasi",
+      "summary_smp": "Merakit komputer, jaringan kabel/Wi-Fi, fiber optik, server Linux, keamanan siber dasar & cloud.",
+      "mapel_praktik": [
+        "Infrastruktur Jaringan",
+        "Keamanan Jaringan",
+        "Administrasi Server",
+        "Fiber Optik"
+      ],
+      "lanjut_kuliah": [
+        "S1 Informatika",
+        "S1 Teknologi Informasi",
+        "D4 Teknik Komputer & Jaringan"
+      ],
+      "karir_awal": [
+        "Network Technician",
+        "IT Support",
+        "Junior SysAdmin"
+      ],
+      "trait": [
+        0.8,
+        0.9,
+        0.45,
+        0.65,
+        0.85
+      ],
+      "riasec": [
+        0.75,
+        0.88,
+        0.25,
+        0.35,
+        0.5,
+        0.88
+      ],
+      "work_values": [
+        0.85,
+        0.82,
+        0.48,
+        0.72,
+        0.6,
+        0.72
+      ],
+      "environment": [
+        0.92,
+        0.55,
+        0.8,
+        0.68,
+        0.72,
+        0.25
+      ],
+      "academic_pref": [
+        0.85,
+        0.92,
+        0.15,
+        0.35,
+        0.2,
+        0.25
+      ]
+    },
+    {
+      "id": "pplg_rpl",
+      "code": "PPLG/RPL",
+      "name": "Pengembangan Perangkat Lunak & Gim (RPL)",
+      "bidang": "Teknologi Informasi",
+      "program": "Pengembangan Perangkat Lunak & Gim",
+      "summary_smp": "Pemrograman aplikasi web, mobile, basis data, logika algoritma & pengembangan gim interaktif.",
+      "mapel_praktik": [
+        "Pemrograman Web & Mobile",
+        "Basis Data",
+        "PBO & Algoritma",
+        "Pengembangan Gim"
+      ],
+      "lanjut_kuliah": [
+        "S1 Informatika",
+        "S1 Sistem Informasi",
+        "D4 Rekayasa Perangkat Lunak"
+      ],
+      "karir_awal": [
+        "Junior Web Developer",
+        "Mobile Developer",
+        "QA Tester"
+      ],
+      "trait": [
+        0.9,
+        0.88,
+        0.45,
+        0.62,
+        0.78
+      ],
+      "riasec": [
+        0.38,
+        0.92,
+        0.58,
+        0.28,
+        0.52,
+        0.78
+      ],
+      "work_values": [
+        0.75,
+        0.88,
+        0.48,
+        0.88,
+        0.9,
+        0.72
+      ],
+      "environment": [
+        0.85,
+        0.75,
+        0.45,
+        0.55,
+        0.28,
+        0.1
+      ],
+      "academic_pref": [
+        0.8,
+        0.96,
+        0.15,
+        0.4,
+        0.2,
+        0.42
+      ]
+    },
+    {
+      "id": "sija",
+      "code": "SIJA",
+      "name": "Sistem Informasi, Jaringan & Aplikasi (Program 4 Tahun)",
+      "bidang": "Teknologi Informasi",
+      "program": "Pengembangan Perangkat Lunak & Gim",
+      "summary_smp": "Integrasi cloud computing, IoT jaringan cerdas, keamanan aplikasi & rekayasa sistem informasi.",
+      "mapel_praktik": [
+        "Cloud Computing (IaaS/PaaS/SaaS)",
+        "Sistem IoT",
+        "Keamanan Informasi"
+      ],
+      "lanjut_kuliah": [
+        "S1 Sistem Informasi",
+        "S1 Informatika",
+        "D4 Keamanan Siber"
+      ],
+      "karir_awal": [
+        "Junior Cloud Engineer",
+        "DevOps Technician",
+        "IT System Analyst"
+      ],
+      "trait": [
+        0.86,
+        0.92,
+        0.46,
+        0.66,
+        0.84
+      ],
+      "riasec": [
+        0.58,
+        0.92,
+        0.35,
+        0.35,
+        0.62,
+        0.84
+      ],
+      "work_values": [
+        0.82,
+        0.9,
+        0.5,
+        0.82,
+        0.78,
+        0.7
+      ],
+      "environment": [
+        0.9,
+        0.7,
+        0.68,
+        0.65,
+        0.45,
+        0.15
+      ],
+      "academic_pref": [
+        0.78,
+        0.95,
+        0.15,
+        0.48,
+        0.22,
+        0.3
+      ]
+    },
+    {
+      "id": "tm_pemesinan",
+      "code": "TM",
+      "name": "Teknik Pemesinan & Manufaktur CNC",
+      "bidang": "Teknologi Manufaktur dan Rekayasa",
+      "program": "Teknik Mesin",
+      "summary_smp": "Mengoperasikan mesin bubut, frais, gambar teknik CAD/CAM & mesin CNC presisi industri.",
+      "mapel_praktik": [
+        "Gambar Teknik CAD",
+        "Pemesinan Bubut & Frais",
+        "Pemrograman CNC",
+        "K3 Manufaktur"
+      ],
+      "lanjut_kuliah": [
+        "S1 Teknik Mesin",
+        "D4 Teknik Manufaktur",
+        "S1 Teknik Industri"
+      ],
+      "karir_awal": [
+        "Operator Mesin CNC",
+        "Drafter Teknik CAD",
+        "Teknisi Maintenance Pabrik"
+      ],
+      "trait": [
+        0.68,
+        0.94,
+        0.4,
+        0.65,
+        0.86
+      ],
+      "riasec": [
+        0.95,
+        0.72,
+        0.25,
+        0.25,
+        0.42,
+        0.85
+      ],
+      "work_values": [
+        0.88,
+        0.8,
+        0.45,
+        0.52,
+        0.45,
+        0.65
+      ],
+      "environment": [
+        0.96,
+        0.55,
+        0.9,
+        0.72,
+        0.75,
+        0.35
+      ],
+      "academic_pref": [
+        0.92,
+        0.82,
+        0.2,
+        0.3,
+        0.18,
+        0.18
+      ]
+    },
+    {
+      "id": "to_tkr",
+      "code": "TKR",
+      "name": "Teknik Kendaraan Ringan (Otomotif & EV)",
+      "bidang": "Teknologi Manufaktur dan Rekayasa",
+      "program": "Teknik Otomotif",
+      "summary_smp": "Diagnosis mesin mobil, sistem injeksi/kelistrikan, sasis & dasar kendaraan listrik.",
+      "mapel_praktik": [
+        "Mesin Kendaraan Ringan",
+        "Sasis & Pemindah Tenaga",
+        "Kelistrikan Otomotif & EV"
+      ],
+      "lanjut_kuliah": [
+        "D4 Teknologi Otomotif",
+        "S1 Pend. Teknik Otomotif",
+        "S1 Teknik Mesin"
+      ],
+      "karir_awal": [
+        "Mekanik Mobil Bersertifikat",
+        "Service Advisor",
+        "Teknisi Kendaraan Listrik"
+      ],
+      "trait": [
+        0.72,
+        0.88,
+        0.52,
+        0.7,
+        0.84
+      ],
+      "riasec": [
+        0.95,
+        0.68,
+        0.22,
+        0.4,
+        0.55,
+        0.78
+      ],
+      "work_values": [
+        0.85,
+        0.8,
+        0.52,
+        0.58,
+        0.45,
+        0.65
+      ],
+      "environment": [
+        0.95,
+        0.65,
+        0.82,
+        0.7,
+        0.68,
+        0.45
+      ],
+      "academic_pref": [
+        0.94,
+        0.72,
+        0.18,
+        0.4,
+        0.25,
+        0.18
+      ]
+    },
+    {
+      "id": "to_tsm",
+      "code": "TSM",
+      "name": "Teknik Sepeda Motor",
+      "bidang": "Teknologi Manufaktur dan Rekayasa",
+      "program": "Teknik Otomotif",
+      "summary_smp": "Perawatan, tuning injeksi, kelistrikan & manajemen bengkel sepeda motor modern.",
+      "mapel_praktik": [
+        "Mesin Sepeda Motor",
+        "Sistem Injeksi & Kelistrikan",
+        "Manajemen Bengkel"
+      ],
+      "lanjut_kuliah": [
+        "D4 Teknik Otomotif",
+        "S1 Pend. Teknik Otomotif",
+        "S1 Manajemen"
+      ],
+      "karir_awal": [
+        "Teknisi Sepeda Motor Resmi",
+        "Kepala Mekanik",
+        "Pengusaha Bengkel"
+      ],
+      "trait": [
+        0.7,
+        0.86,
+        0.56,
+        0.72,
+        0.82
+      ],
+      "riasec": [
+        0.95,
+        0.62,
+        0.22,
+        0.45,
+        0.6,
+        0.75
+      ],
+      "work_values": [
+        0.82,
+        0.78,
+        0.55,
+        0.65,
+        0.48,
+        0.68
+      ],
+      "environment": [
+        0.94,
+        0.65,
+        0.78,
+        0.65,
+        0.55,
+        0.45
+      ],
+      "academic_pref": [
+        0.95,
+        0.65,
+        0.15,
+        0.48,
+        0.28,
+        0.18
+      ]
+    },
+    {
+      "id": "te_elektronika",
+      "code": "TEI",
+      "name": "Teknik Elektronika Industri & Mekatronika",
+      "bidang": "Teknologi Manufaktur dan Rekayasa",
+      "program": "Teknik Elektronika",
+      "summary_smp": "Rangkaian elektronik, mikrokontroler, sensor IoT & sistem kendali otomasi PLC.",
+      "mapel_praktik": [
+        "Mikrokontroler & IoT",
+        "Otomasi Industri PLC",
+        "Elektronika Daya"
+      ],
+      "lanjut_kuliah": [
+        "S1 Teknik Elektro",
+        "S1 Teknik Komputer",
+        "D4 Mekatronika"
+      ],
+      "karir_awal": [
+        "Teknisi Otomasi Industri",
+        "Teknisi IoT",
+        "Instrumentasi Pabrik"
+      ],
+      "trait": [
+        0.88,
+        0.9,
+        0.45,
+        0.62,
+        0.82
+      ],
+      "riasec": [
+        0.88,
+        0.88,
+        0.35,
+        0.28,
+        0.48,
+        0.75
+      ],
+      "work_values": [
+        0.78,
+        0.85,
+        0.5,
+        0.75,
+        0.82,
+        0.65
+      ],
+      "environment": [
+        0.92,
+        0.52,
+        0.55,
+        0.55,
+        0.5,
+        0.3
+      ],
+      "academic_pref": [
+        0.88,
+        0.92,
+        0.2,
+        0.3,
+        0.18,
+        0.2
+      ]
+    },
+    {
+      "id": "tpfl_las",
+      "code": "TPFL",
+      "name": "Teknik Pengelasan & Fabrikasi Logam",
+      "bidang": "Teknologi Manufaktur dan Rekayasa",
+      "program": "Teknik Pengelasan dan Fabrikasi Logam",
+      "summary_smp": "Keterampilan las presisi (SMAW, MIG, TIG), pembacaan gambar konstruksi logam & K3.",
+      "mapel_praktik": [
+        "Las Busur & Gas (SMAW/MIG/TIG)",
+        "Fabrikasi Struktur Logam",
+        "Uji Hasil Las"
+      ],
+      "lanjut_kuliah": [
+        "D3/D4 Teknik Pengelasan",
+        "S1 Teknik Mesin",
+        "Sertifikasi Welder Internasional"
+      ],
+      "karir_awal": [
+        "Certified Welder",
+        "Fabrikator Struktur Baja",
+        "Welding Inspector"
+      ],
+      "trait": [
+        0.62,
+        0.92,
+        0.38,
+        0.65,
+        0.88
+      ],
+      "riasec": [
+        0.98,
+        0.55,
+        0.2,
+        0.22,
+        0.4,
+        0.8
+      ],
+      "work_values": [
+        0.86,
+        0.8,
+        0.42,
+        0.55,
+        0.35,
+        0.6
+      ],
+      "environment": [
+        0.98,
+        0.55,
+        0.9,
+        0.78,
+        0.65,
+        0.65
+      ],
+      "academic_pref": [
+        0.96,
+        0.68,
+        0.18,
+        0.25,
+        0.15,
+        0.15
+      ]
+    },
+    {
+      "id": "tki_kimia",
+      "code": "TKI",
+      "name": "Teknik Kimia Industri",
+      "bidang": "Teknologi Manufaktur dan Rekayasa",
+      "program": "Teknik Kimia Industri",
+      "summary_smp": "Operasi proses produksi kimia, pengendalian mutu laboratorium industri & pengolahan limbah.",
+      "mapel_praktik": [
+        "Analisis Kimia Industri",
+        "Operasi Teknik Kimia",
+        "Kendali Mutu & Limbah"
+      ],
+      "lanjut_kuliah": [
+        "S1 Teknik Kimia",
+        "S1 Kimia",
+        "D4 Teknologi Kimia Industri"
+      ],
+      "karir_awal": [
+        "Operator Proses Industri",
+        "Analis QC Laboratorium",
+        "Teknisi Pengolahan Air/Limbah"
+      ],
+      "trait": [
+        0.76,
+        0.96,
+        0.36,
+        0.72,
+        0.88
+      ],
+      "riasec": [
+        0.78,
+        0.94,
+        0.18,
+        0.35,
+        0.42,
+        0.94
+      ],
+      "work_values": [
+        0.92,
+        0.82,
+        0.58,
+        0.52,
+        0.45,
+        0.68
+      ],
+      "environment": [
+        0.85,
+        0.55,
+        0.94,
+        0.72,
+        0.8,
+        0.25
+      ],
+      "academic_pref": [
+        0.84,
+        0.78,
+        0.9,
+        0.28,
+        0.18,
+        0.15
+      ]
+    },
+    {
+      "id": "logistik",
+      "code": "TLG",
+      "name": "Teknik Logistik & Rantai Pasok",
+      "bidang": "Teknologi Manufaktur dan Rekayasa",
+      "program": "Teknik Logistik",
+      "summary_smp": "Manajemen pergudangan modern, alur distribusi barang, stok digital & keselamatan pengiriman.",
+      "mapel_praktik": [
+        "Manajemen Pergudangan",
+        "Distribusi & Ekspor-Impor",
+        "Inventaris Digital"
+      ],
+      "lanjut_kuliah": [
+        "S1 Teknik Industri",
+        "S1 Manajemen Logistik",
+        "D4 Transportasi"
+      ],
+      "karir_awal": [
+        "Staf Gudang & Inventaris",
+        "Koordinator Distribusi",
+        "Admin Supply Chain"
+      ],
+      "trait": [
+        0.66,
+        0.92,
+        0.58,
+        0.76,
+        0.84
+      ],
+      "riasec": [
+        0.68,
+        0.65,
+        0.18,
+        0.48,
+        0.72,
+        0.92
+      ],
+      "work_values": [
+        0.88,
+        0.82,
+        0.55,
+        0.55,
+        0.4,
+        0.65
+      ],
+      "environment": [
+        0.7,
+        0.68,
+        0.92,
+        0.78,
+        0.78,
+        0.35
+      ],
+      "academic_pref": [
+        0.85,
+        0.58,
+        0.18,
+        0.82,
+        0.32,
+        0.22
+      ]
+    },
+    {
+      "id": "ep_titl",
+      "code": "TITL",
+      "name": "Teknik Instalasi Tenaga Listrik",
+      "bidang": "Energi dan Pertambangan",
+      "program": "Teknik Ketenagalistrikan",
+      "summary_smp": "Instalasi listrik gedung/industri, panel kendali motor listrik, pemeliharaan jaringan & K3 listrik.",
+      "mapel_praktik": [
+        "Instalasi Penerangan & Tenaga",
+        "Panel Kendali Industri",
+        "Perawatan Motor Listrik"
+      ],
+      "lanjut_kuliah": [
+        "S1 Teknik Elektro",
+        "D4 Teknik Listrik Industri",
+        "S1 Pend. Teknik Elektro"
+      ],
+      "karir_awal": [
+        "Teknisi Listrik Gedung/Pabrik",
+        "Panel Maker",
+        "Teknisi PLN Mitra"
+      ],
+      "trait": [
+        0.7,
+        0.94,
+        0.42,
+        0.68,
+        0.88
+      ],
+      "riasec": [
+        0.95,
+        0.78,
+        0.18,
+        0.32,
+        0.45,
+        0.86
+      ],
+      "work_values": [
+        0.9,
+        0.82,
+        0.55,
+        0.55,
+        0.45,
+        0.65
+      ],
+      "environment": [
+        0.96,
+        0.6,
+        0.92,
+        0.8,
+        0.72,
+        0.55
+      ],
+      "academic_pref": [
+        0.92,
+        0.88,
+        0.2,
+        0.28,
+        0.18,
+        0.15
+      ]
+    },
+    {
+      "id": "ep_ebt",
+      "code": "TEBT",
+      "name": "Teknik Energi Terbarukan (Surya & Bioenergi)",
+      "bidang": "Energi dan Pertambangan",
+      "program": "Teknik Energi Terbarukan",
+      "summary_smp": "Perancangan sistem panel surya (PLTS), pembangkit ramah lingkungan & efisiensi energi bersih.",
+      "mapel_praktik": [
+        "Sistem PLTS & Inverter",
+        "Konversi Energi Biomassa/Mikrohidro",
+        "Audit Energi"
+      ],
+      "lanjut_kuliah": [
+        "S1 Teknik Elektro / Fisika",
+        "S1 Teknik Energi Terbarukan",
+        "D4 Konversi Energi"
+      ],
+      "karir_awal": [
+        "Teknisi PLTS Surya",
+        "Energy Efficiency Analyst",
+        "Teknisi Energi Hijau"
+      ],
+      "trait": [
+        0.86,
+        0.9,
+        0.48,
+        0.74,
+        0.84
+      ],
+      "riasec": [
+        0.88,
+        0.86,
+        0.3,
+        0.45,
+        0.52,
+        0.74
+      ],
+      "work_values": [
+        0.8,
+        0.84,
+        0.82,
+        0.68,
+        0.78,
+        0.7
+      ],
+      "environment": [
+        0.9,
+        0.62,
+        0.72,
+        0.68,
+        0.55,
+        0.82
+      ],
+      "academic_pref": [
+        0.86,
+        0.86,
+        0.55,
+        0.35,
+        0.22,
+        0.18
+      ]
+    },
+    {
+      "id": "ep_geotambang",
+      "code": "GEO-T",
+      "name": "Geologi Pertambangan",
+      "bidang": "Energi dan Pertambangan",
+      "program": "Teknik Geologi Pertambangan",
+      "summary_smp": "Pengenalan batuan/mineral, pemetaan lapisan tanah, survei tambang, keselamatan & reklamasi lahan.",
+      "mapel_praktik": [
+        "Identifikasi Batuan & Mineral",
+        "Pemetaan Geologi Lapangan",
+        "Keselamatan Tambang (HSE)"
+      ],
+      "lanjut_kuliah": [
+        "S1 Teknik Pertambangan",
+        "S1 Teknik Geologi",
+        "S1 Geofisika"
+      ],
+      "karir_awal": [
+        "Junior Field Geologist",
+        "Surveyor Tambang",
+        "Staf K3 Pertambangan"
+      ],
+      "trait": [
+        0.8,
+        0.9,
+        0.45,
+        0.68,
+        0.9
+      ],
+      "riasec": [
+        0.92,
+        0.88,
+        0.2,
+        0.32,
+        0.48,
+        0.76
+      ],
+      "work_values": [
+        0.84,
+        0.85,
+        0.55,
+        0.62,
+        0.5,
+        0.5
+      ],
+      "environment": [
+        0.9,
+        0.68,
+        0.78,
+        0.84,
+        0.65,
+        0.96
+      ],
+      "academic_pref": [
+        0.88,
+        0.76,
+        0.72,
+        0.3,
+        0.22,
+        0.15
+      ]
+    },
+    {
+      "id": "kb_dpib",
+      "code": "DPIB",
+      "name": "Desain Pemodelan dan Informasi Bangunan (Arsitektur/BIM)",
+      "bidang": "Teknologi Konstruksi dan Bangunan",
+      "program": "Desain Pemodelan dan Informasi Bangunan",
+      "summary_smp": "Menggambar denah bangunan 2D/3D (AutoCAD, SketchUp, BIM), desain interior/eksterior & hitung RAB.",
+      "mapel_praktik": [
+        "Gambar Konstruksi AutoCAD & BIM",
+        "Desain 3D Bangunan",
+        "Rencana Anggaran Biaya (RAB)"
+      ],
+      "lanjut_kuliah": [
+        "S1 Arsitektur",
+        "S1 Teknik Sipil",
+        "D4 Perancangan Bangunan"
+      ],
+      "karir_awal": [
+        "CAD/BIM Drafter",
+        "Asisten Arsitek",
+        "Estimator Proyek Konstruksi"
+      ],
+      "trait": [
+        0.92,
+        0.9,
+        0.48,
+        0.68,
+        0.8
+      ],
+      "riasec": [
+        0.76,
+        0.74,
+        0.86,
+        0.35,
+        0.52,
+        0.84
+      ],
+      "work_values": [
+        0.78,
+        0.85,
+        0.62,
+        0.76,
+        0.88,
+        0.68
+      ],
+      "environment": [
+        0.76,
+        0.68,
+        0.72,
+        0.68,
+        0.45,
+        0.45
+      ],
+      "academic_pref": [
+        0.84,
+        0.82,
+        0.18,
+        0.38,
+        0.22,
+        0.78
+      ]
+    },
+    {
+      "id": "kb_tkp",
+      "code": "TKP",
+      "name": "Teknik Konstruksi dan Perumahan",
+      "bidang": "Teknologi Konstruksi dan Bangunan",
+      "program": "Teknik Konstruksi dan Perumahan",
+      "summary_smp": "Praktik pelaksanaan pekerjaan bangunan gedung, pengukuran lahan proyek, beton/kayu & pengawasan K3.",
+      "mapel_praktik": [
+        "Konstruksi Gedung & Beton",
+        "Pengukuran Tanah Proyek",
+        "Manajemen Pelaksanaan Proyek"
+      ],
+      "lanjut_kuliah": [
+        "S1 Teknik Sipil",
+        "D4 Teknik Konstruksi Gedung"
+      ],
+      "karir_awal": [
+        "Pelaksana Lapangan Konstruksi",
+        "Pengawas Proyek (Site Inspector)",
+        "Wirausaha Kontraktor"
+      ],
+      "trait": [
+        0.7,
+        0.9,
+        0.58,
+        0.72,
+        0.86
+      ],
+      "riasec": [
+        0.94,
+        0.62,
+        0.32,
+        0.42,
+        0.68,
+        0.78
+      ],
+      "work_values": [
+        0.84,
+        0.82,
+        0.58,
+        0.62,
+        0.48,
+        0.6
+      ],
+      "environment": [
+        0.88,
+        0.78,
+        0.84,
+        0.8,
+        0.6,
+        0.92
+      ],
+      "academic_pref": [
+        0.94,
+        0.78,
+        0.18,
+        0.42,
+        0.25,
+        0.28
+      ]
+    },
+    {
+      "id": "kb_geomatika",
+      "code": "GEO",
+      "name": "Teknik Geomatika (Survei & Pemetaan GIS)",
+      "bidang": "Teknologi Konstruksi dan Bangunan",
+      "program": "Teknik Geospasial",
+      "summary_smp": "Survei pemetaan topografi menggunakan Total Station, GPS/GNSS, drone pemetaan & Sistem Informasi Geografis.",
+      "mapel_praktik": [
+        "Survei Terestris & GNSS",
+        "Fotogrametri Drone",
+        "Pemetaan Digital GIS"
+      ],
+      "lanjut_kuliah": [
+        "S1 Teknik Geodesi & Geomatika",
+        "S1 Geografi",
+        "D4 Sistem Informasi Geografis"
+      ],
+      "karir_awal": [
+        "Surveyor Pemetaan",
+        "Operator Drone Pemetaan",
+        "Analis GIS"
+      ],
+      "trait": [
+        0.82,
+        0.94,
+        0.44,
+        0.68,
+        0.85
+      ],
+      "riasec": [
+        0.86,
+        0.9,
+        0.38,
+        0.32,
+        0.46,
+        0.86
+      ],
+      "work_values": [
+        0.82,
+        0.84,
+        0.62,
+        0.72,
+        0.66,
+        0.68
+      ],
+      "environment": [
+        0.88,
+        0.62,
+        0.84,
+        0.68,
+        0.58,
+        0.86
+      ],
+      "academic_pref": [
+        0.85,
+        0.88,
+        0.45,
+        0.28,
+        0.25,
+        0.25
+      ]
+    },
+    {
+      "id": "mar_nautika",
+      "code": "NKN",
+      "name": "Nautika Kapal Niaga (Pelayaran)",
+      "bidang": "Kemaritiman",
+      "program": "Nautika Kapal Niaga",
+      "summary_smp": "Ilmu pelayaran, navigasi peta laut & radar, olah gerak kapal, keselamatan maritim & kedisiplinan pelaut.",
+      "mapel_praktik": [
+        "Navigasi Elektronik & Peta Laut",
+        "Olah Gerak & Pengendalian Kapal",
+        "Keselamatan Pelayaran"
+      ],
+      "lanjut_kuliah": [
+        "D4 Pelayaran (STIP/Poltekpel)",
+        "S1 Transportasi Laut",
+        "Sertifikasi ANT"
+      ],
+      "karir_awal": [
+        "Mualim / Perwira Dek Kapal",
+        "Petugas Syahbandar & Pelabuhan",
+        "Marine Operations"
+      ],
+      "trait": [
+        0.76,
+        0.94,
+        0.6,
+        0.74,
+        0.95
+      ],
+      "riasec": [
+        0.92,
+        0.7,
+        0.15,
+        0.42,
+        0.74,
+        0.86
+      ],
+      "work_values": [
+        0.86,
+        0.88,
+        0.58,
+        0.62,
+        0.38,
+        0.35
+      ],
+      "environment": [
+        0.9,
+        0.82,
+        0.94,
+        0.92,
+        0.9,
+        0.98
+      ],
+      "academic_pref": [
+        0.9,
+        0.78,
+        0.35,
+        0.4,
+        0.3,
+        0.25
+      ]
+    },
+    {
+      "id": "mar_teknika",
+      "code": "TKN",
+      "name": "Teknika Kapal Niaga (Mesin Kapal)",
+      "bidang": "Kemaritiman",
+      "program": "Teknika Kapal Niaga",
+      "summary_smp": "Perawatan dan pengoperasian mesin diesel induk kapal, kelistrikan kapal & sistem permesinan bantu.",
+      "mapel_praktik": [
+        "Mesin Penggerak Utama Kapal",
+        "Permesinan Bantu & Pompa",
+        "Kelistrikan Kapal"
+      ],
+      "lanjut_kuliah": [
+        "D4 Teknika Pelayaran",
+        "S1 Teknik Perkapalan",
+        "Sertifikasi ATT"
+      ],
+      "karir_awal": [
+        "Masinis Kapal Niaga",
+        "Teknisi Galangan Kapal",
+        "Marine Engineer"
+      ],
+      "trait": [
+        0.7,
+        0.94,
+        0.45,
+        0.7,
+        0.94
+      ],
+      "riasec": [
+        0.96,
+        0.72,
+        0.15,
+        0.3,
+        0.52,
+        0.86
+      ],
+      "work_values": [
+        0.88,
+        0.84,
+        0.5,
+        0.58,
+        0.4,
+        0.35
+      ],
+      "environment": [
+        0.98,
+        0.7,
+        0.94,
+        0.9,
+        0.82,
+        0.82
+      ],
+      "academic_pref": [
+        0.95,
+        0.84,
+        0.2,
+        0.28,
+        0.18,
+        0.15
+      ]
+    },
+    {
+      "id": "mar_perikanan",
+      "code": "API",
+      "name": "Agribisnis Perikanan (Budidaya & Kelautan)",
+      "bidang": "Kemaritiman",
+      "program": "Agribisnis Perikanan",
+      "summary_smp": "Teknik pembenihan & pembesaran ikan/udang modern (bioflok), kualitas air & bisnis perikanan.",
+      "mapel_praktik": [
+        "Pembenihan & Pembesaran Ikan/Udang",
+        "Manajemen Kualitas Air",
+        "Kesehatan Ikan"
+      ],
+      "lanjut_kuliah": [
+        "S1 Akuakultur / Perikanan",
+        "S1 Ilmu Kelautan",
+        "D4 Teknologi Akuakultur"
+      ],
+      "karir_awal": [
+        "Teknisi Tambak Modern",
+        "Pembudidaya Perikanan",
+        "QC Hasil Laut"
+      ],
+      "trait": [
+        0.78,
+        0.86,
+        0.48,
+        0.72,
+        0.82
+      ],
+      "riasec": [
+        0.9,
+        0.78,
+        0.2,
+        0.4,
+        0.62,
+        0.68
+      ],
+      "work_values": [
+        0.72,
+        0.78,
+        0.68,
+        0.74,
+        0.62,
+        0.68
+      ],
+      "environment": [
+        0.84,
+        0.6,
+        0.6,
+        0.65,
+        0.35,
+        0.95
+      ],
+      "academic_pref": [
+        0.88,
+        0.4,
+        0.92,
+        0.55,
+        0.2,
+        0.15
+      ]
+    },
+    {
+      "id": "agribisnis",
+      "code": "ATP",
+      "name": "Agribisnis Tanaman & Pertanian Modern",
+      "bidang": "Agribisnis dan Agriteknologi",
+      "program": "Agribisnis Tanaman",
+      "summary_smp": "Budidaya tanaman, hidroponik, smart farming, pengendalian hama & manajemen usaha hasil tani.",
+      "mapel_praktik": [
+        "Pembibitan & Smart Farming",
+        "Pengolahan Tanah & Irigasi",
+        "Agribisnis Hasil Tani"
+      ],
+      "lanjut_kuliah": [
+        "S1 Agroteknologi / Agronomi",
+        "S1 Agribisnis",
+        "S1 Kehutanan"
+      ],
+      "karir_awal": [
+        "Supervisor Kebun Modern",
+        "Wirausaha Hidroponik",
+        "QC Pertanian"
+      ],
+      "trait": [
+        0.78,
+        0.85,
+        0.5,
+        0.72,
+        0.8
+      ],
+      "riasec": [
+        0.9,
+        0.78,
+        0.25,
+        0.4,
+        0.65,
+        0.65
+      ],
+      "work_values": [
+        0.68,
+        0.78,
+        0.68,
+        0.75,
+        0.65,
+        0.72
+      ],
+      "environment": [
+        0.85,
+        0.58,
+        0.55,
+        0.62,
+        0.35,
+        0.94
+      ],
+      "academic_pref": [
+        0.86,
+        0.38,
+        0.94,
+        0.58,
+        0.22,
+        0.18
+      ]
+    },
+    {
+      "id": "agr_aphp",
+      "code": "APHP",
+      "name": "Agribisnis Pengolahan Hasil Pertanian (Teknologi Pangan)",
+      "bidang": "Agribisnis dan Agriteknologi",
+      "program": "Agriteknologi Pengolahan Hasil Pertanian",
+      "summary_smp": "Teknologi pengolahan pangan, pengemasan, keamanan pangan (BPOM/Halal) & produk agroindustri.",
+      "mapel_praktik": [
+        "Pengolahan Nabati & Hewani",
+        "Pengendalian Mutu Pangan",
+        "Kemasan & Kewirausahaan"
+      ],
+      "lanjut_kuliah": [
+        "S1 Teknologi Pangan",
+        "S1 Teknologi Industri Pertanian",
+        "D4 Pengolahan Pangan"
+      ],
+      "karir_awal": [
+        "QC Industri Pangan",
+        "Staf Produksi Pangan",
+        "Pengusaha Olahan Pangan"
+      ],
+      "trait": [
+        0.78,
+        0.9,
+        0.48,
+        0.76,
+        0.82
+      ],
+      "riasec": [
+        0.75,
+        0.82,
+        0.38,
+        0.42,
+        0.58,
+        0.84
+      ],
+      "work_values": [
+        0.82,
+        0.82,
+        0.68,
+        0.65,
+        0.68,
+        0.72
+      ],
+      "environment": [
+        0.78,
+        0.65,
+        0.84,
+        0.65,
+        0.65,
+        0.25
+      ],
+      "academic_pref": [
+        0.84,
+        0.48,
+        0.9,
+        0.52,
+        0.2,
+        0.25
+      ]
+    },
+    {
+      "id": "kes_keperawatan",
+      "code": "LK",
+      "name": "Layanan Kesehatan (Asisten Keperawatan)",
+      "bidang": "Kesehatan dan Pekerjaan Sosial",
+      "program": "Layanan Kesehatan",
+      "summary_smp": "Pendampingan pasien, pemeriksaan tanda vital, P3K, anatomi dasar & etika pelayanan kesehatan.",
+      "mapel_praktik": [
+        "Anatomi Fisiologi",
+        "Keterampilan Dasar Keperawatan",
+        "Komunikasi Terapeutik"
+      ],
+      "lanjut_kuliah": [
+        "S1 Ilmu Keperawatan",
+        "S1 Kebidanan",
+        "S1 Kesehatan Masyarakat"
+      ],
+      "karir_awal": [
+        "Asisten Tenaga Kesehatan",
+        "Caregiver Profesional",
+        "Petugas Klinik"
+      ],
+      "trait": [
+        0.65,
+        0.9,
+        0.68,
+        0.95,
+        0.9
+      ],
+      "riasec": [
+        0.55,
+        0.72,
+        0.2,
+        0.95,
+        0.4,
+        0.85
+      ],
+      "work_values": [
+        0.85,
+        0.82,
+        0.96,
+        0.42,
+        0.32,
+        0.35
+      ],
+      "environment": [
+        0.35,
+        0.92,
+        0.82,
+        0.82,
+        0.72,
+        0.15
+      ],
+      "academic_pref": [
+        0.82,
+        0.28,
+        0.92,
+        0.2,
+        0.68,
+        0.25
+      ]
+    },
+    {
+      "id": "kes_farmasi",
+      "code": "TF",
+      "name": "Teknologi Farmasi (Farmasi Klinis & Komunitas)",
+      "bidang": "Kesehatan dan Pekerjaan Sosial",
+      "program": "Teknologi Farmasi",
+      "summary_smp": "Dasar peracikan sediaan farmasi, pengenalan obat, pelayanan apotek & ketelitian dosis kimia.",
+      "mapel_praktik": [
+        "Farmakologi Dasar",
+        "Ilmu Resep & Peracikan",
+        "Pelayanan Farmasi"
+      ],
+      "lanjut_kuliah": [
+        "S1 Farmasi",
+        "D3 Farmasi",
+        "S1 Gizi / Kimia"
+      ],
+      "karir_awal": [
+        "Asisten Tenaga Kefarmasian",
+        "Staf Apotek & Klinik",
+        "QC Farmasi"
+      ],
+      "trait": [
+        0.68,
+        0.96,
+        0.45,
+        0.8,
+        0.88
+      ],
+      "riasec": [
+        0.55,
+        0.92,
+        0.2,
+        0.72,
+        0.48,
+        0.96
+      ],
+      "work_values": [
+        0.92,
+        0.82,
+        0.8,
+        0.48,
+        0.35,
+        0.62
+      ],
+      "environment": [
+        0.55,
+        0.5,
+        0.88,
+        0.65,
+        0.82,
+        0.1
+      ],
+      "academic_pref": [
+        0.78,
+        0.45,
+        0.95,
+        0.25,
+        0.35,
+        0.18
+      ]
+    },
+    {
+      "id": "kes_peksos",
+      "code": "PS",
+      "name": "Pekerjaan Sosial (Pendampingan Masyarakat)",
+      "bidang": "Kesehatan dan Pekerjaan Sosial",
+      "program": "Pekerjaan Sosial",
+      "summary_smp": "Pendampingan sosial anak, lansia, disabilitas, rehabilitasi komunitas & layanan kesejahteraan sosial.",
+      "mapel_praktik": [
+        "Asesmen & Konseling Sosial",
+        "Pekerjaan Sosial Komunitas",
+        "Rehabilitasi Sosial"
+      ],
+      "lanjut_kuliah": [
+        "S1 Kesejahteraan Sosial",
+        "S1 Psikologi",
+        "S1 Sosiologi"
+      ],
+      "karir_awal": [
+        "Asisten Pekerja Sosial",
+        "Pendamping Sosial Masyarakat",
+        "Staf Lembaga Filantropi"
+      ],
+      "trait": [
+        0.8,
+        0.85,
+        0.72,
+        0.96,
+        0.88
+      ],
+      "riasec": [
+        0.25,
+        0.55,
+        0.35,
+        0.98,
+        0.6,
+        0.6
+      ],
+      "work_values": [
+        0.78,
+        0.75,
+        0.98,
+        0.55,
+        0.48,
+        0.6
+      ],
+      "environment": [
+        0.15,
+        0.94,
+        0.55,
+        0.65,
+        0.55,
+        0.65
+      ],
+      "academic_pref": [
+        0.78,
+        0.15,
+        0.4,
+        0.25,
+        0.96,
+        0.48
+      ]
+    },
+    {
+      "id": "akl",
+      "code": "AKL",
+      "name": "Akuntansi dan Keuangan Lembaga",
+      "bidang": "Bisnis dan Manajemen",
+      "program": "Akuntansi dan Keuangan Lembaga",
+      "summary_smp": "Pembukuan keuangan perusahaan/instansi, aplikasi komputer akuntansi, perpajakan & anggaran.",
+      "mapel_praktik": [
+        "Akuntansi Keuangan",
+        "Komputer Akuntansi",
+        "Perpajakan",
+        "Akuntansi Lembaga"
+      ],
+      "lanjut_kuliah": [
+        "S1 Akuntansi",
+        "S1 Manajemen",
+        "D4 Akuntansi Sektor Publik"
+      ],
+      "karir_awal": [
+        "Staf Akuntansi & Keuangan",
+        "Admin Pajak",
+        "Teller Perbankan"
+      ],
+      "trait": [
+        0.6,
+        0.96,
+        0.42,
+        0.75,
+        0.88
+      ],
+      "riasec": [
+        0.22,
+        0.68,
+        0.18,
+        0.4,
+        0.58,
+        0.96
+      ],
+      "work_values": [
+        0.96,
+        0.82,
+        0.55,
+        0.42,
+        0.28,
+        0.72
+      ],
+      "environment": [
+        0.28,
+        0.45,
+        0.95,
+        0.75,
+        0.88,
+        0.1
+      ],
+      "academic_pref": [
+        0.78,
+        0.52,
+        0.1,
+        0.96,
+        0.35,
+        0.18
+      ]
+    },
+    {
+      "id": "mplb",
+      "code": "MPLB",
+      "name": "Manajemen Perkantoran dan Layanan Bisnis",
+      "bidang": "Bisnis dan Manajemen",
+      "program": "Manajemen Perkantoran dan Layanan Bisnis",
+      "summary_smp": "Tata kelola administrasi modern, korespondensi bisnis, layanan pelanggan, kearsipan digital & humas.",
+      "mapel_praktik": [
+        "Otomatisasi Perkantoran",
+        "Kearsipan Digital",
+        "Humas & Layanan Bisnis"
+      ],
+      "lanjut_kuliah": [
+        "S1 Manajemen",
+        "S1 Administrasi Bisnis/Publik",
+        "S1 Sastra Inggris"
+      ],
+      "karir_awal": [
+        "Staf Administrasi",
+        "Sekretaris Junior",
+        "Customer Relation Officer"
+      ],
+      "trait": [
+        0.68,
+        0.94,
+        0.7,
+        0.88,
+        0.85
+      ],
+      "riasec": [
+        0.2,
+        0.52,
+        0.35,
+        0.78,
+        0.72,
+        0.95
+      ],
+      "work_values": [
+        0.9,
+        0.78,
+        0.72,
+        0.48,
+        0.35,
+        0.72
+      ],
+      "environment": [
+        0.22,
+        0.82,
+        0.92,
+        0.6,
+        0.88,
+        0.1
+      ],
+      "academic_pref": [
+        0.76,
+        0.25,
+        0.1,
+        0.86,
+        0.65,
+        0.48
+      ]
+    },
+    {
+      "id": "bdp_pemasaran",
+      "code": "BDP/BR",
+      "name": "Bisnis Digital dan Pemasaran",
+      "bidang": "Bisnis dan Manajemen",
+      "program": "Pemasaran",
+      "summary_smp": "Strategi jualan daring/luring, pemasaran media sosial, copywriting promosi, riset pasar & e-commerce.",
+      "mapel_praktik": [
+        "Digital Marketing & E-Commerce",
+        "Negosiasi & Komunikasi Bisnis",
+        "Konten Pemasaran"
+      ],
+      "lanjut_kuliah": [
+        "S1 Manajemen",
+        "S1 Bisnis Digital",
+        "S1 Ilmu Komunikasi"
+      ],
+      "karir_awal": [
+        "Digital Marketer",
+        "E-Commerce Specialist",
+        "Wirausaha Muda"
+      ],
+      "trait": [
+        0.88,
+        0.8,
+        0.92,
+        0.75,
+        0.76
+      ],
+      "riasec": [
+        0.22,
+        0.52,
+        0.72,
+        0.68,
+        0.95,
+        0.6
+      ],
+      "work_values": [
+        0.5,
+        0.9,
+        0.48,
+        0.82,
+        0.9,
+        0.65
+      ],
+      "environment": [
+        0.25,
+        0.85,
+        0.32,
+        0.75,
+        0.3,
+        0.25
+      ],
+      "academic_pref": [
+        0.78,
+        0.32,
+        0.1,
+        0.92,
+        0.45,
+        0.72
+      ]
+    },
+    {
+      "id": "par_perhotelan",
+      "code": "PH",
+      "name": "Perhotelan (Hospitality & Layanan Tamu)",
+      "bidang": "Pariwisata",
+      "program": "Perhotelan",
+      "summary_smp": "Standar pelayanan tamu hotel berbintang, front office, housekeeping, MICE & komunikasi bahasa asing.",
+      "mapel_praktik": [
+        "Front Office & Reservasi",
+        "Housekeeping & Laundry",
+        "Hospitality English"
+      ],
+      "lanjut_kuliah": [
+        "D4 Pengelolaan Perhotelan",
+        "S1 Pariwisata",
+        "S1 Manajemen / Sastra Inggris"
+      ],
+      "karir_awal": [
+        "Front Desk Hotel",
+        "Guest Relation Officer",
+        "Event & Hospitality Staff"
+      ],
+      "trait": [
+        0.76,
+        0.86,
+        0.9,
+        0.94,
+        0.84
+      ],
+      "riasec": [
+        0.45,
+        0.35,
+        0.48,
+        0.9,
+        0.78,
+        0.72
+      ],
+      "work_values": [
+        0.7,
+        0.8,
+        0.78,
+        0.55,
+        0.6,
+        0.55
+      ],
+      "environment": [
+        0.25,
+        0.92,
+        0.68,
+        0.75,
+        0.76,
+        0.35
+      ],
+      "academic_pref": [
+        0.88,
+        0.15,
+        0.15,
+        0.72,
+        0.55,
+        0.85
+      ]
+    },
+    {
+      "id": "kuliner_perhotelan",
+      "code": "KL",
+      "name": "Kuliner (Tata Boga & Usaha Makanan)",
+      "bidang": "Pariwisata",
+      "program": "Kuliner",
+      "summary_smp": "Teknik memasak profesional, pastry & bakery, penyajian hidangan, higienitas dapur & bisnis kuliner.",
+      "mapel_praktik": [
+        "Pengolahan Makanan Kontinental & Nusantara",
+        "Pastry & Bakery",
+        "Manajemen Dapur"
+      ],
+      "lanjut_kuliah": [
+        "D4 Pengelolaan Kuliner",
+        "S1 Gizi",
+        "S1 Manajemen Bisnis"
+      ],
+      "karir_awal": [
+        "Commis Chef / Pastry",
+        "Food Stylist",
+        "Wirausaha Kuliner Modern"
+      ],
+      "trait": [
+        0.85,
+        0.86,
+        0.72,
+        0.84,
+        0.82
+      ],
+      "riasec": [
+        0.78,
+        0.4,
+        0.78,
+        0.68,
+        0.7,
+        0.6
+      ],
+      "work_values": [
+        0.65,
+        0.84,
+        0.7,
+        0.7,
+        0.88,
+        0.5
+      ],
+      "environment": [
+        0.65,
+        0.82,
+        0.58,
+        0.82,
+        0.45,
+        0.25
+      ],
+      "academic_pref": [
+        0.94,
+        0.15,
+        0.55,
+        0.65,
+        0.25,
+        0.68
+      ]
+    },
+    {
+      "id": "par_ulw",
+      "code": "ULW",
+      "name": "Usaha Layanan Wisata (Tour, Travel & Tiketing)",
+      "bidang": "Pariwisata",
+      "program": "Usaha Layanan Wisata",
+      "summary_smp": "Perencanaan paket wisata, sistem reservasi tiket/destinasi, pemanduan wisata (tour guiding) & MICE.",
+      "mapel_praktik": [
+        "Perencanaan Perjalanan Wisata",
+        "Reservasi & Tiketing",
+        "Pemanduan Wisata"
+      ],
+      "lanjut_kuliah": [
+        "S1 Pariwisata",
+        "S1 Sastra Inggris",
+        "S1 Ilmu Komunikasi"
+      ],
+      "karir_awal": [
+        "Tour Planner / Travel Agent",
+        "Tour Leader / Guide",
+        "MICE Coordinator"
+      ],
+      "trait": [
+        0.86,
+        0.82,
+        0.94,
+        0.9,
+        0.82
+      ],
+      "riasec": [
+        0.38,
+        0.4,
+        0.62,
+        0.88,
+        0.86,
+        0.62
+      ],
+      "work_values": [
+        0.58,
+        0.82,
+        0.75,
+        0.76,
+        0.78,
+        0.58
+      ],
+      "environment": [
+        0.22,
+        0.92,
+        0.45,
+        0.72,
+        0.52,
+        0.88
+      ],
+      "academic_pref": [
+        0.84,
+        0.18,
+        0.2,
+        0.74,
+        0.55,
+        0.88
+      ]
+    },
+    {
+      "id": "dkv",
+      "code": "DKV",
+      "name": "Desain Komunikasi Visual (DKV / Multimedia)",
+      "bidang": "Seni dan Ekonomi Kreatif",
+      "program": "Desain Komunikasi Visual",
+      "summary_smp": "Desain grafis, ilustrasi digital, fotografi, video editing, animasi dasar & komunikasi visual brand.",
+      "mapel_praktik": [
+        "Desain Publikasi & Ilustrasi",
+        "Fotografi & Videografi",
+        "Motion Graphic",
+        "UI/UX Dasar"
+      ],
+      "lanjut_kuliah": [
+        "S1 Desain Komunikasi Visual",
+        "S1 Informatika (UI/UX)",
+        "S1 Ilmu Komunikasi"
+      ],
+      "karir_awal": [
+        "Graphic Designer",
+        "Content Creator",
+        "UI/UX Junior Designer"
+      ],
+      "trait": [
+        0.95,
+        0.78,
+        0.65,
+        0.7,
+        0.72
+      ],
+      "riasec": [
+        0.38,
+        0.55,
+        0.95,
+        0.45,
+        0.65,
+        0.4
+      ],
+      "work_values": [
+        0.48,
+        0.85,
+        0.52,
+        0.88,
+        0.96,
+        0.78
+      ],
+      "environment": [
+        0.55,
+        0.65,
+        0.35,
+        0.68,
+        0.25,
+        0.25
+      ],
+      "academic_pref": [
+        0.86,
+        0.48,
+        0.1,
+        0.48,
+        0.3,
+        0.96
+      ]
+    },
+    {
+      "id": "broadcasting",
+      "code": "BCF",
+      "name": "Broadcasting dan Perfilman",
+      "bidang": "Seni dan Ekonomi Kreatif",
+      "program": "Broadcasting dan Perfilman",
+      "summary_smp": "Produksi siaran, penulisan naskah, tata kamera & cahaya, podcasting serta penyuntingan video.",
+      "mapel_praktik": [
+        "Tata Kamera & Pencahayaan",
+        "Penulisan Naskah Siaran",
+        "Editing Audio-Video"
+      ],
+      "lanjut_kuliah": [
+        "S1 Ilmu Komunikasi",
+        "S1 Film & Televisi",
+        "S1 Jurnalistik"
+      ],
+      "karir_awal": [
+        "Kameramen & Video Editor",
+        "Podcaster / Presenter",
+        "Social Media Producer"
+      ],
+      "trait": [
+        0.92,
+        0.78,
+        0.85,
+        0.76,
+        0.75
+      ],
+      "riasec": [
+        0.45,
+        0.48,
+        0.9,
+        0.72,
+        0.72,
+        0.38
+      ],
+      "work_values": [
+        0.45,
+        0.85,
+        0.6,
+        0.82,
+        0.94,
+        0.6
+      ],
+      "environment": [
+        0.42,
+        0.85,
+        0.3,
+        0.82,
+        0.3,
+        0.55
+      ],
+      "academic_pref": [
+        0.86,
+        0.35,
+        0.1,
+        0.45,
+        0.52,
+        0.94
+      ]
+    },
+    {
+      "id": "seni_busana",
+      "code": "DPB",
+      "name": "Desain dan Produksi Busana (Tata Busana / Fashion)",
+      "bidang": "Seni dan Ekonomi Kreatif",
+      "program": "Busana",
+      "summary_smp": "Menggambar desain fashion, pembuatan pola pakaian, teknik menjahit butik & branding produk busana.",
+      "mapel_praktik": [
+        "Ilustrasi & Desain Fashion",
+        "Pembuatan Pola & Menjahit",
+        "Fashion Branding"
+      ],
+      "lanjut_kuliah": [
+        "S1 Desain Mode / Kriya Tekstil",
+        "D4 Tata Busana",
+        "S1 Manajemen Bisnis"
+      ],
+      "karir_awal": [
+        "Asisten Fashion Designer",
+        "Pattern Maker / Tailor",
+        "Pengusaha Brand Fashion"
+      ],
+      "trait": [
+        0.94,
+        0.82,
+        0.62,
+        0.75,
+        0.76
+      ],
+      "riasec": [
+        0.68,
+        0.42,
+        0.95,
+        0.48,
+        0.72,
+        0.48
+      ],
+      "work_values": [
+        0.52,
+        0.85,
+        0.5,
+        0.86,
+        0.96,
+        0.7
+      ],
+      "environment": [
+        0.62,
+        0.62,
+        0.45,
+        0.7,
+        0.32,
+        0.15
+      ],
+      "academic_pref": [
+        0.92,
+        0.22,
+        0.18,
+        0.62,
+        0.25,
+        0.94
+      ]
+    },
+    {
+      "id": "seni_kecantikan",
+      "code": "TKKR",
+      "name": "Tata Kecantikan Kulit dan Rambut (Spa & Estetika)",
+      "bidang": "Seni dan Ekonomi Kreatif",
+      "program": "Kecantikan dan Spa",
+      "summary_smp": "Perawatan kulit, tata rias wajah (MUA), penataan rambut, estetika layanan kecantikan & manajemen salon.",
+      "mapel_praktik": [
+        "Tata Rias Wajah & Karakter",
+        "Perawatan Kulit & Spa",
+        "Manajemen Usaha Salon"
+      ],
+      "lanjut_kuliah": [
+        "D4 Tata Rias & Kecantikan",
+        "S1 Manajemen Bisnis",
+        "Pendidikan Vokasional Tata Rias"
+      ],
+      "karir_awal": [
+        "Make-Up Artist (MUA)",
+        "Beautician / Aesthetician",
+        "Pemilik Studio Kecantikan"
+      ],
+      "trait": [
+        0.88,
+        0.84,
+        0.86,
+        0.92,
+        0.8
+      ],
+      "riasec": [
+        0.58,
+        0.35,
+        0.9,
+        0.88,
+        0.76,
+        0.45
+      ],
+      "work_values": [
+        0.6,
+        0.82,
+        0.75,
+        0.78,
+        0.88,
+        0.7
+      ],
+      "environment": [
+        0.35,
+        0.86,
+        0.48,
+        0.65,
+        0.4,
+        0.15
+      ],
+      "academic_pref": [
+        0.94,
+        0.15,
+        0.45,
+        0.68,
+        0.4,
+        0.88
+      ]
+    }
+  ],
+  "sma_fase_f_clusters": [
+    {
+      "id": "sma_stem_teknik",
+      "name": "Klaster MIPA, Komputasi & Rekayasa (SMA/MA)",
+      "summary_smp": "Untuk siswa yang kuat di berhitung, logika pemrograman, fisika/teknik, & menargetkan prodi Teknik, Sains Data, atau Komputer.",
+      "mapel_pilihan": [
+        "Matematika Tingkat Lanjut",
+        "Fisika",
+        "Informatika",
+        "Kimia / Bahasa Inggris Lanjut"
+      ],
+      "snbp_prodi_target": [
+        "S1 Informatika",
+        "S1 Teknik Elektro",
+        "S1 Teknik Sipil",
+        "S1 Teknik Industri",
+        "S1 Sains Data"
+      ],
+      "trait": [
+        0.88,
+        0.92,
+        0.45,
+        0.62,
+        0.82
+      ],
+      "riasec": [
+        0.58,
+        0.94,
+        0.35,
+        0.28,
+        0.48,
+        0.82
+      ],
+      "work_values": [
+        0.78,
+        0.9,
+        0.48,
+        0.82,
+        0.82,
+        0.68
+      ],
+      "environment": [
+        0.85,
+        0.62,
+        0.62,
+        0.6,
+        0.45,
+        0.18
+      ],
+      "academic_pref": [
+        0.28,
+        0.96,
+        0.4,
+        0.38,
+        0.2,
+        0.25
+      ]
+    },
+    {
+      "id": "sma_kesehatan_hayati",
+      "name": "Klaster Kesehatan, Hayati & Lingkungan (SMA/MA)",
+      "summary_smp": "Untuk siswa yang berminat pada ilmu makhluk hidup, kedokteran, keperawatan, farmasi, gizi, atau pertanian/lingkungan.",
+      "mapel_pilihan": [
+        "Biologi",
+        "Kimia",
+        "Matematika Tingkat Lanjut",
+        "Fisika / Sosiologi"
+      ],
+      "snbp_prodi_target": [
+        "S1 Kedokteran",
+        "S1 Ilmu Keperawatan",
+        "S1 Farmasi",
+        "S1 Ilmu Gizi",
+        "S1 Agroteknologi"
+      ],
+      "trait": [
+        0.74,
+        0.94,
+        0.56,
+        0.86,
+        0.9
+      ],
+      "riasec": [
+        0.52,
+        0.9,
+        0.22,
+        0.82,
+        0.45,
+        0.88
+      ],
+      "work_values": [
+        0.86,
+        0.9,
+        0.88,
+        0.55,
+        0.48,
+        0.48
+      ],
+      "environment": [
+        0.5,
+        0.72,
+        0.82,
+        0.75,
+        0.72,
+        0.28
+      ],
+      "academic_pref": [
+        0.3,
+        0.48,
+        0.96,
+        0.22,
+        0.45,
+        0.2
+      ]
+    },
+    {
+      "id": "sma_bisnis_ekonomi",
+      "name": "Klaster Ekonomi, Bisnis & Manajemen (SMA/MA)",
+      "summary_smp": "Untuk siswa yang senang menganalisis keuangan, memimpin usaha, akuntansi, bisnis digital & ekonomi makro.",
+      "mapel_pilihan": [
+        "Ekonomi",
+        "Matematika Tingkat Lanjut",
+        "Sosiologi / Informatika",
+        "Bahasa Inggris Lanjut"
+      ],
+      "snbp_prodi_target": [
+        "S1 Manajemen",
+        "S1 Akuntansi",
+        "S1 Ilmu Ekonomi",
+        "S1 Bisnis Digital",
+        "PKN STAN / Keuangan Negara"
+      ],
+      "trait": [
+        0.8,
+        0.9,
+        0.74,
+        0.76,
+        0.84
+      ],
+      "riasec": [
+        0.22,
+        0.68,
+        0.38,
+        0.62,
+        0.92,
+        0.85
+      ],
+      "work_values": [
+        0.75,
+        0.92,
+        0.5,
+        0.75,
+        0.7,
+        0.62
+      ],
+      "environment": [
+        0.3,
+        0.78,
+        0.62,
+        0.78,
+        0.68,
+        0.15
+      ],
+      "academic_pref": [
+        0.32,
+        0.52,
+        0.12,
+        0.96,
+        0.5,
+        0.35
+      ]
+    },
+    {
+      "id": "sma_sosial_hukum",
+      "name": "Klaster Sosial, Hukum, Pendidikan & Psikologi (SMA/MA)",
+      "summary_smp": "Untuk siswa yang peka isu masyarakat, senang berdiskusi, mengajar/konseling, hukum & kedinasan pemerintahan.",
+      "mapel_pilihan": [
+        "Sosiologi",
+        "Pendidikan Pancasila / Sejarah Lanjut",
+        "Ekonomi / Antropologi",
+        "Bahasa Indonesia / Inggris Lanjut"
+      ],
+      "snbp_prodi_target": [
+        "S1 Ilmu Hukum",
+        "S1 Psikologi",
+        "S1 Hubungan Internasional",
+        "S1 Administrasi Publik",
+        "IPDN / Ilmu Pemerintahan"
+      ],
+      "trait": [
+        0.8,
+        0.88,
+        0.74,
+        0.88,
+        0.85
+      ],
+      "riasec": [
+        0.2,
+        0.68,
+        0.35,
+        0.88,
+        0.82,
+        0.75
+      ],
+      "work_values": [
+        0.82,
+        0.82,
+        0.88,
+        0.62,
+        0.55,
+        0.62
+      ],
+      "environment": [
+        0.22,
+        0.85,
+        0.68,
+        0.7,
+        0.78,
+        0.15
+      ],
+      "academic_pref": [
+        0.28,
+        0.2,
+        0.25,
+        0.45,
+        0.96,
+        0.52
+      ]
+    },
+    {
+      "id": "sma_bahasa_media",
+      "name": "Klaster Bahasa, Komunikasi & Media Digital (SMA/MA)",
+      "summary_smp": "Untuk siswa yang cakap berbahasa, suka menulis, berbicara di depan umum, jurnalisme & hubungan internasional.",
+      "mapel_pilihan": [
+        "Bahasa Inggris Tingkat Lanjut",
+        "Bahasa Indonesia Lanjut",
+        "Sosiologi",
+        "Seni / Informatika"
+      ],
+      "snbp_prodi_target": [
+        "S1 Sastra Inggris",
+        "S1 Ilmu Komunikasi",
+        "S1 Jurnalistik",
+        "S1 Hubungan Masyarakat",
+        "S1 Pendidikan Bahasa"
+      ],
+      "trait": [
+        0.9,
+        0.82,
+        0.84,
+        0.82,
+        0.8
+      ],
+      "riasec": [
+        0.2,
+        0.58,
+        0.85,
+        0.78,
+        0.78,
+        0.48
+      ],
+      "work_values": [
+        0.55,
+        0.85,
+        0.72,
+        0.8,
+        0.88,
+        0.68
+      ],
+      "environment": [
+        0.25,
+        0.85,
+        0.35,
+        0.72,
+        0.42,
+        0.25
+      ],
+      "academic_pref": [
+        0.35,
+        0.22,
+        0.12,
+        0.48,
+        0.62,
+        0.94
+      ]
+    },
+    {
+      "id": "sma_seni_desain",
+      "name": "Klaster Seni, Desain & Arsitektur Kreatif (SMA/MA)",
+      "summary_smp": "Untuk siswa dengan imajinasi visual kuat menuju Arsitektur, Desain Produk, DKV, maupun Seni Pertunjukan.",
+      "mapel_pilihan": [
+        "Seni Budaya / Seni Rupa",
+        "Informatika",
+        "Bahasa Inggris Lanjut",
+        "Fisika (untuk Arsitektur)"
+      ],
+      "snbp_prodi_target": [
+        "S1 Arsitektur",
+        "S1 Desain Komunikasi Visual",
+        "S1 Desain Produk / Interior",
+        "S1 Film & Televisi"
+      ],
+      "trait": [
+        0.96,
+        0.78,
+        0.62,
+        0.72,
+        0.72
+      ],
+      "riasec": [
+        0.42,
+        0.55,
+        0.96,
+        0.48,
+        0.62,
+        0.35
+      ],
+      "work_values": [
+        0.45,
+        0.85,
+        0.55,
+        0.92,
+        0.98,
+        0.75
+      ],
+      "environment": [
+        0.52,
+        0.65,
+        0.32,
+        0.65,
+        0.25,
+        0.22
+      ],
+      "academic_pref": [
+        0.48,
+        0.45,
+        0.12,
+        0.38,
+        0.32,
+        0.96
+      ]
+    }
+  ],
+  "ma_mak_pathways": [
+    {
+      "id": "ma_akademik",
+      "name": "Madrasah Aliyah (MA) Reguler / Peminatan Akademik (MIPA/IPS/Bahasa)",
+      "summary_smp": "Memadukan kurikulum SMA Fase F dengan penguatan ilmu agama Islam, cocok bagi siswa MTs/SMP menuju PTN/PTKIN.",
+      "trait": [
+        0.78,
+        0.9,
+        0.6,
+        0.85,
+        0.86
+      ],
+      "riasec": [
+        0.35,
+        0.78,
+        0.42,
+        0.72,
+        0.62,
+        0.74
+      ],
+      "work_values": [
+        0.8,
+        0.84,
+        0.84,
+        0.6,
+        0.55,
+        0.66
+      ],
+      "environment": [
+        0.4,
+        0.76,
+        0.74,
+        0.65,
+        0.74,
+        0.2
+      ],
+      "academic_pref": [
+        0.3,
+        0.58,
+        0.55,
+        0.55,
+        0.76,
+        0.58
+      ]
+    },
+    {
+      "id": "ma_keagamaan",
+      "name": "Madrasah Aliyah Keagamaan (MAK / Program Ilmu Keagamaan)",
+      "summary_smp": "Pendalaman Bahasa Arab, Tafsir, Hadis, Fikih & pembinaan masyarakat menuju PTKIN, Timur Tengah, atau penyuluhan.",
+      "trait": [
+        0.76,
+        0.92,
+        0.68,
+        0.94,
+        0.9
+      ],
+      "riasec": [
+        0.2,
+        0.7,
+        0.45,
+        0.95,
+        0.68,
+        0.72
+      ],
+      "work_values": [
+        0.82,
+        0.76,
+        0.96,
+        0.58,
+        0.48,
+        0.72
+      ],
+      "environment": [
+        0.18,
+        0.85,
+        0.76,
+        0.55,
+        0.84,
+        0.35
+      ],
+      "academic_pref": [
+        0.25,
+        0.2,
+        0.2,
+        0.35,
+        0.92,
+        0.78
+      ]
+    },
+    {
+      "id": "mak_kejuruan",
+      "name": "Madrasah Aliyah Kejuruan (MAK — Vokasi Berbasis Pesantren/Madrasah)",
+      "summary_smp": "Pendidikan vokasi terapan (IT, tata busana, multimedia, agribisnis, teknik) dengan karakter keagamaan kuat.",
+      "trait": [
+        0.76,
+        0.88,
+        0.58,
+        0.84,
+        0.84
+      ],
+      "riasec": [
+        0.78,
+        0.64,
+        0.48,
+        0.68,
+        0.62,
+        0.74
+      ],
+      "work_values": [
+        0.82,
+        0.8,
+        0.82,
+        0.62,
+        0.58,
+        0.68
+      ],
+      "environment": [
+        0.72,
+        0.75,
+        0.74,
+        0.65,
+        0.68,
+        0.45
+      ],
+      "academic_pref": [
+        0.88,
+        0.55,
+        0.4,
+        0.55,
+        0.62,
+        0.48
+      ]
+    }
+  ],
+  "prodi_snbp_catalog": [
+    {
+      "id": "p_if",
+      "name": "S1 Informatika / Ilmu Komputer",
+      "rumpun": "Saintek & Teknologi",
+      "snbp_mapel": [
+        "Matematika Tingkat Lanjut",
+        "Informatika / Fisika"
+      ],
+      "trait": [
+        0.9,
+        0.9,
+        0.45,
+        0.62,
+        0.82
+      ],
+      "riasec": [
+        0.42,
+        0.95,
+        0.45,
+        0.28,
+        0.52,
+        0.82
+      ],
+      "work_values": [
+        0.75,
+        0.9,
+        0.45,
+        0.88,
+        0.88,
+        0.7
+      ],
+      "environment": [
+        0.9,
+        0.68,
+        0.45,
+        0.58,
+        0.28,
+        0.1
+      ],
+      "academic_pref": [
+        0.55,
+        0.98,
+        0.15,
+        0.35,
+        0.2,
+        0.3
+      ]
+    },
+    {
+      "id": "p_si",
+      "name": "S1 Sistem Informasi",
+      "rumpun": "Saintek & Bisnis Digital",
+      "snbp_mapel": [
+        "Matematika",
+        "Ekonomi / Informatika"
+      ],
+      "trait": [
+        0.85,
+        0.9,
+        0.68,
+        0.76,
+        0.82
+      ],
+      "riasec": [
+        0.32,
+        0.82,
+        0.42,
+        0.58,
+        0.8,
+        0.85
+      ],
+      "work_values": [
+        0.78,
+        0.9,
+        0.55,
+        0.75,
+        0.75,
+        0.68
+      ],
+      "environment": [
+        0.65,
+        0.85,
+        0.6,
+        0.7,
+        0.55,
+        0.12
+      ],
+      "academic_pref": [
+        0.5,
+        0.85,
+        0.12,
+        0.82,
+        0.35,
+        0.32
+      ]
+    },
+    {
+      "id": "p_ds",
+      "name": "S1 Sains Data / Statistika",
+      "rumpun": "Saintek & Matematika",
+      "snbp_mapel": [
+        "Matematika Tingkat Lanjut",
+        "Informatika / Ekonomi"
+      ],
+      "trait": [
+        0.88,
+        0.94,
+        0.38,
+        0.65,
+        0.84
+      ],
+      "riasec": [
+        0.25,
+        0.98,
+        0.28,
+        0.32,
+        0.55,
+        0.92
+      ],
+      "work_values": [
+        0.8,
+        0.92,
+        0.52,
+        0.8,
+        0.78,
+        0.7
+      ],
+      "environment": [
+        0.82,
+        0.58,
+        0.68,
+        0.58,
+        0.45,
+        0.1
+      ],
+      "academic_pref": [
+        0.35,
+        0.98,
+        0.2,
+        0.58,
+        0.25,
+        0.2
+      ]
+    },
+    {
+      "id": "p_te",
+      "name": "S1 Teknik Elektro / Teknik Komputer",
+      "rumpun": "Rekayasa & Teknik",
+      "snbp_mapel": [
+        "Fisika",
+        "Matematika Tingkat Lanjut"
+      ],
+      "trait": [
+        0.86,
+        0.92,
+        0.45,
+        0.65,
+        0.85
+      ],
+      "riasec": [
+        0.85,
+        0.9,
+        0.3,
+        0.3,
+        0.52,
+        0.78
+      ],
+      "work_values": [
+        0.82,
+        0.88,
+        0.52,
+        0.75,
+        0.76,
+        0.65
+      ],
+      "environment": [
+        0.92,
+        0.58,
+        0.68,
+        0.65,
+        0.55,
+        0.3
+      ],
+      "academic_pref": [
+        0.65,
+        0.95,
+        0.2,
+        0.3,
+        0.18,
+        0.18
+      ]
+    },
+    {
+      "id": "p_tm",
+      "name": "S1 Teknik Mesin / Otomotif (D4)",
+      "rumpun": "Rekayasa & Teknik",
+      "snbp_mapel": [
+        "Fisika",
+        "Matematika Tingkat Lanjut"
+      ],
+      "trait": [
+        0.74,
+        0.92,
+        0.46,
+        0.66,
+        0.86
+      ],
+      "riasec": [
+        0.95,
+        0.8,
+        0.28,
+        0.3,
+        0.48,
+        0.8
+      ],
+      "work_values": [
+        0.84,
+        0.84,
+        0.48,
+        0.6,
+        0.52,
+        0.62
+      ],
+      "environment": [
+        0.95,
+        0.6,
+        0.84,
+        0.72,
+        0.68,
+        0.45
+      ],
+      "academic_pref": [
+        0.78,
+        0.9,
+        0.18,
+        0.3,
+        0.18,
+        0.18
+      ]
+    },
+    {
+      "id": "p_ts",
+      "name": "S1 Teknik Sipil & Infrastruktur",
+      "rumpun": "Rekayasa & Konstruksi",
+      "snbp_mapel": [
+        "Matematika",
+        "Fisika"
+      ],
+      "trait": [
+        0.78,
+        0.92,
+        0.55,
+        0.72,
+        0.88
+      ],
+      "riasec": [
+        0.88,
+        0.82,
+        0.42,
+        0.42,
+        0.68,
+        0.82
+      ],
+      "work_values": [
+        0.82,
+        0.88,
+        0.65,
+        0.66,
+        0.6,
+        0.58
+      ],
+      "environment": [
+        0.85,
+        0.78,
+        0.8,
+        0.8,
+        0.62,
+        0.85
+      ],
+      "academic_pref": [
+        0.65,
+        0.92,
+        0.2,
+        0.48,
+        0.28,
+        0.28
+      ]
+    },
+    {
+      "id": "p_ars",
+      "name": "S1 Arsitektur",
+      "rumpun": "Rekayasa & Desain",
+      "snbp_mapel": [
+        "Matematika",
+        "Fisika / Seni Budaya"
+      ],
+      "trait": [
+        0.95,
+        0.86,
+        0.6,
+        0.72,
+        0.78
+      ],
+      "riasec": [
+        0.65,
+        0.72,
+        0.92,
+        0.48,
+        0.65,
+        0.62
+      ],
+      "work_values": [
+        0.65,
+        0.88,
+        0.65,
+        0.82,
+        0.94,
+        0.62
+      ],
+      "environment": [
+        0.68,
+        0.72,
+        0.55,
+        0.72,
+        0.42,
+        0.45
+      ],
+      "academic_pref": [
+        0.6,
+        0.78,
+        0.18,
+        0.38,
+        0.3,
+        0.88
+      ]
+    },
+    {
+      "id": "p_ti",
+      "name": "S1 Teknik Industri",
+      "rumpun": "Rekayasa & Manajemen",
+      "snbp_mapel": [
+        "Matematika Tingkat Lanjut",
+        "Fisika / Ekonomi"
+      ],
+      "trait": [
+        0.8,
+        0.94,
+        0.65,
+        0.78,
+        0.86
+      ],
+      "riasec": [
+        0.62,
+        0.82,
+        0.28,
+        0.55,
+        0.8,
+        0.9
+      ],
+      "work_values": [
+        0.85,
+        0.9,
+        0.58,
+        0.68,
+        0.62,
+        0.65
+      ],
+      "environment": [
+        0.68,
+        0.8,
+        0.86,
+        0.78,
+        0.72,
+        0.28
+      ],
+      "academic_pref": [
+        0.58,
+        0.82,
+        0.15,
+        0.85,
+        0.38,
+        0.22
+      ]
+    },
+    {
+      "id": "p_tambang",
+      "name": "S1 Teknik Pertambangan / Geologi",
+      "rumpun": "Energi & Kebumian",
+      "snbp_mapel": [
+        "Fisika",
+        "Kimia / Matematika"
+      ],
+      "trait": [
+        0.8,
+        0.9,
+        0.52,
+        0.68,
+        0.92
+      ],
+      "riasec": [
+        0.9,
+        0.88,
+        0.2,
+        0.35,
+        0.58,
+        0.76
+      ],
+      "work_values": [
+        0.82,
+        0.88,
+        0.55,
+        0.65,
+        0.52,
+        0.45
+      ],
+      "environment": [
+        0.88,
+        0.72,
+        0.78,
+        0.86,
+        0.65,
+        0.96
+      ],
+      "academic_pref": [
+        0.68,
+        0.85,
+        0.7,
+        0.35,
+        0.22,
+        0.15
+      ]
+    },
+    {
+      "id": "p_ked",
+      "name": "S1 Pendidikan Dokter (Kedokteran)",
+      "rumpun": "Kesehatan & Medis",
+      "snbp_mapel": [
+        "Biologi",
+        "Kimia"
+      ],
+      "trait": [
+        0.75,
+        0.96,
+        0.6,
+        0.88,
+        0.95
+      ],
+      "riasec": [
+        0.6,
+        0.95,
+        0.2,
+        0.88,
+        0.52,
+        0.9
+      ],
+      "work_values": [
+        0.9,
+        0.95,
+        0.92,
+        0.52,
+        0.42,
+        0.38
+      ],
+      "environment": [
+        0.42,
+        0.82,
+        0.9,
+        0.92,
+        0.8,
+        0.12
+      ],
+      "academic_pref": [
+        0.42,
+        0.45,
+        0.98,
+        0.18,
+        0.55,
+        0.2
+      ]
+    },
+    {
+      "id": "p_kep",
+      "name": "S1 Ilmu Keperawatan / Kebidanan",
+      "rumpun": "Kesehatan & Medis",
+      "snbp_mapel": [
+        "Biologi",
+        "Kimia"
+      ],
+      "trait": [
+        0.65,
+        0.9,
+        0.7,
+        0.96,
+        0.92
+      ],
+      "riasec": [
+        0.55,
+        0.7,
+        0.2,
+        0.96,
+        0.42,
+        0.88
+      ],
+      "work_values": [
+        0.85,
+        0.85,
+        0.96,
+        0.42,
+        0.32,
+        0.32
+      ],
+      "environment": [
+        0.32,
+        0.95,
+        0.82,
+        0.85,
+        0.72,
+        0.12
+      ],
+      "academic_pref": [
+        0.68,
+        0.25,
+        0.94,
+        0.18,
+        0.72,
+        0.22
+      ]
+    },
+    {
+      "id": "p_farm",
+      "name": "S1 Farmasi",
+      "rumpun": "Kesehatan & Medis",
+      "snbp_mapel": [
+        "Biologi",
+        "Kimia"
+      ],
+      "trait": [
+        0.72,
+        0.98,
+        0.42,
+        0.8,
+        0.9
+      ],
+      "riasec": [
+        0.5,
+        0.95,
+        0.2,
+        0.7,
+        0.5,
+        0.98
+      ],
+      "work_values": [
+        0.95,
+        0.85,
+        0.8,
+        0.5,
+        0.4,
+        0.6
+      ],
+      "environment": [
+        0.52,
+        0.45,
+        0.85,
+        0.62,
+        0.8,
+        0.1
+      ],
+      "academic_pref": [
+        0.48,
+        0.42,
+        0.98,
+        0.25,
+        0.28,
+        0.15
+      ]
+    },
+    {
+      "id": "p_gizi",
+      "name": "S1 Ilmu Gizi / Kesehatan Masyarakat",
+      "rumpun": "Kesehatan & Medis",
+      "snbp_mapel": [
+        "Biologi",
+        "Kimia / Sosiologi"
+      ],
+      "trait": [
+        0.8,
+        0.9,
+        0.58,
+        0.85,
+        0.85
+      ],
+      "riasec": [
+        0.38,
+        0.88,
+        0.32,
+        0.85,
+        0.58,
+        0.82
+      ],
+      "work_values": [
+        0.8,
+        0.85,
+        0.88,
+        0.62,
+        0.65,
+        0.62
+      ],
+      "environment": [
+        0.35,
+        0.75,
+        0.68,
+        0.55,
+        0.52,
+        0.25
+      ],
+      "academic_pref": [
+        0.45,
+        0.3,
+        0.94,
+        0.28,
+        0.62,
+        0.25
+      ]
+    },
+    {
+      "id": "p_agro",
+      "name": "S1 Agroteknologi / Agribisnis / Akuakultur",
+      "rumpun": "Pertanian & Kelautan",
+      "snbp_mapel": [
+        "Biologi",
+        "Ekonomi / Kimia"
+      ],
+      "trait": [
+        0.8,
+        0.86,
+        0.52,
+        0.75,
+        0.82
+      ],
+      "riasec": [
+        0.88,
+        0.82,
+        0.25,
+        0.45,
+        0.68,
+        0.68
+      ],
+      "work_values": [
+        0.72,
+        0.82,
+        0.72,
+        0.75,
+        0.68,
+        0.7
+      ],
+      "environment": [
+        0.78,
+        0.65,
+        0.58,
+        0.65,
+        0.42,
+        0.92
+      ],
+      "academic_pref": [
+        0.65,
+        0.38,
+        0.95,
+        0.65,
+        0.25,
+        0.18
+      ]
+    },
+    {
+      "id": "p_man",
+      "name": "S1 Manajemen / Bisnis Digital",
+      "rumpun": "Ekonomi & Bisnis",
+      "snbp_mapel": [
+        "Ekonomi",
+        "Matematika"
+      ],
+      "trait": [
+        0.86,
+        0.88,
+        0.86,
+        0.78,
+        0.82
+      ],
+      "riasec": [
+        0.25,
+        0.62,
+        0.55,
+        0.68,
+        0.96,
+        0.75
+      ],
+      "work_values": [
+        0.62,
+        0.94,
+        0.52,
+        0.82,
+        0.85,
+        0.6
+      ],
+      "environment": [
+        0.3,
+        0.88,
+        0.45,
+        0.8,
+        0.55,
+        0.18
+      ],
+      "academic_pref": [
+        0.45,
+        0.38,
+        0.1,
+        0.96,
+        0.48,
+        0.48
+      ]
+    },
+    {
+      "id": "p_akt",
+      "name": "S1 Akuntansi",
+      "rumpun": "Ekonomi & Bisnis",
+      "snbp_mapel": [
+        "Ekonomi",
+        "Matematika"
+      ],
+      "trait": [
+        0.6,
+        0.98,
+        0.42,
+        0.75,
+        0.9
+      ],
+      "riasec": [
+        0.2,
+        0.72,
+        0.2,
+        0.4,
+        0.62,
+        0.98
+      ],
+      "work_values": [
+        0.98,
+        0.85,
+        0.58,
+        0.42,
+        0.3,
+        0.7
+      ],
+      "environment": [
+        0.22,
+        0.42,
+        0.95,
+        0.78,
+        0.9,
+        0.1
+      ],
+      "academic_pref": [
+        0.4,
+        0.58,
+        0.1,
+        0.98,
+        0.35,
+        0.18
+      ]
+    },
+    {
+      "id": "p_ekonomi",
+      "name": "S1 Ilmu Ekonomi / Ekonomi Pembangunan",
+      "rumpun": "Ekonomi & Bisnis",
+      "snbp_mapel": [
+        "Ekonomi",
+        "Matematika Tingkat Lanjut"
+      ],
+      "trait": [
+        0.84,
+        0.94,
+        0.55,
+        0.75,
+        0.86
+      ],
+      "riasec": [
+        0.18,
+        0.92,
+        0.28,
+        0.52,
+        0.8,
+        0.9
+      ],
+      "work_values": [
+        0.84,
+        0.92,
+        0.7,
+        0.68,
+        0.62,
+        0.62
+      ],
+      "environment": [
+        0.28,
+        0.62,
+        0.8,
+        0.75,
+        0.8,
+        0.1
+      ],
+      "academic_pref": [
+        0.25,
+        0.7,
+        0.1,
+        0.96,
+        0.62,
+        0.25
+      ]
+    },
+    {
+      "id": "p_huk",
+      "name": "S1 Ilmu Hukum",
+      "rumpun": "Hukum & Tata Kelola",
+      "snbp_mapel": [
+        "Sosiologi",
+        "Pendidikan Pancasila"
+      ],
+      "trait": [
+        0.82,
+        0.95,
+        0.72,
+        0.72,
+        0.9
+      ],
+      "riasec": [
+        0.2,
+        0.86,
+        0.32,
+        0.65,
+        0.88,
+        0.9
+      ],
+      "work_values": [
+        0.88,
+        0.9,
+        0.8,
+        0.62,
+        0.42,
+        0.5
+      ],
+      "environment": [
+        0.2,
+        0.75,
+        0.85,
+        0.88,
+        0.95,
+        0.1
+      ],
+      "academic_pref": [
+        0.22,
+        0.18,
+        0.1,
+        0.42,
+        0.98,
+        0.58
+      ]
+    },
+    {
+      "id": "p_hi",
+      "name": "S1 Hubungan Internasional / Ilmu Pemerintahan",
+      "rumpun": "Sosial, Politik & ASN",
+      "snbp_mapel": [
+        "Sosiologi",
+        "Sejarah / Bahasa Inggris"
+      ],
+      "trait": [
+        0.88,
+        0.9,
+        0.85,
+        0.85,
+        0.88
+      ],
+      "riasec": [
+        0.18,
+        0.78,
+        0.45,
+        0.82,
+        0.9,
+        0.78
+      ],
+      "work_values": [
+        0.85,
+        0.88,
+        0.85,
+        0.62,
+        0.52,
+        0.55
+      ],
+      "environment": [
+        0.2,
+        0.88,
+        0.72,
+        0.75,
+        0.92,
+        0.15
+      ],
+      "academic_pref": [
+        0.22,
+        0.18,
+        0.12,
+        0.48,
+        0.96,
+        0.78
+      ]
+    },
+    {
+      "id": "p_psi",
+      "name": "S1 Psikologi / Bimbingan Konseling",
+      "rumpun": "Sosial & Kesehatan Mental",
+      "snbp_mapel": [
+        "Sosiologi",
+        "Biologi / Matematika"
+      ],
+      "trait": [
+        0.86,
+        0.9,
+        0.65,
+        0.95,
+        0.88
+      ],
+      "riasec": [
+        0.15,
+        0.85,
+        0.45,
+        0.96,
+        0.65,
+        0.7
+      ],
+      "work_values": [
+        0.78,
+        0.84,
+        0.94,
+        0.68,
+        0.62,
+        0.68
+      ],
+      "environment": [
+        0.15,
+        0.88,
+        0.65,
+        0.62,
+        0.65,
+        0.12
+      ],
+      "academic_pref": [
+        0.3,
+        0.25,
+        0.55,
+        0.22,
+        0.96,
+        0.5
+      ]
+    },
+    {
+      "id": "p_pend",
+      "name": "S1 Pendidikan Guru / Keguruan (PGSD/Mapel)",
+      "rumpun": "Pendidikan",
+      "snbp_mapel": [
+        "Sosiologi",
+        "Bahasa Indonesia / Mapel Bidang"
+      ],
+      "trait": [
+        0.8,
+        0.88,
+        0.78,
+        0.94,
+        0.86
+      ],
+      "riasec": [
+        0.3,
+        0.65,
+        0.55,
+        0.98,
+        0.65,
+        0.72
+      ],
+      "work_values": [
+        0.85,
+        0.8,
+        0.96,
+        0.58,
+        0.62,
+        0.72
+      ],
+      "environment": [
+        0.25,
+        0.9,
+        0.72,
+        0.55,
+        0.7,
+        0.22
+      ],
+      "academic_pref": [
+        0.42,
+        0.35,
+        0.35,
+        0.28,
+        0.94,
+        0.68
+      ]
+    },
+    {
+      "id": "p_ikom",
+      "name": "S1 Ilmu Komunikasi / Jurnalistik / Humas",
+      "rumpun": "Komunikasi & Media",
+      "snbp_mapel": [
+        "Sosiologi",
+        "Bahasa Indonesia / Inggris"
+      ],
+      "trait": [
+        0.92,
+        0.82,
+        0.9,
+        0.78,
+        0.82
+      ],
+      "riasec": [
+        0.22,
+        0.58,
+        0.82,
+        0.8,
+        0.88,
+        0.45
+      ],
+      "work_values": [
+        0.5,
+        0.88,
+        0.68,
+        0.82,
+        0.92,
+        0.6
+      ],
+      "environment": [
+        0.25,
+        0.9,
+        0.28,
+        0.84,
+        0.42,
+        0.32
+      ],
+      "academic_pref": [
+        0.45,
+        0.2,
+        0.1,
+        0.58,
+        0.68,
+        0.96
+      ]
+    },
+    {
+      "id": "p_sastra",
+      "name": "S1 Sastra Inggris / Pendidikan Bahasa",
+      "rumpun": "Bahasa & Budaya",
+      "snbp_mapel": [
+        "Bahasa Inggris Tingkat Lanjut",
+        "Bahasa Indonesia"
+      ],
+      "trait": [
+        0.9,
+        0.85,
+        0.78,
+        0.86,
+        0.82
+      ],
+      "riasec": [
+        0.15,
+        0.65,
+        0.82,
+        0.82,
+        0.7,
+        0.55
+      ],
+      "work_values": [
+        0.72,
+        0.82,
+        0.75,
+        0.75,
+        0.8,
+        0.72
+      ],
+      "environment": [
+        0.18,
+        0.82,
+        0.55,
+        0.52,
+        0.58,
+        0.15
+      ],
+      "academic_pref": [
+        0.3,
+        0.15,
+        0.1,
+        0.35,
+        0.65,
+        0.98
+      ]
+    },
+    {
+      "id": "p_dkv",
+      "name": "S1 Desain Komunikasi Visual / Film & TV",
+      "rumpun": "Seni & Industri Kreatif",
+      "snbp_mapel": [
+        "Seni Budaya",
+        "Informatika / Bahasa Inggris"
+      ],
+      "trait": [
+        0.96,
+        0.78,
+        0.62,
+        0.7,
+        0.72
+      ],
+      "riasec": [
+        0.4,
+        0.52,
+        0.98,
+        0.45,
+        0.65,
+        0.35
+      ],
+      "work_values": [
+        0.42,
+        0.88,
+        0.55,
+        0.92,
+        0.98,
+        0.72
+      ],
+      "environment": [
+        0.55,
+        0.65,
+        0.28,
+        0.7,
+        0.22,
+        0.25
+      ],
+      "academic_pref": [
+        0.72,
+        0.4,
+        0.1,
+        0.45,
+        0.32,
+        0.98
+      ]
+    },
+    {
+      "id": "p_kedinasan",
+      "name": "Sekolah Kedinasan (PKN STAN / STIS / IPDN / Poltekkes)",
+      "rumpun": "Kedinasan & ASN",
+      "snbp_mapel": [
+        "Matematika / Sosiologi",
+        "Pendidikan Pancasila"
+      ],
+      "trait": [
+        0.74,
+        0.96,
+        0.65,
+        0.82,
+        0.92
+      ],
+      "riasec": [
+        0.42,
+        0.8,
+        0.2,
+        0.7,
+        0.75,
+        0.95
+      ],
+      "work_values": [
+        0.96,
+        0.88,
+        0.86,
+        0.42,
+        0.32,
+        0.55
+      ],
+      "environment": [
+        0.4,
+        0.78,
+        0.95,
+        0.82,
+        0.96,
+        0.28
+      ],
+      "academic_pref": [
+        0.48,
+        0.68,
+        0.25,
+        0.78,
+        0.82,
+        0.28
+      ]
+    },
+    {
+      "id": "p_ptkin",
+      "name": "S1 Ilmu Agama Islam / Ekonomi Syariah / Hukum Keluarga (PTKIN)",
+      "rumpun": "Keagamaan & Sosial",
+      "snbp_mapel": [
+        "Pendidikan Agama / Sosiologi",
+        "Ekonomi / Bahasa Arab"
+      ],
+      "trait": [
+        0.78,
+        0.9,
+        0.68,
+        0.92,
+        0.88
+      ],
+      "riasec": [
+        0.18,
+        0.7,
+        0.4,
+        0.92,
+        0.68,
+        0.74
+      ],
+      "work_values": [
+        0.84,
+        0.78,
+        0.96,
+        0.58,
+        0.48,
+        0.72
+      ],
+      "environment": [
+        0.18,
+        0.85,
+        0.76,
+        0.58,
+        0.82,
+        0.3
+      ],
+      "academic_pref": [
+        0.25,
+        0.18,
+        0.15,
+        0.52,
+        0.94,
+        0.76
+      ]
+    },
+    {
+      "id": "p_pariwisata",
+      "name": "S1 / D4 Pariwisata & Pengelolaan Perhotelan",
+      "rumpun": "Pariwisata & Hospitality",
+      "snbp_mapel": [
+        "Bahasa Inggris",
+        "Ekonomi / Sosiologi"
+      ],
+      "trait": [
+        0.82,
+        0.84,
+        0.92,
+        0.92,
+        0.82
+      ],
+      "riasec": [
+        0.45,
+        0.38,
+        0.62,
+        0.9,
+        0.84,
+        0.65
+      ],
+      "work_values": [
+        0.62,
+        0.82,
+        0.76,
+        0.68,
+        0.74,
+        0.55
+      ],
+      "environment": [
+        0.25,
+        0.92,
+        0.55,
+        0.75,
+        0.62,
+        0.6
+      ],
+      "academic_pref": [
+        0.78,
+        0.15,
+        0.18,
+        0.74,
+        0.52,
+        0.88
+      ]
+    },
+    {
+      "id": "p_pelayaran",
+      "name": "D4 Pelayaran / Teknik Perkapalan / Ilmu Kelautan",
+      "rumpun": "Kemaritiman",
+      "snbp_mapel": [
+        "Fisika",
+        "Biologi / Matematika"
+      ],
+      "trait": [
+        0.78,
+        0.92,
+        0.56,
+        0.74,
+        0.94
+      ],
+      "riasec": [
+        0.92,
+        0.78,
+        0.18,
+        0.4,
+        0.68,
+        0.84
+      ],
+      "work_values": [
+        0.86,
+        0.85,
+        0.58,
+        0.62,
+        0.42,
+        0.35
+      ],
+      "environment": [
+        0.92,
+        0.78,
+        0.92,
+        0.9,
+        0.86,
+        0.96
+      ],
+      "academic_pref": [
+        0.82,
+        0.78,
+        0.62,
+        0.35,
+        0.25,
+        0.2
+      ]
+    },
+    {
+      "id": "p_tkim",
+      "name": "S1 Teknik Kimia / Teknologi Pangan",
+      "rumpun": "Rekayasa & Hayati",
+      "snbp_mapel": [
+        "Kimia",
+        "Matematika"
+      ],
+      "trait": [
+        0.8,
+        0.94,
+        0.44,
+        0.74,
+        0.86
+      ],
+      "riasec": [
+        0.74,
+        0.92,
+        0.24,
+        0.38,
+        0.5,
+        0.88
+      ],
+      "work_values": [
+        0.88,
+        0.86,
+        0.65,
+        0.6,
+        0.58,
+        0.68
+      ],
+      "environment": [
+        0.82,
+        0.62,
+        0.88,
+        0.72,
+        0.72,
+        0.22
+      ],
+      "academic_pref": [
+        0.68,
+        0.76,
+        0.94,
+        0.32,
+        0.18,
+        0.18
+      ]
+    },
+    {
+      "id": "p_geodesi",
+      "name": "S1 Teknik Geodesi & Geomatika / Geografi",
+      "rumpun": "Kebumian & Spasial",
+      "snbp_mapel": [
+        "Matematika",
+        "Geografi / Fisika"
+      ],
+      "trait": [
+        0.84,
+        0.92,
+        0.45,
+        0.7,
+        0.85
+      ],
+      "riasec": [
+        0.84,
+        0.9,
+        0.36,
+        0.35,
+        0.48,
+        0.84
+      ],
+      "work_values": [
+        0.82,
+        0.84,
+        0.64,
+        0.74,
+        0.65,
+        0.68
+      ],
+      "environment": [
+        0.86,
+        0.64,
+        0.82,
+        0.68,
+        0.58,
+        0.88
+      ],
+      "academic_pref": [
+        0.74,
+        0.88,
+        0.48,
+        0.28,
+        0.28,
+        0.25
+      ]
+    },
+    {
+      "id": "p_kehutanan",
+      "name": "S1 Kehutanan / Teknik Lingkungan",
+      "rumpun": "Hayati & Keberlanjutan",
+      "snbp_mapel": [
+        "Biologi",
+        "Kimia / Geografi"
+      ],
+      "trait": [
+        0.84,
+        0.88,
+        0.5,
+        0.82,
+        0.84
+      ],
+      "riasec": [
+        0.86,
+        0.86,
+        0.28,
+        0.58,
+        0.52,
+        0.7
+      ],
+      "work_values": [
+        0.76,
+        0.8,
+        0.9,
+        0.74,
+        0.62,
+        0.7
+      ],
+      "environment": [
+        0.74,
+        0.68,
+        0.64,
+        0.65,
+        0.48,
+        0.94
+      ],
+      "academic_pref": [
+        0.62,
+        0.42,
+        0.95,
+        0.3,
+        0.45,
+        0.2
+      ]
+    },
+    {
+      "id": "p_olahraga",
+      "name": "S1 Pendidikan Jasmani / Ilmu Keolahragaan",
+      "rumpun": "Pendidikan & Kesehatan",
+      "snbp_mapel": [
+        "Biologi / PJOK",
+        "Sosiologi"
+      ],
+      "trait": [
+        0.74,
+        0.88,
+        0.88,
+        0.88,
+        0.88
+      ],
+      "riasec": [
+        0.92,
+        0.5,
+        0.4,
+        0.92,
+        0.74,
+        0.65
+      ],
+      "work_values": [
+        0.76,
+        0.86,
+        0.88,
+        0.62,
+        0.55,
+        0.64
+      ],
+      "environment": [
+        0.74,
+        0.92,
+        0.55,
+        0.72,
+        0.45,
+        0.92
+      ],
+      "academic_pref": [
+        0.85,
+        0.22,
+        0.68,
+        0.28,
+        0.75,
+        0.35
+      ]
+    },
+    {
+      "id": "p_k3",
+      "name": "S1 / D4 Keselamatan dan Kesehatan Kerja (K3 / HSE)",
+      "rumpun": "Kesehatan & Industri",
+      "snbp_mapel": [
+        "Biologi",
+        "Kimia / Fisika"
+      ],
+      "trait": [
+        0.72,
+        0.95,
+        0.66,
+        0.84,
+        0.9
+      ],
+      "riasec": [
+        0.7,
+        0.8,
+        0.18,
+        0.76,
+        0.68,
+        0.92
+      ],
+      "work_values": [
+        0.92,
+        0.84,
+        0.88,
+        0.54,
+        0.4,
+        0.66
+      ],
+      "environment": [
+        0.72,
+        0.82,
+        0.94,
+        0.8,
+        0.86,
+        0.72
+      ],
+      "academic_pref": [
+        0.74,
+        0.56,
+        0.85,
+        0.32,
+        0.62,
+        0.18
+      ]
+    },
+    {
+      "id": "p_mode",
+      "name": "S1 Desain Mode / Kriya / Tata Busana (D4)",
+      "rumpun": "Seni & Ekonomi Kreatif",
+      "snbp_mapel": [
+        "Seni Budaya",
+        "Ekonomi / Prakarya"
+      ],
+      "trait": [
+        0.95,
+        0.82,
+        0.68,
+        0.76,
+        0.76
+      ],
+      "riasec": [
+        0.64,
+        0.4,
+        0.96,
+        0.5,
+        0.78,
+        0.45
+      ],
+      "work_values": [
+        0.5,
+        0.86,
+        0.55,
+        0.88,
+        0.96,
+        0.68
+      ],
+      "environment": [
+        0.6,
+        0.68,
+        0.42,
+        0.7,
+        0.3,
+        0.18
+      ],
+      "academic_pref": [
+        0.88,
+        0.2,
+        0.15,
+        0.68,
+        0.28,
+        0.96
+      ]
+    },
+    {
+      "id": "p_pajak",
+      "name": "S1 / D4 Perpajakan & Administrasi Fiskal",
+      "rumpun": "Ekonomi & Hukum",
+      "snbp_mapel": [
+        "Ekonomi",
+        "Matematika / Sosiologi"
+      ],
+      "trait": [
+        0.64,
+        0.97,
+        0.48,
+        0.75,
+        0.9
+      ],
+      "riasec": [
+        0.2,
+        0.78,
+        0.18,
+        0.48,
+        0.68,
+        0.98
+      ],
+      "work_values": [
+        0.96,
+        0.85,
+        0.65,
+        0.44,
+        0.32,
+        0.68
+      ],
+      "environment": [
+        0.24,
+        0.52,
+        0.96,
+        0.8,
+        0.92,
+        0.1
+      ],
+      "academic_pref": [
+        0.45,
+        0.55,
+        0.1,
+        0.95,
+        0.68,
+        0.2
+      ]
+    },
+    {
+      "id": "p_peksos",
+      "name": "S1 Kesejahteraan Sosial / Sosiologi",
+      "rumpun": "Sosial & Kemanusiaan",
+      "snbp_mapel": [
+        "Sosiologi",
+        "Pendidikan Pancasila / Ekonomi"
+      ],
+      "trait": [
+        0.84,
+        0.86,
+        0.74,
+        0.95,
+        0.86
+      ],
+      "riasec": [
+        0.2,
+        0.68,
+        0.38,
+        0.96,
+        0.68,
+        0.62
+      ],
+      "work_values": [
+        0.76,
+        0.78,
+        0.98,
+        0.6,
+        0.52,
+        0.64
+      ],
+      "environment": [
+        0.15,
+        0.92,
+        0.54,
+        0.65,
+        0.58,
+        0.62
+      ],
+      "academic_pref": [
+        0.52,
+        0.15,
+        0.25,
+        0.32,
+        0.98,
+        0.48
+      ]
+    },
+    {
+      "id": "p_kuliner",
+      "name": "D4 Pengelolaan Perhotelan & Seni Kuliner",
+      "rumpun": "Pariwisata & Vokasi",
+      "snbp_mapel": [
+        "Bahasa Inggris",
+        "Ekonomi / Prakarya"
+      ],
+      "trait": [
+        0.84,
+        0.85,
+        0.82,
+        0.88,
+        0.82
+      ],
+      "riasec": [
+        0.68,
+        0.38,
+        0.76,
+        0.78,
+        0.75,
+        0.62
+      ],
+      "work_values": [
+        0.62,
+        0.84,
+        0.74,
+        0.68,
+        0.84,
+        0.52
+      ],
+      "environment": [
+        0.48,
+        0.88,
+        0.58,
+        0.8,
+        0.55,
+        0.3
+      ],
+      "academic_pref": [
+        0.92,
+        0.15,
+        0.4,
+        0.7,
+        0.4,
+        0.76
+      ]
+    },
+    {
+      "id": "p_eksyar",
+      "name": "S1 Ekonomi Syariah / Perbankan Syariah",
+      "rumpun": "Ekonomi & Keagamaan",
+      "snbp_mapel": [
+        "Ekonomi",
+        "Matematika / Pendidikan Agama"
+      ],
+      "trait": [
+        0.74,
+        0.94,
+        0.6,
+        0.86,
+        0.88
+      ],
+      "riasec": [
+        0.2,
+        0.74,
+        0.24,
+        0.66,
+        0.78,
+        0.92
+      ],
+      "work_values": [
+        0.9,
+        0.86,
+        0.84,
+        0.52,
+        0.42,
+        0.7
+      ],
+      "environment": [
+        0.22,
+        0.68,
+        0.88,
+        0.72,
+        0.86,
+        0.12
+      ],
+      "academic_pref": [
+        0.35,
+        0.52,
+        0.1,
+        0.92,
+        0.78,
+        0.28
+      ]
+    }
+  ]
+}

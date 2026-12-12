@@ -1,0 +1,62 @@
+{
+  "profile_id": "smp_smasmk_polos",
+  "output_filename": "edutalent_lite_smp.html",
+  "app_title": "EduTalent Penjurusan SMP \u2192 SMA/SMK/MA",
+  "subtitle": "SPK Pemetaan Minat, Karakter & Pemilihan Jalur SMA Fase F, SMK (10 Bidang) & MA/MAK",
+  "audience_preset": "umum_smp_smasmk",
+  "audience_wording": "smp",
+  "target_pathway_type": "smp_to_smasmk",
+  "enabled_modes": ["cepat", "standar", "lengkap", "explorer"],
+  "show_research_json_export": false,
+  "export_options": {
+    "enable_pdf_qr_card": true,
+    "enable_excel_csv": true,
+    "enable_class_offline_recap": true,
+    "enable_gsheet_auto_sync": true,
+    "show_research_json_export": false
+  },
+  "target_stage_label": "Siswa SMP/MTs Kelas VII–IX (Persiapan Lanjut SMA / SMK / MA)",
+  "branding": {
+    "campus": {
+      "enabled": false,
+      "role_label": "",
+      "name": "",
+      "short_name": "",
+      "tagline": "",
+      "logo_path": ""
+    },
+    "school": {
+      "enabled": false,
+      "role_label": "",
+      "name": "",
+      "short_name": "",
+      "tagline": "",
+      "logo_path": ""
+    },
+    "developer": {
+      "name": "Rakhmat Dedi Gunawan & Team",
+      "city": "Bandar Lampung",
+      "tagline": "Pengembang Platform SPK Asesmen Karakter, Minat & Talenta",
+      "year": "2026"
+    }
+  },
+  "school_majors": [],
+  "campus_partner_prodi": [],
+  "spk_weights": {
+    "riasec": 0.42,
+    "trait": 0.28,
+    "work_values": 0.15,
+    "environment": 0.15
+  },
+  "theme": {
+    "primary": "#1e3a8a",
+    "secondary": "#0284c7",
+    "accent": "#d97706",
+    "bg_from": "#f0f9ff",
+    "bg_to": "#e0f2fe"
+  },
+  "integrations": {
+    "gsheet_url": null,
+    "owner_telemetry_url": "https://script.google.com/macros/s/AKfycbyU1D2z8nW2wtlKiBaRupESpFr_ledOdiNGsGUrdfMRpmhmMUJJQHXpU-t03ajZOf-D/exec"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "last_updated": "2026-12-04",
+  "target_architecture": "single_core_3tier_lite_standard_enterprise",
+  "active_core_directory": "d:\\OneDrive\\Documents\\Proyek_live\\EduTalent-Asesmen-Mandiri\\platform_core",
+  "localhost_mount_url": "http://localhost/edutalent-asesmen/",
+  "legacy_reference_root": "d:\\OneDrive\\Documents\\Pengembangan Sistem AI\\Assement Mandiri Karakter",
+  "active_core_modules": [
+    {
+      "id": "ssot-v11",
+      "path": "platform_core/ssot",
+      "role": "Single Source of Truth v11: kamus 23 dimensi & polaritas, 176 soal psikometrik terverifikasi, 120 profesi netral, dan katalog jalur SMA Fase F + Spektrum SMK 244/M/2024",
+      "status": "active"
+    },
+    {
+      "id": "spk-engine-v11",
+      "path": "platform_core/engine",
+      "role": "Mesin SPK v11 (Continuous Symmetric Fit + Weighted Cosine + Formal SAW + Null Renormalization + Careless Responding) dalam JS & Python berparitas < 1e-6",
+      "status": "active"
+    },
+    {
+      "id": "lite-singlefile-builder",
+      "path": "platform_core/lite",
+      "role": "Deterministic Builder + Frontend Studio Interaktif penghasil 1-file HTML statis Zero-CDN dengan permanent Bandar Lampung developer footer",
+      "status": "active"
+    },
+    {
+      "id": "enterprise-laravel-core",
+      "path": "platform_core/app_laravel",
+      "role": "Target konsolidasi Edisi Standard (Multi-Tenant DB + RBAC) & Enterprise (Intimate AI + RAG Chatbot) setelah Pilot Edisi Lite selesai",
+      "status": "planned"
+    }
+  ],
+  "legacy_archive_repositories": [
+    {
+      "id": "edutalent-laravel",
+      "path": "d:\\OneDrive\\Documents\\Pengembangan Sistem AI\\Assement Mandiri Karakter\\EdtuTalent SMK Budi Karya Natar\\EduTalent",
+      "role": "Generasi sebelumnya: turunan SMK Budi Karya Natar (aset logo & SSoT sumber diekstrak ke platform_core)",
+      "status": "legacy_reference"
+    },
+    {
+      "id": "shiro-asesmen-v1",
+      "path": "d:\\OneDrive\\Documents\\Pengembangan Sistem AI\\Assement Mandiri Karakter\\ShiroPathEdu\\Shiro_Asesmen v1\\Shiro_Asesmen",
+      "role": "Generasi sebelumnya: repositori riset asal (Universitas Teknokrat Indonesia)",
+      "status": "legacy_reference"
+    },
+    {
+      "id": "konsep-spk-awal",
+      "path": "d:\\OneDrive\\Documents\\Pengembangan Sistem AI\\Assement Mandiri Karakter\\Implementasi Sistem Asesmen Mandiri Karakter\\sistem SPK",
+      "role": "Generasi sebelumnya: spesifikasi awal & kamus trait (berkas OAuth lokal dibiarkan utuh di folder lama sesuai instruksi pengguna)",
+      "status": "archive_reference_security_alert"
+    }
+  ]
+}

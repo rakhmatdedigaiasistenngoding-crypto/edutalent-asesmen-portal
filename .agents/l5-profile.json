@@ -1,0 +1,59 @@
+{
+  "project_id": "spk-asesmen-karakter-nasional",
+  "project_name": "Platform SPK Asesmen Minat, Karakter & Talenta Multi-Sektor Dinamis",
+  "rules_files": [
+    ".agents/AGENTS.md",
+    ".agents/rules/strict_compliance.md"
+  ],
+  "mistakes_log": "docs/AI_MISTAKES_LOG.md",
+  "knowledge_base": "ai_asesmen/knowledge_base/kb_master.json",
+  "lock_registry": "docs/locks/LOCKED_GLOBAL.md",
+  "vcs_isolation": "branch_if_git_else_disjoint_files",
+  "profiles": {
+    "core-spk-psychometrics": {
+      "description": "Pengembangan dan kalibrasi mesin SPK, bank soal, dan vektor profesi berbasis psikometri",
+      "shards": [
+        {
+          "name": "data-and-instruments",
+          "owned_areas": ["database/data/", "database/seeders/", "database/migrations/"]
+        },
+        {
+          "name": "spk-and-psychometric-services",
+          "owned_areas": ["app/Services/"]
+        },
+        {
+          "name": "verification-tests",
+          "owned_areas": ["tests/Unit/", "tests/Feature/"]
+        }
+      ],
+      "qa_command": "python ai_asesmen/tools/asesmen_cli.py audit-all"
+    },
+    "laravel-multi-tenant": {
+      "description": "Refaktorisasi aplikasi inti Laravel 13 menjadi 1 platform multi-tenant dinamis lintas segmen",
+      "shards": [
+        {
+          "name": "tenant-domain-models",
+          "owned_areas": ["app/Models/", "database/migrations/"]
+        },
+        {
+          "name": "controllers-policies-routes",
+          "owned_areas": ["app/Http/", "routes/", "config/"]
+        },
+        {
+          "name": "blade-components-views",
+          "owned_areas": ["resources/views/"]
+        }
+      ],
+      "qa_command": "python ai_asesmen/tools/asesmen_cli.py audit-all"
+    },
+    "compliance-privacy-audit": {
+      "description": "Audit kepatuhan UU PDP 27/2022, UU PLP 23/2022, UU ASN 20/2023, keamanan OWASP, dan fairness",
+      "qa_command": "python ai_asesmen/tools/asesmen_cli.py audit-security && python ai_asesmen/tools/asesmen_cli.py audit-kb"
+    }
+  },
+  "approval_gates": [
+    "post_architect_spec",
+    "escalation_after_2_retries",
+    "pre_release_merge"
+  ]
+}

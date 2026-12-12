@@ -1,0 +1,107 @@
+{
+  "profile_id": "teknokrat_kuliah",
+  "output_filename": "edutalent_lite_teknokrat.html",
+  "app_title": "EduTalent Pemetaan Minat & Program Studi Kuliah",
+  "subtitle": "Universitas Teknokrat Indonesia — Kampus Sang Juara • Pemetaan Minat, Karakter, & Prodi Kuliah Siswa Kelas XII",
+  "audience_preset": "umum_smp_smasmk",
+  "audience_wording": "sma",
+  "target_pathway_type": "sma_to_kuliah",
+  "enabled_modes": ["cepat", "standar", "lengkap", "explorer"],
+  "show_research_json_export": false,
+  "export_options": {
+    "enable_pdf_qr_card": true,
+    "enable_excel_csv": true,
+    "enable_class_offline_recap": true,
+    "enable_gsheet_auto_sync": true,
+    "show_research_json_export": false
+  },
+  "target_stage_label": "Siswa SMA / SMK / MA Kelas XII Lintas Sekolah → Perkuliahan",
+  "branding": {
+    "campus": {
+      "enabled": true,
+      "role_label": "Universitas Teknokrat Indonesia • Kampus Sang Juara",
+      "name": "Universitas Teknokrat Indonesia",
+      "short_name": "UTI",
+      "tagline": "Disiplin, Bermutu, Kreatif, dan Inovatif",
+      "logo_path": "assets/logo_uti.png"
+    },
+    "school": {
+      "enabled": false,
+      "role_label": "",
+      "name": "",
+      "short_name": "",
+      "tagline": "",
+      "logo_path": ""
+    },
+    "developer": {
+      "name": "Rakhmat Dedi Gunawan & Team",
+      "city": "Bandar Lampung",
+      "tagline": "Pengembang Platform SPK Asesmen Karakter, Minat & Talenta",
+      "year": "2026"
+    }
+  },
+  "school_majors": [],
+  "campus_partner_prodi": [
+    "S1 Informatika",
+    "S1 Sistem Informasi",
+    "S1 Teknologi Informasi",
+    "S1 Teknik Elektro",
+    "S1 Teknik Komputer",
+    "S1 Teknik Sipil",
+    "S1 Manajemen",
+    "S1 Akuntansi",
+    "S1 Sastra Inggris",
+    "S1 Pendidikan Bahasa Inggris",
+    "S1 Pendidikan Matematika",
+    "S1 Pendidikan Olahraga",
+    "S2 Ilmu Komputer",
+    "S2 Bahasa Inggris"
+  ],
+  "spk_weights": {
+    "riasec": 0.42,
+    "trait": 0.28,
+    "work_values": 0.15,
+    "environment": 0.15
+  },
+  "theme": {
+    "style_variant": "uti_sang_juara",
+    "banner_bg_path": "assets/uti_campus_banner.webp",
+    "favicon_path": "assets/favicon_uti_edutalent.png",
+    "primary": "#991b1b",
+    "secondary": "#b91c1c",
+    "accent": "#d97706",
+    "bg_from": "#fff8f6",
+    "bg_to": "#fef2f2"
+  },
+  "campus_showcase": {
+    "enabled": true,
+    "institution_id": "uti_teknokrat",
+    "tagline_banner": "Kampus Sang Juara — Disiplin, Bermutu, Kreatif, dan Inovatif",
+    "gallery_photos": [
+      {
+        "path": "assets/uti_showcase_kampus.webp",
+        "caption": "Lingkungan & Ikon Kampus Sang Juara UTI",
+        "source_url": "https://teknokrat.ac.id/profil-uti/"
+      },
+      {
+        "path": "assets/uti_showcase_lab.webp",
+        "caption": "Laboratorium Komputer Modern Berbasis Industri",
+        "source_url": "https://teknokrat.ac.id/fasilitas/"
+      },
+      {
+        "path": "assets/uti_showcase_inovasi.webp",
+        "caption": "Expo Karya Riset & Inovasi Mahasiswa",
+        "source_url": "https://teknokrat.ac.id/tembus-4-besar-nasional-universitas-teknokrat-indonesia-loloskan-21-produk-inovasi-ke-ksti-2026-mengungguli-beberapa-kampus-top-di-indonesia/"
+      },
+      {
+        "path": "assets/uti_showcase_juara.webp",
+        "caption": "Penghargaan Lulusan Berprestasi & Duta Teknokrat",
+        "source_url": "https://teknokrat.ac.id/prestasi/"
+      }
+    ]
+  },
+  "integrations": {
+    "gsheet_url": null,
+    "owner_telemetry_url": "https://script.google.com/macros/s/AKfycbyU1D2z8nW2wtlKiBaRupESpFr_ledOdiNGsGUrdfMRpmhmMUJJQHXpU-t03ajZOf-D/exec"
+  }
+}

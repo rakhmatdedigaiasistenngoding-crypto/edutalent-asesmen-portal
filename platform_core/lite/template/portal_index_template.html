@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal EduTalent Asesmen Mandiri &mdash; SPK &amp; Studio Generator</title>
+  <style>
+    :root {
+      --c-primary: #1e3a8a;
+      --c-secondary: #0284c7;
+      --c-accent: #d97706;
+      --bg-from: #f0f9ff;
+      --bg-to: #e0f2fe;
+      --surface: #ffffff;
+      --surface-soft: #f8fafc;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --border: #cbd5e1;
+      --radius: 16px;
+      --shadow: 0 10px 30px -10px rgba(15, 23, 42, 0.12);
+    }
+
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--text-main);
+      background: linear-gradient(135deg, var(--bg-from) 0%, var(--bg-to) 100%);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 24px 16px 48px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .topbar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 18px 22px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .app-mark {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--c-primary), var(--c-secondary));
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 20px;
+      letter-spacing: -0.03em;
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--c-primary);
+      margin: 0;
+    }
+
+    .brand-sub {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      margin: 2px 0 0;
+    }
+
+    .dev-pill {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: flex-end;
+      text-align: right;
+      font-size: 11.5px;
+      color: var(--text-muted);
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 12px;
+    }
+
+    .dev-pill strong {
+      color: var(--c-primary);
+      font-size: 12.5px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #1e3a8a 0%, #0369a1 100%);
+      color: #fff;
+      border-radius: 22px;
+      padding: 28px 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      margin-bottom: 10px;
+    }
+
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: clamp(22px, 3vw, 30px);
+      line-height: 1.25;
+      font-weight: 800;
+    }
+
+    .hero p {
+      margin: 0;
+      color: #e0f2fe;
+      max-width: 780px;
+      font-size: 14px;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .stat-box {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 14px;
+      padding: 12px 14px;
+    }
+
+    .stat-val {
+      font-size: 22px;
+      font-weight: 800;
+      line-height: 1.15;
+    }
+
+    .stat-lbl {
+      font-size: 11.5px;
+      color: #bae6fd;
+      margin-top: 2px;
+    }
+
+    .sec-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    .sec-head h2 {
+      margin: 0;
+      font-size: 18px;
+      color: var(--c-primary);
+      font-weight: 800;
+    }
+
+    .sec-head span {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      border-color: var(--c-secondary);
+    }
+
+    .card-studio {
+      border-color: #f59e0b;
+      background: linear-gradient(180deg, #fffbeb 0%, #ffffff 42%);
+    }
+
+    .card-badge {
+      display: inline-block;
+      font-size: 10.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: #e0f2fe;
+      color: #0369a1;
+      margin-bottom: 8px;
+    }
+
+    .card-studio .card-badge {
+      background: #fef3c7;
+      color: #92400e;
+    }
+
+    .card h3 {
+      margin: 0 0 6px;
+      font-size: 16.5px;
+      color: var(--c-primary);
+      line-height: 1.3;
+    }
+
+    .card p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .card-meta {
+      font-size: 11.5px;
+      color: #64748b;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      background: var(--surface-soft);
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 6px 9px;
+    }
+
+    .btn-launch {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 13.5px;
+      padding: 10px 14px;
+      border-radius: 11px;
+      background: var(--c-primary);
+      color: #fff;
+      transition: background 0.15s ease;
+    }
+
+    .btn-launch:hover { background: var(--c-secondary); }
+    .card-studio .btn-launch { background: var(--c-accent); }
+    .card-studio .btn-launch:hover { background: #b45309; }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .release-item {
+      padding: 12px 0;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .release-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .release-title {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--c-primary);
+      margin: 0 0 6px;
+    }
+
+    .release-list {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .release-list li {
+      margin-bottom: 4px;
+    }
+
+    .notice-box {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 14px;
+      padding: 14px 16px;
+      font-size: 12.5px;
+      color: #1e3a8a;
+    }
+
+    .visit-bar {
+      margin: 0 auto 10px;
+      display: inline-flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 4px 12px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 11.5px;
+      color: var(--text-muted);
+    }
+    .visit-bar b { color: var(--c-primary); }
+    .scroll-top-btn { position: fixed; right: 16px; bottom: 18px; width: 42px; height: 42px; border-radius: 999px; border: 1.5px solid rgba(255, 255, 255, .35); background: var(--c-primary); color: #fff; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 6px 18px -4px rgba(15, 23, 42, .32); opacity: 0; pointer-events: none; transform: translateY(12px); transition: opacity .2s ease, transform .2s ease; z-index: 60; }
+    .scroll-top-btn.visible { opacity: .92; pointer-events: auto; transform: translateY(0); }
+    .scroll-top-btn:hover { opacity: 1; transform: translateY(-2px); }
+    @media (max-width: 640px) { .scroll-top-btn { width: 38px; height: 38px; right: 12px; bottom: 14px; } }
+
+    footer {
+      margin-top: auto;
+      text-align: center;
+      font-size: 12px;
+      color: var(--text-muted);
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+    }
+
+    footer strong {
+      color: var(--c-primary);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <div class="brand">
+        <div class="app-mark">ET</div>
+        <div>
+          <p class="brand-title">Portal Resmi EduTalent Asesmen Mandiri</p>
+          <p class="brand-sub">SPK Pemetaan Minat, Karakter, &amp; Jalur Pendidikan Nasional (Edisi Lite Zero-CDN)</p>
+        </div>
+      </div>
+      <div class="dev-pill">
+        <strong>Rakhmat Dedi Gunawan &amp; Team</strong>
+        <span>Bandar Lampung &bull; Engine __ENGINE_VERSION__ &bull; SSoT __SSOT_VERSION__</span>
+      </div>
+    </header>
+
+    <section class="hero">
+      <span class="hero-badge">RILIS BERKELANJUTAN &bull; DIPERBARUI __BUILT_AT_WIB__</span>
+      <h1>Asesmen Mandiri Karakter, Minat Karier, &amp; Penjurusan Akademik</h1>
+      <p>
+        Pilih edisi siap pakai langsung di browser tanpa instalasi maupun koneksi CDN eksternal,
+        atau racik paket sekolah/kampus khusus dalam 1 file HTML melalui EduTalent Lite Studio.
+      </p>
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-val">__STAT_QUESTIONS__</div>
+          <div class="stat-lbl">Butir Soal Terkalibrasi (5 Gaya Bahasa)</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val">__STAT_SMK__</div>
+          <div class="stat-lbl">Konsentrasi SMK (10 Bidang 244/M/2024)</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val">__STAT_SMA__ + 3</div>
+          <div class="stat-lbl">Klaster SMA Fase F &amp; Jalur MA/MAK</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val">__STAT_PRODI__</div>
+          <div class="stat-lbl">Prodi SNBP &amp; __STAT_PROFESSIONS__ Profesi</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="sec-head">
+      <h2>Edisi Siap Pakai &amp; Generator Studio</h2>
+      <span>Seluruh modul berjalan 100% di sisi klien (offline-ready)</span>
+    </div>
+    <section class="cards-grid">
+      __CARDS_HTML__
+    </section>
+
+    <section class="panel">
+      <div class="sec-head" style="margin-bottom: 10px;">
+        <h2>Catatan Pembaruan Terkini</h2>
+        <span>Disinkronkan otomatis dari rilis terverifikasi</span>
+      </div>
+      __RELEASES_HTML__
+    </section>
+
+    <section class="notice-box">
+      <strong>Tata Kelola Psikometrik &amp; Privasi Data:</strong> Seluruh pemrosesan jawaban berlangsung lokal pada peramban peserta kecuali bila pengelola sekolah mengaktifkan sinkronisasi opsional. Mengacu pada <strong>UU PLP No. 23/2022</strong> dan <strong>UU PDP No. 27/2022 Pasal 10</strong> (<em>Human-in-the-Loop</em>), hasil pemetaan berfungsi sebagai bahan refleksi diri dan diskusi bersama Guru BK/orang tua, bukan vonis psikologis klinis otomatis.
+    </section>
+
+    <footer>
+      <div class="visit-bar" id="portal-visit-bar">&#128065; Memuat statistik kunjungan...</div><br>
+      Dikembangkan oleh <strong>Rakhmat Dedi Gunawan &amp; Team</strong> &bull; <strong>Bandar Lampung</strong> &bull;
+      Engine SPK __ENGINE_VERSION__ &bull; SSoT __SSOT_VERSION__ &bull;
+      <a href="./owner_dashboard.html" style="color:var(--primary); font-weight:700; text-decoration:none;">Panel Owner &amp; Audit Eviden</a>
+    </footer>
+  </div>
+  <button type="button" id="btn-scroll-top" class="scroll-top-btn" aria-label="Kembali ke atas" title="Kembali ke atas"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg></button>
+  <script>
+    (function () {
+      var topBtn = document.getElementById('btn-scroll-top');
+      if (topBtn) {
+        topBtn.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+        var syncTop = function () { topBtn.classList.toggle('visible', (window.scrollY || document.documentElement.scrollTop || 0) > 300); };
+        window.addEventListener('scroll', syncTop, { passive: true });
+        syncTop();
+      }
+      var bar = document.getElementById('portal-visit-bar');
+      if (!bar) return;
+      var pid = 'portal_index', vid = '', newT = 0, newP = 0, lv = 1, hit = 1, rf = '';
+      try {
+        vid = localStorage.getItem('edutalent_vid_v1') || '';
+        if (!vid) { vid = 'v' + Date.now().toString(36) + Math.random().toString(36).slice(2, 7); localStorage.setItem('edutalent_vid_v1', vid); newT = 1; }
+        if (!localStorage.getItem('edutalent_vp_' + pid)) { localStorage.setItem('edutalent_vp_' + pid, '1'); newP = 1; }
+        lv = parseInt(localStorage.getItem('edutalent_lv_' + pid) || '0', 10) || 0;
+        if (!sessionStorage.getItem('edutalent_vs_' + pid)) { lv++; localStorage.setItem('edutalent_lv_' + pid, String(lv)); sessionStorage.setItem('edutalent_vs_' + pid, '1'); } else { hit = 0; if (lv < 1) lv = 1; }
+      } catch (e) {}
+      bar.innerHTML = '&#128065; Kunjungan Perangkat: <b>' + lv + '</b> sesi &bull; Mode Lokal';
+      var ourl = '__OWNER_TELEMETRY_URL__';
+      var isOn = location.protocol === 'https:' && location.hostname.indexOf('.') !== -1;
+      if (!ourl || typeof fetch !== 'function' || (typeof navigator !== 'undefined' && navigator.onLine === false)) return;
+      try { if (document.referrer) rf = new URL(document.referrer).hostname || ''; } catch (e) {}
+      fetch(ourl + '?action=visit&page=' + pid + '&mode=' + (isOn && hit ? 'hit' : 'read') + '&vid=' + encodeURIComponent(vid) + '&new_p=' + newP + '&new_t=' + newT + '&lang=id&ref=' + encodeURIComponent(rf))
+        .then(function (r) { return r.json(); })
+        .then(function (d) {
+          if (d && d.status === 'ok' && typeof d.page_views === 'number') {
+            bar.innerHTML = '&#128065; Kunjungan Portal: <b>' + d.page_views + '</b> &bull; Pengunjung Unik: <b>' + (d.page_unique || 0) + '</b> &bull; Hari Ini: <b>' + (d.today_views || 0) + '</b> &bull; Total Semua Edisi: <b>' + (d.total_views || 0) + '</b>';
+          }
+        })
+        .catch(function () {});
+    }());
+  </script>
+</body>
+</html>

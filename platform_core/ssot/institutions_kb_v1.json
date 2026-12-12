@@ -1,0 +1,597 @@
+{
+  "schema_version": "1.0.0",
+  "last_verified": "2026-12-07",
+  "description": "Basis Pengetahuan Terstruktur Multi-Institusi (Kampus, Sekolah, Perusahaan, Instansi & Lembaga) untuk dukungan Edisi Lite Showcase, Standard Multi-Tenant, dan Enterprise RAG Chatbot.",
+  "supported_types": [
+    "university",
+    "school_smp",
+    "school_sma",
+    "school_smk",
+    "corporate",
+    "government",
+    "organization"
+  ],
+  "institutions": [
+    {
+      "institution_id": "uti_teknokrat",
+      "institution_type": "university",
+      "status": "active",
+      "identity": {
+        "official_name": "Universitas Teknokrat Indonesia",
+        "short_name": "UTI",
+        "nickname": "Kampus Sang Juara",
+        "global_positioning": "ASEAN's Best Private University",
+        "motto": "Disiplin, Bermutu, Kreatif, dan Inovatif",
+        "founded_date": "1986-02-19",
+        "founded_origin": "Kursus dan Bimbingan Teknokrat (1986), berevolusi menjadi Perguruan Tinggi Teknokrat hingga Universitas Teknokrat Indonesia.",
+        "rector": "Prof. Dr. H.M. Nasrullah Yusuf, S.E., M.B.A.",
+        "address": "Jl. Zainal Abidin Pagaralam No. 9-11, Labuhan Ratu, Kota Bandar Lampung, Provinsi Lampung 35132",
+        "contacts": {
+          "phone": "(+62721) 702022 (Hunting)",
+          "phone_tel": "+62721702022",
+          "whatsapp_general": ["6282279920145", "6288268085279", "6285709604066"],
+          "whatsapp_beasiswa": "0858-3051-2141",
+          "spmb_wa": [
+            {"label": "Admin SPMB 1", "display": "+62 822-7992-0145", "wa": "6282279920145"},
+            {"label": "Admin SPMB 2", "display": "+62 882-6808-5279", "wa": "6288268085279"},
+            {"label": "Admin SPMB 3", "display": "+62 857-0960-4066", "wa": "6285709604066"}
+          ],
+          "faculty_wa": {
+            "FTIK": {"label": "Admin FTIK", "display": "+62 812-7811-5505", "wa": "6281278115505"},
+            "FEB": {"label": "Admin FEB", "display": "+62 815-3939-0065", "wa": "6281539390065"},
+            "FSIP": {"label": "Admin FSIP", "display": "+62 823-8010-5115", "wa": "6282380105115"},
+            "PASCASARJANA": {"label": "Admin Pascasarjana (S2)", "display": "+62 822-7865-1992", "wa": "6282278651992"}
+          },
+          "beasiswa_wa": {
+            "label": "Narahubung Beasiswa (KIP & Yayasan)",
+            "display": "+62 858-3051-2141",
+            "wa": "6285830512141",
+            "linktree": "https://linktr.ee/beasiswateknokrat"
+          },
+          "source_url": "https://spmb.teknokrat.ac.id/"
+        },
+        "social_media": [
+          {"platform": "Instagram", "handle": "@teknokrat_official", "url": "https://www.instagram.com/teknokrat_official/", "primary": true},
+          {"platform": "IG PMB", "handle": "@pmbteknokrat", "url": "https://www.instagram.com/pmbteknokrat/", "primary": true},
+          {"platform": "TikTok", "handle": "@teknokrat_university", "url": "https://www.tiktok.com/@teknokrat_university", "primary": true},
+          {"platform": "YouTube", "handle": "Universitas Teknokrat Indonesia", "url": "https://www.youtube.com/@UNIVERSITASTEKNOKRATINDONESIA", "primary": true},
+          {"platform": "Facebook", "handle": "teknokrat", "url": "https://www.facebook.com/teknokrat"},
+          {"platform": "X / Twitter", "handle": "@teknokrat_id", "url": "https://twitter.com/teknokrat_id"}
+        ],
+        "official_urls": {
+          "website": "https://teknokrat.ac.id/",
+          "program_studi": "https://teknokrat.ac.id/program-studi/",
+          "spmb": "https://spmb.teknokrat.ac.id/",
+          "pascasarjana": "https://pascasarjana.teknokrat.ac.id/",
+          "kemahasiswaan": "https://kemahasiswaan.teknokrat.ac.id/",
+          "beasiswa": "https://kemahasiswaan.teknokrat.ac.id/beasiswa/",
+          "quality": "https://quality.teknokrat.ac.id/",
+          "akreditasi": "https://teknokrat.ac.id/akreditasi/",
+          "coe": "https://coe.teknokrat.ac.id/",
+          "inbis": "https://juara-inbis.teknokrat.ac.id/",
+          "spada": "https://spada.teknokrat.ac.id/",
+          "panorama": "https://panorama.teknokrat.ac.id/"
+        }
+      },
+      "vision_mission": {
+        "vision": "Menjadi universitas unggul yang berstandar internasional dan mampu berperan aktif dalam pembangunan bangsa melalui proses pendidikan, penelitian, dan pengabdian kepada masyarakat.",
+        "missions": [
+          "Menyelenggarakan dan mengembangkan program pendidikan tinggi profesional.",
+          "Menyelenggarakan penelitian untuk pengembangan ilmu pengetahuan, teknologi, seni, dan humaniora.",
+          "Mengembangkan pengabdian kepada masyarakat dan inovasi yang bermanfaat bagi masyarakat nasional dan global.",
+          "Memperkuat kolaborasi nasional dan internasional untuk mencapai tujuan pembangunan berkelanjutan."
+        ],
+        "source_url": "https://teknokrat.ac.id/visi-dan-misi/",
+        "verified_at": "2026-12-07"
+      },
+      "accreditation": {
+        "institutional": {
+          "status": "Terakreditasi (Instrumen BAN-PT 2.0, AQAF Compliance)",
+          "sk_number": "600/SK/BAN-PT/Ak/2.0/PT/IX/2026",
+          "valid_from": "2026-09-22",
+          "valid_until": "2034-09-22",
+          "historic_note": "Sebelumnya meraih predikat Akreditasi Institusi Baik Sekali sebagai PTS pertama di Sumatera.",
+          "source_url": "https://teknokrat.ac.id/akreditasi/",
+          "verified_at": "2026-12-07"
+        },
+        "iso_quality": {
+          "standard": "ISO 9001:2015",
+          "scope": "Sistem Manajemen Mutu Penyelenggaraan Pendidikan Tinggi Universitas Teknokrat Indonesia",
+          "source_url": "https://teknokrat.ac.id/akreditasi/",
+          "verified_at": "2026-12-07"
+        },
+        "international_highlights": [
+          {
+            "agency": "ACQUIN (Accreditation, Certification and Quality Assurance Institute, Jerman)",
+            "status": "Unconditional Accreditation (Akreditasi Penuh Tanpa Syarat, berlaku 6 tahun)",
+            "awarded_date": "2026-09-26",
+            "programs": [
+              "S1 Sastra Inggris",
+              "S1 Pendidikan Bahasa Inggris",
+              "S1 Manajemen",
+              "S1 Akuntansi"
+            ],
+            "source_url": "https://teknokrat.ac.id/en/mendunia-universitas-teknokrat-indonesia-raih-akreditasi-internasional-acquin-jerman-dengan-status-unconditional-untuk-empat-program-studi/",
+            "verified_at": "2026-12-07"
+          },
+          {
+            "agency": "IABEE (Indonesian Accreditation Board for Engineering Education)",
+            "status": "Akreditasi Internasional Program Keteknikan & Komputasi",
+            "programs": [
+              "S1 Informatika",
+              "S1 Sistem Informasi",
+              "S1 Teknik Elektro (Provisional)"
+            ],
+            "source_url": "https://quality.teknokrat.ac.id/",
+            "verified_at": "2026-12-07"
+          }
+        ]
+      },
+      "faculties_and_programs": [
+        {
+          "faculty_code": "FTIK",
+          "faculty_name": "Fakultas Teknik dan Ilmu Komputer",
+          "faculty_url": "https://ftik.teknokrat.ac.id/",
+          "programs": [
+            {
+              "code": "uti_s1_if",
+              "degree": "S1",
+              "name": "Informatika",
+              "partner_prodi_label": "S1 Informatika",
+              "national_accreditation": "Baik Sekali",
+              "international_accreditation": "IABEE",
+              "focus_areas": ["Software Engineering", "Artificial Intelligence & Machine Learning", "Data Engineering", "Game Development"],
+              "related_riasec": ["I", "R", "C"],
+              "source_url": "https://ftik.teknokrat.ac.id/s1-informatics/",
+              "verified_at": "2026-12-07"
+            },
+            {
+              "code": "uti_s1_si",
+              "degree": "S1",
+              "name": "Sistem Informasi",
+              "partner_prodi_label": "S1 Sistem Informasi",
+              "national_accreditation": "Unggul",
+              "international_accreditation": "IABEE",
+              "focus_areas": ["Enterprise Systems & ERP", "Business Intelligence", "Data Science", "IT Project Management"],
+              "related_riasec": ["I", "C", "E"],
+              "source_url": "https://ftik.teknokrat.ac.id/s1-information-system/",
+              "verified_at": "2026-12-07"
+            },
+            {
+              "code": "uti_s1_ti",
+              "degree": "S1",
+              "name": "Teknologi Informasi",
+              "partner_prodi_label": "S1 Teknologi Informasi",
+              "national_accreditation": "Baik Sekali",
+              "international_accreditation": null,
+              "focus_areas": ["Network & Cyber Security", "Cloud Infrastructure", "IT Governance", "Multimedia & Digital Infrastructure"],
+              "related_riasec": ["R", "I", "C"],
+              "source_url": "https://ftik.teknokrat.ac.id/s1-information-technology/",
+              "verified_at": "2026-12-07"
+            },
+            {
+              "code": "uti_s1_te",
+              "degree": "S1",
+              "name": "Teknik Elektro",
+              "partner_prodi_label": "S1 Teknik Elektro",
+              "national_accreditation": "Baik Sekali",
+              "international_accreditation": "IABEE (Provisional)",
+              "focus_areas": ["Power Systems & Energi Terbarukan", "Instrumentasi & Kendali Otomatis", "Elektronika Industri & Telekomunikasi"],
+              "related_riasec": ["R", "I"],
+              "source_url": "https://ftik.teknokrat.ac.id/s1-electrical-engineering/",
+              "verified_at": "2026-12-07"
+            },
+            {
+              "code": "uti_s1_tk",
+              "degree": "S1",
+              "name": "Teknik Komputer",
+              "partner_prodi_label": "S1 Teknik Komputer",
+              "national_accreditation": "Unggul",
+              "international_accreditation": null,
+              "focus_areas": ["Embedded Systems", "Internet of Things (IoT)", "Robotika & Otomasi Cerdas", "Arsitektur Perangkat Keras"],
+              "related_riasec": ["R", "I"],
+              "source_url": "https://ftik.teknokrat.ac.id/s1-computer-engineering/",
+              "verified_at": "2026-12-07"
+            },
+            {
+              "code": "uti_s1_ts",
+              "degree": "S1",
+              "name": "Teknik Sipil",
+              "partner_prodi_label": "S1 Teknik Sipil",
+              "national_accreditation": "Baik Sekali",
+              "international_accreditation": null,
+              "focus_areas": ["Konstruksi & Infrastruktur Berbasis TIK", "Manajemen Proyek & Infrastruktur Hijau", "Mitigasi Kebencanaan Konstruksi"],
+              "related_riasec": ["R", "I", "C"],
+              "source_url": "https://ftik.teknokrat.ac.id/s1-civil-engineering/",
+              "verified_at": "2026-12-07"
+            }
+          ]
+        },
+        {
+          "faculty_code": "FEB",
+          "faculty_name": "Fakultas Ekonomi dan Bisnis",
+          "faculty_url": "https://feb.teknokrat.ac.id/",
+          "programs": [
+            {
+              "code": "uti_s1_mnj",
+              "degree": "S1",
+              "name": "Manajemen",
+              "partner_prodi_label": "S1 Manajemen",
+              "national_accreditation": "Baik Sekali",
+              "international_accreditation": "ACQUIN Jerman (Unconditional, 6 tahun)",
+              "focus_areas": ["Digital Marketing", "Manajemen Keuangan & Investasi", "HR & Kewirausahaan Bisnis", "Operasional & Rantai Pasok"],
+              "related_riasec": ["E", "C", "S"],
+              "source_url": "https://feb.teknokrat.ac.id/s1-management/",
+              "verified_at": "2026-12-07"
+            },
+            {
+              "code": "uti_s1_akt",
+              "degree": "S1",
+              "name": "Akuntansi",
+              "partner_prodi_label": "S1 Akuntansi",
+              "national_accreditation": "Baik Sekali",
+              "international_accreditation": "ACQUIN Jerman (Unconditional, 6 tahun)",
+              "focus_areas": ["Audit & Assurance", "Perpajakan & Sistem Informasi Akuntansi", "Akuntansi Sektor Publik & Keuangan Korporat"],
+              "related_riasec": ["C", "E", "I"],
+              "source_url": "https://feb.teknokrat.ac.id/s1-accounting/",
+              "verified_at": "2026-12-07"
+            }
+          ]
+        },
+        {
+          "faculty_code": "FSIP",
+          "faculty_name": "Fakultas Sastra dan Ilmu Pendidikan",
+          "faculty_url": "https://fsip.teknokrat.ac.id/",
+          "programs": [
+            {
+              "code": "uti_s1_sastra_ing",
+              "degree": "S1",
+              "name": "Sastra Inggris",
+              "partner_prodi_label": "S1 Sastra Inggris",
+              "national_accreditation": "B / Setara Baik Sekali",
+              "international_accreditation": "ACQUIN Jerman (Unconditional, 6 tahun)",
+              "focus_areas": ["Linguistik & Penerjemahan Profesional", "Kajian Budaya & Sastra", "Public Speaking, Broadcasting & Komunikasi Korporat Global"],
+              "related_riasec": ["A", "S", "E"],
+              "source_url": "https://fsip.teknokrat.ac.id/s1-english-literature/",
+              "verified_at": "2026-12-07"
+            },
+            {
+              "code": "uti_s1_pbi",
+              "degree": "S1",
+              "name": "Pendidikan Bahasa Inggris",
+              "partner_prodi_label": "S1 Pendidikan Bahasa Inggris",
+              "national_accreditation": "Baik Sekali",
+              "international_accreditation": "ACQUIN Jerman (Unconditional, 6 tahun)",
+              "focus_areas": ["TEFL / Pengajaran Bahasa Inggris Berbasis Teknologi", "Pengembangan Kurikulum & EdTech Bahasa", "Penilaian Pembelajaran Digital"],
+              "related_riasec": ["S", "A", "E"],
+              "source_url": "https://fsip.teknokrat.ac.id/s1-english-education/",
+              "verified_at": "2026-12-07"
+            },
+            {
+              "code": "uti_s1_pmtk",
+              "degree": "S1",
+              "name": "Pendidikan Matematika",
+              "partner_prodi_label": "S1 Pendidikan Matematika",
+              "national_accreditation": "Baik Sekali",
+              "international_accreditation": null,
+              "focus_areas": ["Pedagogi Matematika Inovatif", "Statistika & Pemodelan Pembelajaran", "Media Pembelajaran Matematika Digital"],
+              "related_riasec": ["I", "S", "C"],
+              "source_url": "https://fsip.teknokrat.ac.id/s1-mathematics-education/",
+              "verified_at": "2026-12-07"
+            },
+            {
+              "code": "uti_s1_po",
+              "degree": "S1",
+              "name": "Pendidikan Olahraga",
+              "partner_prodi_label": "S1 Pendidikan Olahraga",
+              "national_accreditation": "Baik Sekali",
+              "international_accreditation": null,
+              "focus_areas": ["Sport Science & Kepelatihan Olahraga", "Pendidikan Jasmani & Kebugaran", "Manajemen Event & Kesehatan Olahraga"],
+              "related_riasec": ["R", "S", "E"],
+              "source_url": "https://fsip.teknokrat.ac.id/s1-physical-education/",
+              "verified_at": "2026-12-07"
+            }
+          ]
+        },
+        {
+          "faculty_code": "PASCASARJANA",
+          "faculty_name": "Program Pascasarjana (S2)",
+          "faculty_url": "https://pascasarjana.teknokrat.ac.id/",
+          "programs": [
+            {
+              "code": "uti_s2_ilkom",
+              "degree": "S2",
+              "name": "Magister Ilmu Komputer",
+              "partner_prodi_label": "S2 Ilmu Komputer",
+              "national_accreditation": "Unggul (SK LAM INFOKOM No. 009/SK/LAM-INFOKOM/Ak.P/M/VII/2026, berlaku Juli 2026–Juli 2029)",
+              "international_accreditation": null,
+              "focus_areas": ["Rekayasa Perangkat Lunak", "Sistem Komputer & Jaringan", "Sistem Cerdas / AI & Analitik Data", "ICT Project Manager"],
+              "related_riasec": ["I", "R", "C"],
+              "source_url": "https://pascasarjana.teknokrat.ac.id/magister-ilmu-komputer/",
+              "verified_at": "2026-12-07"
+            },
+            {
+              "code": "uti_s2_bing",
+              "degree": "S2",
+              "name": "Magister Bahasa Inggris",
+              "partner_prodi_label": "S2 Bahasa Inggris",
+              "national_accreditation": "Izin Operasional Resmi Kemendikbudristek (27 Mei 2024; akreditasi berjalan sesuai siklus LAMDIK)",
+              "international_accreditation": null,
+              "focus_areas": ["Sastra Inggris", "Linguistik Terapan", "Pendidikan Bahasa Inggris Berbasis Teknologi (OBE)"],
+              "related_riasec": ["A", "S", "I"],
+              "source_url": "https://pascasarjana.teknokrat.ac.id/magister-bahasa-inggris/",
+              "verified_at": "2026-12-07"
+            }
+          ]
+        }
+      ],
+      "rankings_and_recognition": [
+        {
+          "title": "WURI (World University Rankings for Innovation)",
+          "year": 2026,
+          "metric": "Peringkat ke-1 Dunia kategori SDG and ESG-Based Responses / Inovasi",
+          "source_url": "https://teknokrat.ac.id/profil-uti/",
+          "verified_at": "2026-12-07"
+        },
+        {
+          "title": "AppliedHE Private University Rankings",
+          "year": 2025,
+          "metric": "Perguruan Tinggi Swasta (PTS) Terbaik ke-1 di ASEAN (Kategori Riset) & jajaran Top 10 PTS Indonesia (edisi 2026: #47 ASEAN)",
+          "source_url": "https://teknokrat.ac.id/profil-uti/",
+          "verified_at": "2026-12-07"
+        },
+        {
+          "title": "Webometrics Impact Rank",
+          "year": 2026,
+          "metric": "PTS Terbaik ke-2 di Indonesia kategori Impact Rank (edisi Februari 2026)",
+          "source_url": "https://teknokrat.ac.id/profil-uti/",
+          "verified_at": "2026-12-07"
+        },
+        {
+          "title": "4ICU UniRank",
+          "year": 2026,
+          "metric": "Universitas Terbaik di Lampung",
+          "source_url": "https://teknokrat.ac.id/profil-uti/",
+          "verified_at": "2026-12-07"
+        },
+        {
+          "title": "UI GreenMetric",
+          "year": 2025,
+          "metric": "PTS Terbaik di Sumatera Bagian Selatan (Sumbagsel)",
+          "source_url": "https://teknokrat.ac.id/profil-uti/",
+          "verified_at": "2026-12-07"
+        },
+        {
+          "title": "Peringkat Riset Indonesia (ITS Research Solution)",
+          "year": 2026,
+          "metric": "PTS Terbaik #1 di Sumbagsel & LLDikti II, peringkat #88 Nasional dari 571 PT (1.928 publikasi & 11.899 sitasi 2021–2025)",
+          "source_url": "https://teknokrat.ac.id/terbaik-di-sumbagsel-universitas-teknokrat-indonesia-menjadi-kampus-swasta-terbaik-dalam-peringkat-riset-indonesia-2026/",
+          "verified_at": "2026-12-07"
+        },
+        {
+          "title": "Global Scientist Index (SciRank Global)",
+          "year": 2026,
+          "metric": "7 Dosen UTI masuk daftar Top 5% Peneliti Dunia",
+          "source_url": "https://teknokrat.ac.id/luar-biasa-tujuh-dosen-universitas-teknokrat-indonesia-masuk-top-5-peneliti-dunia-tegaskan-kiprah-kampus-terbaik-di-lampung-di-kancah-internasional/",
+          "verified_at": "2026-12-07"
+        },
+        {
+          "title": "Konvensi Sains, Teknologi, dan Industri Indonesia (KSTI) Kemdiktisaintek",
+          "year": 2026,
+          "metric": "Tembus 4 Besar Nasional dengan 21 produk inovasi hilirisasi riset dosen dan mahasiswa",
+          "source_url": "https://teknokrat.ac.id/tembus-4-besar-nasional-universitas-teknokrat-indonesia-loloskan-21-produk-inovasi-ke-ksti-2026-mengungguli-beberapa-kampus-top-di-indonesia/",
+          "verified_at": "2026-12-07"
+        },
+        {
+          "title": "Insentif Video Pembelajaran Berbasis Riset Kemdiktisaintek",
+          "year": 2026,
+          "metric": "4 Dosen UTI penerima insentif — Peraih Terbanyak ke-2 Nasional",
+          "source_url": "https://teknokrat.ac.id/en/membanggakan-empat-dosen-universitas-teknokrat-indonesia-raih-insentif-video-pembelajaran-berbasis-riset-peraih-terbanyak-kedua-nasional/",
+          "verified_at": "2026-12-07"
+        }
+      ],
+      "student_achievements_highlights": [
+        {
+          "title": "Asisten Pelatih Kiper Timnas Indonesia U-17",
+          "year": 2026,
+          "detail": "Mahasiswi S1 Pendidikan Olahraga UTI (Siti Novita Sari) dipanggil menjadi Asisten Pelatih Kiper Timnas Indonesia U-17.",
+          "source_url": "https://teknokrat.ac.id/membanggakan-mahasiswi-pendidikan-olahraga-universitas-teknokrat-indonesia-dipanggil-jadi-asisten-pelatih-kiper-timnas-indonesia-u-17/",
+          "verified_at": "2026-12-07"
+        },
+        {
+          "title": "Medali Emas International Innovation Expo 2026",
+          "year": 2026,
+          "detail": "Mahasiswa S1 Teknik Sipil UTI meraih Medali Emas International Innovation Expo & 2nd Honorable Mention Paper Competition 2026.",
+          "source_url": "https://teknokrat.ac.id/membanggakan-teknik-sipil-teknokrat-raih-medali-emas-pada-international-innovation-expo-dan-2nd-honorable-mention-paper-competition-2026/",
+          "verified_at": "2026-12-07"
+        },
+        {
+          "title": "Juara Nasional Keamanan Siber 'Rise The Ranger 2'",
+          "year": 2026,
+          "detail": "Tim mahasiswa TI/Informatika UTI meraih Juara Nasional kompetisi keamanan siber (Cyber Security).",
+          "source_url": "https://teknokrat.ac.id/membanggakan-mahasiswa-teknokrat-raih-juara-nasional-kompetisi-keamanan-siber-rise-the-ranger-2/",
+          "verified_at": "2026-12-07"
+        },
+        {
+          "title": "Juara 1 Nasional Newscasting EFEST UNDIP & Putra Kebudayaan Nusantara 2026",
+          "year": 2026,
+          "detail": "Mahasiswa Sastra Inggris meraih Juara 1 Nasional Newscasting EFEST 2026 di UNDIP; mahasiswa Informatika meraih Best Talent & 3 gelar nasional Putra Kebudayaan Nusantara 2026.",
+          "source_url": "https://teknokrat.ac.id/prestasi/",
+          "verified_at": "2026-12-07"
+        },
+        {
+          "title": "Puluhan Medali PORPROV Lampung X 2026 & Miss Beauty Indonesia",
+          "year": 2026,
+          "detail": "Mahasiswa & alumni Pendidikan Olahraga dan Manajemen (termasuk Ketua BEM FEB) memborong medali PORPROV X Lampung, serta raihan Juara Intelegensia Miss Beauty Indonesia 2026.",
+          "source_url": "https://teknokrat.ac.id/prestasi/",
+          "verified_at": "2026-12-07"
+        },
+        {
+          "title": "Inovasi Mahasiswa DesaKita AI, Metaverse & Smart Agriculture IoT",
+          "year": 2026,
+          "detail": "Inovasi smart tourism berbasis AI (DesaKita AI), Metaverse pendidikan, AI deteksi sisa makanan, dan Smart Pellet Maker berbasis IoT untuk pembudidaya ikan di Pesawaran.",
+          "source_url": "https://teknokrat.ac.id/luar-biasa-mahasiswa-informatika-universitas-teknokrat-indonesia-kembangkan-desakita-ai-platform-smart-tourism-berbasis-kecerdasan-buatan/",
+          "verified_at": "2026-12-07"
+        }
+      ],
+      "student_organizations": {
+        "source_url": "https://teknokrat.ac.id/komunitas-mahasiswa/",
+        "verified_at": "2026-12-07",
+        "bem": [
+          "BEM Universitas Teknokrat Indonesia",
+          "BEM Fakultas Teknik dan Ilmu Komputer (FTIK)",
+          "BEM Fakultas Ekonomi dan Bisnis (FEB)",
+          "BEM Fakultas Sastra dan Ilmu Pendidikan (FSIP)"
+        ],
+        "hima": [
+          "HIMA Informatika",
+          "HIMA Sistem Informasi",
+          "HIMA Teknologi Informasi",
+          "HIMA Teknik Komputer",
+          "HIMA Teknik Elektro",
+          "HIMA Teknik Sipil",
+          "HIMA Sistem Informasi Akuntansi",
+          "HIMA Akuntansi",
+          "HIMA Manajemen",
+          "HIMA Sastra Inggris",
+          "HIMA Pendidikan Bahasa Inggris",
+          "HIMA Pendidikan Matematika",
+          "HIMA Pendidikan Olahraga"
+        ],
+        "ukm": [
+          {"name": "UKM Teknokrat English Club", "category": "Penalaran & Bahasa", "related_riasec": ["A", "S", "E"]},
+          {"name": "UKM Programming", "category": "Teknologi & Riset", "related_riasec": ["I", "R", "C"]},
+          {"name": "UKM Animedia", "category": "Kreatif & Multimedia", "related_riasec": ["A", "R"]},
+          {"name": "UKM Robotic", "category": "Teknologi & Rekayasa", "related_riasec": ["R", "I"]},
+          {"name": "UKM Entrepreneur", "category": "Kewirausahaan & Bisnis", "related_riasec": ["E", "C"]},
+          {"name": "UKM Teknokrat TV", "category": "Media & Penyiaran", "related_riasec": ["A", "E", "S"]},
+          {"name": "UKM Basket", "category": "Olahraga", "related_riasec": ["R", "S", "E"]},
+          {"name": "UKM Futsal", "category": "Olahraga", "related_riasec": ["R", "S", "E"]},
+          {"name": "UKM Bola Voli", "category": "Olahraga", "related_riasec": ["R", "S"]},
+          {"name": "UKM Karate", "category": "Olahraga Bela Diri", "related_riasec": ["R", "C"]},
+          {"name": "UKM Bulu Tangkis", "category": "Olahraga", "related_riasec": ["R", "E"]},
+          {"name": "UKM Taekwondo", "category": "Olahraga Bela Diri", "related_riasec": ["R", "E"]},
+          {"name": "UKM Pencak Silat", "category": "Olahraga & Budaya", "related_riasec": ["R", "S"]},
+          {"name": "UKM Islam Ar-Rahman", "category": "Kerohanian", "related_riasec": ["S", "C"]},
+          {"name": "UKM Christian Youth of Teknokrat", "category": "Kerohanian", "related_riasec": ["S", "A"]},
+          {"name": "UKM Katolik Lumine Christie", "category": "Kerohanian", "related_riasec": ["S", "A"]},
+          {"name": "UKM Hindu Dharma Teknokrat", "category": "Kerohanian & Budaya", "related_riasec": ["S", "A"]},
+          {"name": "UKM Paduan Suara", "category": "Seni & Budaya", "related_riasec": ["A", "S"]},
+          {"name": "UKM Band Teknokrat", "category": "Seni & Musik", "related_riasec": ["A", "E"]},
+          {"name": "UKM Seni Tari", "category": "Seni & Budaya", "related_riasec": ["A", "R"]},
+          {"name": "UKM Duta Teknokrat", "category": "Kepemimpinan & Humas", "related_riasec": ["E", "S", "A"]},
+          {"name": "UKM Resimen Mahasiswa", "category": "Bela Negara & Kedisiplinan", "related_riasec": ["R", "C", "E"]}
+        ],
+        "communities": [
+          {"name": "Komunitas Teknokrat Roboboat", "category": "Riset & Kompetisi Robotika Maritim", "related_riasec": ["R", "I"]},
+          {"name": "Komunitas Mobil Listrik", "category": "Riset Kendaraan Energi Terbarukan", "related_riasec": ["R", "I"]},
+          {"name": "Komunitas Panahan", "category": "Olahraga Fokus & Presisi", "related_riasec": ["R", "I", "C"]},
+          {"name": "Komunitas Sepak Bola", "category": "Olahraga Tim", "related_riasec": ["R", "S", "E"]},
+          {"name": "Komunitas E-Sport", "category": "Kompetisi Digital & Strategi Tim", "related_riasec": ["E", "I", "R"]}
+        ]
+      },
+      "development_and_international_programs": {
+        "enrichment_track": {
+          "name": "Enrichment Track (SKPI 30 Poin Kredit)",
+          "summary": "Pembinaan wajib terstruktur (minimal 2 track/semester, total 30 poin kredit selama masa studi sebagai syarat sidang tugas akhir) dan menghasilkan sertifikat pendamping ijazah (SKPI).",
+          "tracks": [
+            "Magang dan Pelatihan Industri",
+            "Penelitian & Kolaborasi Tridarma",
+            "Pengabdian kepada Masyarakat",
+            "Pengurus Ormawa / Kepanitiaan Mahasiswa",
+            "Kompetisi Regional, Nasional (Puspresnas) & Internasional",
+            "Hibah & Kewirausahaan"
+          ],
+          "source_url": "https://teknokrat.ac.id/jalur-pengembangan-mahasiswa/",
+          "verified_at": "2026-12-07"
+        },
+        "teknokrat_global_connect": {
+          "name": "Teknokrat Global Connect (TGC)",
+          "summary": "Program kursus singkat internasional (2 minggu tatap muka) bagi peserta ASEAN, Asia, Australia, Eropa, dan Amerika untuk pengayaan akademik, budaya Indonesia, dan jejaring global.",
+          "source_url": "https://teknokrat.ac.id/teknokrat-koneksi-global/",
+          "verified_at": "2026-12-07"
+        },
+        "supporting_centers": [
+          "Center of Excellence (CoE) — Smart Agriculture, AI, Robotika & Inovasi Riset",
+          "Pusat Inkubator Bisnis (Juara Inbis)",
+          "Pusat Karier & Pelatihan + Uji Kompetensi Berbasis Komputer",
+          "Cyber Security Team (CSIRT) & Satgas PPKPT"
+        ]
+      },
+      "facilities_and_digital_ecosystem": {
+        "physical_landmarks": [
+          "Gedung Utama A (TEKNOKRAT) & Ruang Kuliah Berstandar Modern",
+          "Gedung Maroon (Teknokrat Indonesia University) berarsitektur khas & kaca patri Siger Lampung",
+          "Gelanggang Mahasiswa Indoor Dr. H.M. Nasrullah Yusuf (Wisuda, Expo, PKKMB, Olahraga)",
+          "Masjid Asmaul Yusuf Kampus UTI",
+          "Laboratorium Komputer Bisnis Digital, Lab Bahasa, & Lab Teknik Elektronika / Robotika",
+          "Perpustakaan Kampus & Teknokrat Student Park"
+        ],
+        "digital_services": [
+          "SPADA (Online Learning) & MOOCs Teknokrat",
+          "SIAKAD & Aplikasi e-Parent (Pemantauan Akademik oleh Orang Tua)",
+          "e-Presensi Ormawa, e-Certificate & e-Jurnal",
+          "Teknokrat Virtual View (Tur Panorama 360°)",
+          "Layanan Disabilitas & Konseling Kemahasiswaan"
+        ],
+        "source_url": "https://teknokrat.ac.id/fasilitas/",
+        "verified_at": "2026-12-07"
+      },
+      "scholarships_and_admissions": {
+        "source_url": "https://spmb.teknokrat.ac.id/",
+        "beasiswa_url": "https://kemahasiswaan.teknokrat.ac.id/beasiswa/",
+        "verified_at": "2026-12-07",
+        "s1_pathways": [
+          {"name": "Seleksi Reguler", "mode": "Reguler", "form_fee": "Berbayar", "notes": "Periode pendaftaran TA 2026/2027 (1 Desember – 12 September)"},
+          {"name": "Jalur Nilai Rapor", "mode": "Reguler", "form_fee": "Berbayar", "notes": "Seleksi tanpa tes tulis berbasis capaian nilai rapor SMA/SMK/MA"},
+          {"name": "Beasiswa Yayasan & Prestasi", "mode": "Reguler", "form_fee": "Berbayar", "notes": "Mencakup Beasiswa Atlet, Siswa Berprestasi, dan Beasiswa Tahfidz Qur'an"},
+          {"name": "Beasiswa KIP-Kuliah", "mode": "Reguler", "form_fee": "Gratis (Tidak Berbayar)", "notes": "Dukungan pembiayaan kuliah penuh pemerintah melalui skema KIP-Kuliah"},
+          {"name": "Seleksi Kelas Karyawan", "mode": "Karyawan", "form_fee": "Berbayar", "notes": "Jadwal fleksibel bagi profesional dan pekerja"},
+          {"name": "Jalur RPL (Rekognisi Pembelajaran Lampau)", "mode": "Reguler/RPL", "form_fee": "Berbayar", "notes": "Pengakuan capaian belajar atau pengalaman kerja sebelumnya"}
+        ],
+        "s2_pathways": [
+          {"name": "Magister Ilmu Komputer (S2)", "gelombang": "Gelombang 1 (Nov–Feb) & Gelombang 2 (Feb–Sept)", "url": "https://pascasarjana.teknokrat.ac.id/magister-ilmu-komputer/"},
+          {"name": "Magister Bahasa Inggris (S2)", "gelombang": "Gelombang 1 (Nov–Feb) & Gelombang 2 (Feb–Sept)", "url": "https://pascasarjana.teknokrat.ac.id/magister-bahasa-inggris/"}
+        ]
+      },
+      "marketing_value_propositions": [
+        "Teruji secara internasional: 4 prodi FEB & FSIP meraih Akreditasi Penuh Tanpa Syarat (Unconditional) ACQUIN Jerman (berlaku 6 tahun) serta 3 prodi FTIK meraih rekognisi IABEE.",
+        "Diakui dunia & ASEAN: #1 Dunia kategori Inovasi SDG/ESG (WURI 2026), #1 PTS ASEAN bidang Riset (AppliedHE), #2 PTS Nasional Webometrics Impact Rank 2026, serta #1 PTS Riset di Sumbagsel.",
+        "Ekosistem pembinaan 'Kampus Sang Juara': 44 wadah kemahasiswaan (4 BEM, 13 HIMA, 22 UKM, 5 Komunitas unggulan seperti Roboboat, Mobil Listrik, Robotic, E-Sport) plus Enrichment Track SKPI 30 poin kredit agar lulusan siap kerja dan berprestasi.",
+        "Jalur masuk ramah siswa berprestasi & keluarga: tersedia Jalur Nilai Rapor, Beasiswa KIP-Kuliah (gratis formulir), Beasiswa Yayasan/Atlet/Tahfidz, serta aplikasi e-Parent untuk ketenangan orang tua.",
+        "Jenjang lanjutan terakreditasi Unggul: tersedia jalur S2 Magister Ilmu Komputer (Akreditasi Unggul LAM INFOKOM 2026) dan S2 Magister Bahasa Inggris untuk lulusan yang menargetkan karier riset/kepemimpinan."
+      ],
+      "consultative_marketing": {
+        "approach": "Consultative & Personalized Enrollment Nudging (Non-Hype, Berbasis Hasil Asesmen)",
+        "menu_soft_nudge": "Masih menimbang jurusan yang tepat? Selesaikan asesmen singkat terlebih dahulu agar rekomendasi prodi dan UKM selaras dengan minat Anda, atau konsultasikan langsung bersama narahubung resmi kampus.",
+        "result_soft_nudge": "Langkah lanjutan tanpa tekanan: diskusikan kecocokan prodi, jalur Nilai Rapor, maupun peluang Beasiswa KIP/Yayasan langsung bersama tim admisi atau fakultas terkait.",
+        "wa_msg_menu": "Halo Tim Admisi Universitas Teknokrat Indonesia, saya ingin menanyakan informasi program studi, jalur Nilai Rapor, dan Beasiswa (KIP/Yayasan). Terima kasih.",
+        "wa_msg_result_tpl": "Halo Tim {unit} Universitas Teknokrat Indonesia, saya baru saja menyelesaikan asesmen minat EduTalent (profil minat: {riasec}, prodi selaras: {prodis}). Saya ingin berkonsultasi mengenai jurusan tersebut serta jalur Nilai Rapor / Beasiswa. Terima kasih.",
+        "parent_trust_points": [
+          "Terakreditasi BAN-PT (SK 600/2026 berlaku s.d. 2034), ISO 9001:2015, dan 7 program studi berakreditasi internasional (ACQUIN Jerman & IABEE).",
+          "Tersedia jalur Beasiswa KIP-Kuliah (bebas biaya formulir), Beasiswa Yayasan/Prestasi/Atlet/Tahfidz, serta seleksi Nilai Rapor tanpa tes tulis.",
+          "Dilengkapi portal e-Parent agar orang tua/wali dapat memantau perkembangan akademik mahasiswa secara transparan."
+        ]
+      }
+    },
+    {
+      "institution_id": "smk_budi_karya_natar",
+      "institution_type": "school_smk",
+      "status": "active",
+      "identity": {
+        "official_name": "SMK Budi Karya Natar",
+        "short_name": "SMK Budi Karya Natar",
+        "motto": "Pemetaan Minat & Konsentrasi Keahlian",
+        "address": "Natar, Lampung Selatan, Provinsi Lampung",
+        "notes": "Mitra percontohan sekolah menengah kejuruan untuk PPDB/penjurusan siswa SMP Kelas IX dengan 4 konsentrasi keahlian terpetakan di profil lite."
+      },
+      "vocational_concentrations": [
+        {"code": "tjkt_tkj", "name": "Teknik Komputer dan Jaringan (TJKT)"},
+        {"code": "tm_pemesinan", "name": "Teknik Pemesinan"},
+        {"code": "to_tkr", "name": "Teknik Kendaraan Ringan (Otomotif)"},
+        {"code": "to_tsm", "name": "Teknik Sepeda Motor (Otomotif)"}
+      ],
+      "verified_at": "2026-12-07"
+    }
+  ]
+}

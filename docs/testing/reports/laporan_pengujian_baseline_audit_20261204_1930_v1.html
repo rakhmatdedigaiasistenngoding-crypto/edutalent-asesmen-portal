@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Laporan Pengujian & Audit: baseline_audit</title>
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --primary: #1e3a8a;
+      --ok: #15803d;
+      --ok-bg: #dcfce7;
+      --warn: #b45309;
+      --warn-bg: #fef3c7;
+      --blk: #b91c1c;
+      --blk-bg: #fee2e2;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 24px;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px 32px;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.05);
+    }
+    .switcher {
+      position: fixed;
+      top: 16px;
+      right: 16px;
+      z-index: 999;
+      background: #111827;
+      color: #fff;
+      padding: 8px 10px;
+      border-radius: 10px;
+      display: flex;
+      gap: 6px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+      flex-wrap: wrap;
+    }
+    .switcher button {
+      border: 1px solid rgba(255,255,255,0.2);
+      background: transparent;
+      color: #e5e7eb;
+      padding: 5px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .switcher button.active {
+      background: #2563eb;
+      border-color: #2563eb;
+      color: #fff;
+    }
+    .kop-formal {
+      display: none;
+      border-bottom: 3px double #111827;
+      padding-bottom: 12px;
+      margin-bottom: 18px;
+      text-align: center;
+    }
+    .kop-formal h2 { margin: 0; font-size: 18px; text-transform: uppercase; letter-spacing: 0.5px; }
+    .kop-formal p { margin: 2px 0 0; font-size: 12px; color: var(--muted); }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 16px;
+      margin-bottom: 20px;
+    }
+    .header h1 { margin: 0 0 6px; font-size: 22px; color: var(--primary); }
+    .meta { font-size: 13px; color: var(--muted); }
+    .verdict {
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-weight: 800;
+      font-size: 14px;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .verdict.PASS { background: var(--ok-bg); color: var(--ok); }
+    .verdict.WARNING { background: var(--warn-bg); color: var(--warn); }
+    .verdict.BLOCKER { background: var(--blk-bg); color: var(--blk); }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+    .kpi {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      background: #fafafa;
+    }
+    .kpi .label { font-size: 12px; color: var(--muted); text-transform: uppercase; font-weight: 700; }
+    .kpi .val { font-size: 26px; font-weight: 800; margin-top: 4px; }
+    .kpi.ok .val { color: var(--ok); }
+    .kpi.warn .val { color: var(--warn); }
+    .kpi.blk .val { color: var(--blk); }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 10px; }
+    th, td { border: 1px solid var(--border); padding: 9px 11px; text-align: left; vertical-align: top; }
+    th { background: #f8fafc; font-weight: 700; color: #334155; }
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .badge.OK { background: var(--ok-bg); color: var(--ok); }
+    .badge.WARNING { background: var(--warn-bg); color: var(--warn); }
+    .badge.BLOCKER { background: var(--blk-bg); color: var(--blk); }
+    .ttd-formal {
+      display: none;
+      margin-top: 32px;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      font-size: 13px;
+    }
+    .ttd-box { border-top: 1px solid #9ca3af; padding-top: 8px; margin-top: 48px; text-align: center; }
+    body.mode-formal .kop-formal { display: block; }
+    body.mode-formal .ttd-formal { display: grid; }
+    body.mode-ringkas .detail-col { display: none; }
+    @media print {
+      body { background: #fff; padding: 0; }
+      .container { border: none; box-shadow: none; padding: 0; max-width: 100%; }
+      .switcher { display: none !important; }
+    }
+  </style>
+</head>
+<body class="mode-diskusi">
+  <div class="switcher">
+    <button id="btn-diskusi" class="active" onclick="setMode('diskusi')">Tipe B: Diskusi</button>
+    <button id="btn-formal" onclick="setMode('formal')">Tipe A: Formal (+ TTD)</button>
+    <button id="btn-ringkas" onclick="setMode('ringkas')">Tipe C: Ringkas</button>
+    <button onclick="window.print()">Cetak / PDF</button>
+  </div>
+
+  <div class="container">
+    <div class="kop-formal">
+      <h2>Laporan Audit Mutu &amp; Kepatuhan Sistem</h2>
+      <p>Platform SPK Asesmen Karakter, Minat &amp; Talenta Multi-Sektor (Zero PII — Sintetis / Statis)</p>
+    </div>
+
+    <div class="header">
+      <div>
+        <h1>Laporan Pengujian & Audit: baseline_audit</h1>
+        <div class="meta">
+          Modul: <strong>baseline_audit</strong> &bull; Waktu: <strong>2026-12-04 19:30:11</strong> &bull; Mesin QA: <code>asesmen_cli.py v1.1</code>
+        </div>
+      </div>
+      <div class="verdict BLOCKER">BLOCKER</div>
+    </div>
+
+    <div class="kpi-grid">
+      <div class="kpi ok"><div class="label">OK / Pass</div><div class="val">14</div></div>
+      <div class="kpi warn"><div class="label">Warning</div><div class="val">23</div></div>
+      <div class="kpi blk"><div class="label">Blocker</div><div class="val">13</div></div>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th style="width:45px;">#</th>
+          <th style="width:140px;">Kategori</th>
+          <th style="width:95px;">Status</th>
+          <th>Temuan / Deskripsi Deterministik</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>Knowledge Base</td><td><span class='badge OK'>OK</span></td><td>kb_master.json valid JSON.</td></tr>
+        <tr><td>2</td><td>Knowledge Base</td><td><span class='badge OK'>OK</span></td><td>Dokumen KB terverifikasi: 01_TEORI_PSIKOMETRI_DAN_PENELITIAN.md (12248 B)</td></tr>
+        <tr><td>3</td><td>Knowledge Base</td><td><span class='badge OK'>OK</span></td><td>Dokumen KB terverifikasi: 02_METODE_TEKNIK_SPK_DAN_AI.md (9790 B)</td></tr>
+        <tr><td>4</td><td>Knowledge Base</td><td><span class='badge OK'>OK</span></td><td>Dokumen KB terverifikasi: 03_REGULASI_HUKUM_DAN_ETIKA.md (10113 B)</td></tr>
+        <tr><td>5</td><td>Knowledge Base</td><td><span class='badge OK'>OK</span></td><td>Dokumen KB terverifikasi: 04_KEAMANAN_DATA_DAN_PRIVASI.md (6610 B)</td></tr>
+        <tr><td>6</td><td>Knowledge Base</td><td><span class='badge OK'>OK</span></td><td>Dokumen KB terverifikasi: 05_DATA_FAKTA_DAN_KONTEKS_NASIONAL.md (5343 B)</td></tr>
+        <tr><td>7</td><td>Knowledge Base</td><td><span class='badge OK'>OK</span></td><td>Dokumen KB terverifikasi: 06_ARSITEKTUR_MULTI_SEGMEN_DINAMIS.md (6319 B)</td></tr>
+        <tr><td>8</td><td>Knowledge Base</td><td><span class='badge OK'>OK</span></td><td>Dokumen KB terverifikasi: 07_ARSITEKTUR_SKALA_MASIF_DAN_OPERASIONAL.md (4004 B)</td></tr>
+        <tr><td>9</td><td>Bank Soal</td><td><span class='badge WARNING'>WARNING</span></td><td>Sub-dimensi tidak seimbang (Nilai Kerja -&gt; Keseimbangan Hidup): Positif=5, Reflektif=0</td></tr>
+        <tr><td>10</td><td>Bank Soal</td><td><span class='badge WARNING'>WARNING</span></td><td>Sub-dimensi tidak seimbang (Nilai Kerja -&gt; Uang/Gaji): Positif=0, Reflektif=1</td></tr>
+        <tr><td>11</td><td>Bank Soal</td><td><span class='badge OK'>OK</span></td><td>Tidak ada duplikasi teks soal.</td></tr>
+        <tr><td>12</td><td>Bank Soal</td><td><span class='badge BLOCKER'>BLOCKER</span></td><td>Mismatch dimensi fatal: QuestionSeeder memetakan preferensi_lingkungan -&gt; &#x27;environment_pref&#x27;, sedangkan ScoringService hanya membaca &#x27;environment&#x27;!</td></tr>
+        <tr><td>13</td><td>Bank Soal</td><td><span class='badge WARNING'>WARNING</span></td><td>QuestionSeeder memakai path lowercase &#x27;dokumen/gemini/&#x27; padahal folder aktual &#x27;dokumen/Gemini/&#x27; (gagal di Linux case-sensitive).</td></tr>
+        <tr><td>14</td><td>Kamus Profesi</td><td><span class='badge OK'>OK</span></td><td>Seluruh vektor profesi pada mini_EduTalent.html berada dalam rentang [0.0, 1.0].</td></tr>
+        <tr><td>15</td><td>Kamus Profesi</td><td><span class='badge WARNING'>WARNING</span></td><td>Drift kamus profesi: mini_EduTalent.html punya 120 profesi, tetapi SQLite/ProfessionSeeder baru punya 6/6 profesi.</td></tr>
+        <tr><td>16</td><td>Database SQLite</td><td><span class='badge WARNING'>WARNING</span></td><td>[EduTalent] Tabel assessment_results belum memiliki kolom &#x27;input_work_values&#x27;.</td></tr>
+        <tr><td>17</td><td>Database SQLite</td><td><span class='badge BLOCKER'>BLOCKER</span></td><td>[EduTalent] Seluruh 11/11 baris assessment_results memiliki input_environment=[0,0,0,0,0,0].</td></tr>
+        <tr><td>18</td><td>Database SQLite</td><td><span class='badge WARNING'>WARNING</span></td><td>[EduTalent] Tabel users kosong (0 akun Admin/Konselor).</td></tr>
+        <tr><td>19</td><td>Database SQLite</td><td><span class='badge WARNING'>WARNING</span></td><td>[EduTalent] Seluruh parameter IRT (a, b) pada tabel questions masih seragam/default (belum dikalibrasi).</td></tr>
+        <tr><td>20</td><td>Database SQLite</td><td><span class='badge WARNING'>WARNING</span></td><td>[ShiroAsesmen] Tabel assessment_results belum memiliki kolom &#x27;input_work_values&#x27;.</td></tr>
+        <tr><td>21</td><td>Database SQLite</td><td><span class='badge BLOCKER'>BLOCKER</span></td><td>[ShiroAsesmen] Seluruh 11/11 baris assessment_results memiliki input_environment=[0,0,0,0,0,0].</td></tr>
+        <tr><td>22</td><td>Database SQLite</td><td><span class='badge WARNING'>WARNING</span></td><td>[ShiroAsesmen] Tabel users kosong (0 akun Admin/Konselor).</td></tr>
+        <tr><td>23</td><td>Database SQLite</td><td><span class='badge WARNING'>WARNING</span></td><td>[ShiroAsesmen] Seluruh parameter IRT (a, b) pada tabel questions masih seragam/default (belum dikalibrasi).</td></tr>
+        <tr><td>24</td><td>Keamanan &amp; Privasi</td><td><span class='badge BLOCKER'>BLOCKER</span></td><td>File kredensial sensitif ditemukan di workspace (segera revoke &amp; hapus): Implementasi Sistem Asesmen Mandiri Karakter\client_secret_565608724234-ur04f5upflgb7d4i79uqkbtlkaftecek.apps.googleusercontent.com.json</td></tr>
+        <tr><td>25</td><td>Keamanan &amp; Privasi</td><td><span class='badge BLOCKER'>BLOCKER</span></td><td>File kredensial sensitif ditemukan di workspace (segera revoke &amp; hapus): Implementasi Sistem Asesmen Mandiri Karakter\Kode Refresh Token.txt</td></tr>
+        <tr><td>26</td><td>Keamanan &amp; Privasi</td><td><span class='badge BLOCKER'>BLOCKER</span></td><td>Endpoint publik berbahaya/debug terdeteksi di routes/web.php: /seed-questions</td></tr>
+        <tr><td>27</td><td>Keamanan &amp; Privasi</td><td><span class='badge BLOCKER'>BLOCKER</span></td><td>Endpoint publik berbahaya/debug terdeteksi di routes/web.php: /migrate-database</td></tr>
+        <tr><td>28</td><td>Keamanan &amp; Privasi</td><td><span class='badge BLOCKER'>BLOCKER</span></td><td>Endpoint publik berbahaya/debug terdeteksi di routes/web.php: /debug-engine</td></tr>
+        <tr><td>29</td><td>Keamanan &amp; Privasi</td><td><span class='badge BLOCKER'>BLOCKER</span></td><td>Endpoint publik berbahaya/debug terdeteksi di routes/web.php: /debug-assessment</td></tr>
+        <tr><td>30</td><td>Keamanan &amp; Privasi</td><td><span class='badge WARNING'>WARNING</span></td><td>Ditemukan 10 Closure route di routes/web.php (mematahkan php artisan route:cache).</td></tr>
+        <tr><td>31</td><td>Keamanan &amp; Privasi</td><td><span class='badge WARNING'>WARNING</span></td><td>Jebakan NAT Wi-Fi Sekolah: /assessment/run memakai throttle:10,1 berbasis IP murni (berisiko HTTP 429 saat &gt;10 siswa satu lab Wi-Fi submit bersamaan).</td></tr>
+        <tr><td>32</td><td>Keamanan &amp; Privasi</td><td><span class='badge BLOCKER'>BLOCKER</span></td><td>GeminiService.php menonaktifkan verifikasi TLS dengan -&gt;withoutVerifying()!</td></tr>
+        <tr><td>33</td><td>Keamanan &amp; Privasi</td><td><span class='badge WARNING'>WARNING</span></td><td>GeminiService.php memanggil env() langsung di app/Services (bernilai null jika config:cache aktif).</td></tr>
+        <tr><td>34</td><td>Keamanan &amp; Privasi</td><td><span class='badge OK'>OK</span></td><td>AI Privacy Firewall: GeminiService.php bebas referensi field PII langsung.</td></tr>
+        <tr><td>35</td><td>Keamanan &amp; Privasi</td><td><span class='badge BLOCKER'>BLOCKER</span></td><td>Potensi IDOR di AssessmentController: query where(&#x27;user_id&#x27;, auth()-&gt;id()) pada guest menghasilkan WHERE user_id IS NULL!</td></tr>
+        <tr><td>36</td><td>Keamanan &amp; Privasi</td><td><span class='badge WARNING'>WARNING</span></td><td>QuestionSeeder membaca file dari folder &#x27;dokumen/&#x27; yang diabaikan oleh .gitignore (akan gagal saat deploy).</td></tr>
+        <tr><td>37</td><td>Sintaks PHP</td><td><span class='badge OK'>OK</span></td><td>Seluruh 80 file PHP EduTalent lulus php -l (v8.4.24).</td></tr>
+        <tr><td>38</td><td>Logika SPK &amp; Layanan</td><td><span class='badge BLOCKER'>BLOCKER</span></td><td>Scale Mismatch di ExplanationService::interpretScore(): membandingkan skor 0-100 dengan ambang 0.8!</td></tr>
+        <tr><td>39</td><td>Logika SPK &amp; Layanan</td><td><span class='badge WARNING'>WARNING</span></td><td>Scale Mismatch di DecisionService::explainDecision(): membandingkan $prof[&#x27;score&#x27;] (0-100) dengan 0.8.</td></tr>
+        <tr><td>40</td><td>Logika SPK &amp; Layanan</td><td><span class='badge WARNING'>WARNING</span></td><td>Scale Mismatch di InsightService::analyzeTraits(): threshold &#x27;&gt;= 7&#x27; pada skala 0.0-1.0.</td></tr>
+        <tr><td>41</td><td>Logika SPK &amp; Layanan</td><td><span class='badge WARNING'>WARNING</span></td><td>Scale Mismatch di InsightService::analyzeTopProfession(): mengalikan skor persen dengan 100 lagi.</td></tr>
+        <tr><td>42</td><td>Logika SPK &amp; Layanan</td><td><span class='badge BLOCKER'>BLOCKER</span></td><td>Bug Logika di ScenarioService: array_reverse(..., true) mempertahankan indeks 0..5 sehingga shift_interest identik dengan baseline!</td></tr>
+        <tr><td>43</td><td>Logika SPK &amp; Layanan</td><td><span class='badge WARNING'>WARNING</span></td><td>Key Mismatch di AdminDashboardController: menjumlahkan input_riasec (key 0..5) ke array ber-key &#x27;R&#x27;..&#x27;C&#x27; (hasil selalu 0).</td></tr>
+        <tr><td>44</td><td>Logika SPK &amp; Layanan</td><td><span class='badge WARNING'>WARNING</span></td><td>Key Mismatch di CareerPathService::simulateGrowth(): mencari key &#x27;O&#x27;..&#x27;N&#x27; pada input_trait ber-key numerik 0..4.</td></tr>
+        <tr><td>45</td><td>Kebersihan Repo</td><td><span class='badge OK'>OK</span></td><td>LOCKED_GLOBAL.md tersedia.</td></tr>
+        <tr><td>46</td><td>Kebersihan Repo</td><td><span class='badge WARNING'>WARNING</span></td><td>[EduTalent] File scratch/skrip sementara masih di root aplikasi: script.py</td></tr>
+        <tr><td>47</td><td>Kebersihan Repo</td><td><span class='badge WARNING'>WARNING</span></td><td>[ShiroAsesmen] File scratch/skrip sementara masih di root aplikasi: scratch_audit.php</td></tr>
+        <tr><td>48</td><td>Kebersihan Repo</td><td><span class='badge WARNING'>WARNING</span></td><td>[ShiroAsesmen] File scratch/skrip sementara masih di root aplikasi: scratch_merge.php</td></tr>
+        <tr><td>49</td><td>Kebersihan Repo</td><td><span class='badge WARNING'>WARNING</span></td><td>[ShiroAsesmen] File scratch/skrip sementara masih di root aplikasi: test_gemini.php</td></tr>
+        <tr><td>50</td><td>Kebersihan Repo</td><td><span class='badge OK'>OK</span></td><td>Folder ai_asesmen/temp/ bersih.</td></tr>
+      </tbody>
+    </table>
+
+    <div class="ttd-formal">
+      <div>Mengetahui,<div class="ttd-box">Penanggung Jawab Proyek / Pengembang</div></div>
+      <div>Verifikator Independen,<div class="ttd-box">Auditor Mutu &amp; Psikometri</div></div>
+    </div>
+  </div>
+
+  <script>
+    function setMode(mode) {
+      document.body.className = 'mode-' + mode;
+      ['diskusi', 'formal', 'ringkas'].forEach(function (m) {
+        var el = document.getElementById('btn-' + m);
+        if (el) el.classList.toggle('active', m === mode);
+      });
+    }
+  </script>
+</body>
+</html>

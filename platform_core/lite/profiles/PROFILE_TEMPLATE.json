@@ -1,0 +1,71 @@
+{
+  "profile_id": "template_sekolah_baru",
+  "output_filename": "edutalent_lite_sekolah_baru.html",
+  "app_title": "EduTalent Asesmen Mandiri",
+  "subtitle": "Pemetaan Minat, Karakter & Rekomendasi Jalur Pendidikan",
+  "audience_preset": "sekolah_smp_smk",
+  "audience_wording": "smp",
+  "target_pathway_type": "smp_to_smasmk",
+  "enabled_modes": ["cepat", "standar", "lengkap", "explorer"],
+  "show_research_json_export": false,
+  "export_options": {
+    "enable_pdf_qr_card": true,
+    "enable_excel_csv": true,
+    "enable_class_offline_recap": true,
+    "enable_gsheet_auto_sync": true,
+    "show_research_json_export": false
+  },
+  "target_stage_label": "Siswa SMP/MTs Kelas IX & Pendaftar SMA/MA/SMK",
+  "branding": {
+    "campus": {
+      "enabled": true,
+      "role_label": "Institusi Pengembang & Mitra Akademik",
+      "name": "Universitas Teknokrat Indonesia",
+      "short_name": "UTI",
+      "tagline": "Kampus Sang Juara",
+      "logo_path": "assets/logo_uti.png"
+    },
+    "school": {
+      "enabled": true,
+      "role_label": "Sekolah Tujuan",
+      "name": "NAMA SEKOLAH TUJUAN",
+      "short_name": "NAMA SEKOLAH",
+      "tagline": "Pemetaan Minat Bakat Peserta Didik Baru",
+      "logo_path": "assets/logo_sekolah_anda.png"
+    },
+    "developer": {
+      "name": "Rakhmat Dedi Gunawan & Team",
+      "city": "Bandar Lampung",
+      "tagline": "Pengembang Platform SPK Asesmen Karakter, Minat & Talenta",
+      "year": "2026"
+    }
+  },
+  "school_majors": [
+    "tjkt_tkj",
+    "pplg_rpl",
+    "akl"
+  ],
+  "campus_partner_prodi": [
+    "Informatika",
+    "Sistem Informasi",
+    "Manajemen",
+    "Akuntansi"
+  ],
+  "spk_weights": {
+    "riasec": 0.42,
+    "trait": 0.28,
+    "work_values": 0.15,
+    "environment": 0.15
+  },
+  "theme": {
+    "primary": "#1e3a8a",
+    "secondary": "#2563eb",
+    "accent": "#d97706",
+    "bg_from": "#f0f9ff",
+    "bg_to": "#e0f2fe"
+  },
+  "integrations": {
+    "gsheet_url": null,
+    "owner_telemetry_url": null
+  }
+}

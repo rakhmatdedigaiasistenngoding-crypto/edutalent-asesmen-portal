@@ -1,0 +1,82 @@
+{
+  "profile_id": "kemitraan_uti_smk_budikarya",
+  "output_filename": "edutalent_lite_smk_budikarya.html",
+  "app_title": "EduTalent Asesmen Mandiri",
+  "subtitle": "Pemetaan Minat, Karakter & Rekomendasi Konsentrasi Keahlian Siswa Baru",
+  "audience_preset": "sekolah_smp_smk",
+  "audience_wording": "smp",
+  "target_pathway_type": "smp_to_smasmk",
+  "enabled_modes": ["cepat", "standar", "lengkap", "explorer"],
+  "show_research_json_export": false,
+  "export_options": {
+    "enable_pdf_qr_card": true,
+    "enable_excel_csv": true,
+    "enable_class_offline_recap": true,
+    "enable_gsheet_auto_sync": true,
+    "show_research_json_export": false
+  },
+  "target_stage_label": "Calon Murid & Siswa SMP/MTs Kelas IX -> SMK Budi Karya Natar",
+  "branding": {
+    "campus": {
+      "enabled": true,
+      "role_label": "Institusi Pengembang & Mitra Akademik",
+      "name": "Universitas Teknokrat Indonesia",
+      "short_name": "UTI",
+      "tagline": "Kampus Sang Juara",
+      "logo_path": "assets/logo_uti.png"
+    },
+    "school": {
+      "enabled": true,
+      "role_label": "Sekolah Mitra",
+      "name": "SMK Budi Karya Natar",
+      "short_name": "SMK Budi Karya Natar",
+      "tagline": "Pemetaan Minat & Konsentrasi Keahlian",
+      "logo_path": "assets/logo_smk_budikarya.jpg"
+    },
+    "developer": {
+      "name": "Rakhmat Dedi Gunawan & Team",
+      "city": "Bandar Lampung",
+      "tagline": "Pengembang Platform SPK Asesmen Karakter, Minat & Talenta",
+      "year": "2026"
+    }
+  },
+  "school_majors": [
+    "tjkt_tkj",
+    "tm_pemesinan",
+    "to_tkr",
+    "to_tsm"
+  ],
+  "campus_partner_prodi": [
+    "S1 Informatika",
+    "S1 Sistem Informasi",
+    "S1 Teknologi Informasi",
+    "S1 Teknik Elektro",
+    "S1 Teknik Komputer",
+    "S1 Teknik Sipil",
+    "S1 Manajemen",
+    "S1 Akuntansi",
+    "S1 Sastra Inggris",
+    "S1 Pendidikan Bahasa Inggris",
+    "S1 Pendidikan Matematika",
+    "S1 Pendidikan Olahraga",
+    "S2 Ilmu Komputer",
+    "S2 Bahasa Inggris"
+  ],
+  "spk_weights": {
+    "riasec": 0.42,
+    "trait": 0.28,
+    "work_values": 0.15,
+    "environment": 0.15
+  },
+  "theme": {
+    "primary": "#1d4ed8",
+    "secondary": "#2563eb",
+    "accent": "#ca8a04",
+    "bg_from": "#eaf6ff",
+    "bg_to": "#d6efff"
+  },
+  "integrations": {
+    "gsheet_url": null,
+    "owner_telemetry_url": "https://script.google.com/macros/s/AKfycbyU1D2z8nW2wtlKiBaRupESpFr_ledOdiNGsGUrdfMRpmhmMUJJQHXpU-t03ajZOf-D/exec"
+  }
+}

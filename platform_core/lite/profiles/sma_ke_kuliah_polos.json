@@ -1,0 +1,62 @@
+{
+  "profile_id": "sma_ke_kuliah_polos",
+  "output_filename": "edutalent_lite_kuliah.html",
+  "app_title": "EduTalent Asesmen Pemilihan Jurusan Kuliah",
+  "subtitle": "SPK Pemetaan Minat, Karakter, Prodi PTN/Vokasi/Kedinasan & Mapel Pendukung SNBP",
+  "audience_preset": "umum_smp_smasmk",
+  "audience_wording": "sma",
+  "target_pathway_type": "sma_to_kuliah",
+  "enabled_modes": ["cepat", "standar", "lengkap", "explorer"],
+  "show_research_json_export": false,
+  "export_options": {
+    "enable_pdf_qr_card": true,
+    "enable_excel_csv": true,
+    "enable_class_offline_recap": true,
+    "enable_gsheet_auto_sync": true,
+    "show_research_json_export": false
+  },
+  "target_stage_label": "Siswa SMA / MA / SMK -> Pemilihan Program Studi Kuliah",
+  "branding": {
+    "campus": {
+      "enabled": false,
+      "role_label": "",
+      "name": "",
+      "short_name": "",
+      "tagline": "",
+      "logo_path": ""
+    },
+    "school": {
+      "enabled": false,
+      "role_label": "",
+      "name": "",
+      "short_name": "",
+      "tagline": "",
+      "logo_path": ""
+    },
+    "developer": {
+      "name": "Rakhmat Dedi Gunawan & Team",
+      "city": "Bandar Lampung",
+      "tagline": "Pengembang Platform SPK Asesmen Karakter, Minat & Talenta",
+      "year": "2026"
+    }
+  },
+  "school_majors": [],
+  "campus_partner_prodi": [],
+  "spk_weights": {
+    "riasec": 0.42,
+    "trait": 0.28,
+    "work_values": 0.15,
+    "environment": 0.15
+  },
+  "theme": {
+    "primary": "#0f766e",
+    "secondary": "#0d9488",
+    "accent": "#d97706",
+    "bg_from": "#f0fdfa",
+    "bg_to": "#ccfbf1"
+  },
+  "integrations": {
+    "gsheet_url": null,
+    "owner_telemetry_url": "https://script.google.com/macros/s/AKfycbyU1D2z8nW2wtlKiBaRupESpFr_ledOdiNGsGUrdfMRpmhmMUJJQHXpU-t03ajZOf-D/exec"
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "version": "12.0.0",
+  "scale": {
+    "likert_min": 1,
+    "likert_max": 5,
+    "normalized_min": 0.0,
+    "normalized_max": 1.0,
+    "labels": {
+      "1": "Sangat Tidak Sesuai",
+      "2": "Tidak Sesuai",
+      "3": "Netral / Ragu-ragu",
+      "4": "Sesuai",
+      "5": "Sangat Sesuai"
+    }
+  },
+  "groups": [
+    {
+      "key": "riasec",
+      "label": "Minat Vokasional (Holland RIASEC)",
+      "default_weight": 0.42,
+      "metric": "hybrid_prox_centered",
+      "dimensions": [
+        {
+          "key": "realistic",
+          "index": 0,
+          "code": "R",
+          "label": "Realistic (Praktis & Teknis)",
+          "student_label": "Praktis, Alat & Lapangan",
+          "pole_0": "Minim aktivitas fisik/alat teknis",
+          "pole_1": "Tinggi minat praktik alat, mesin, perangkat keras & lapangan",
+          "summary": "Menyukai kegiatan nyata menggunakan tangan, alat, mesin, perangkat keras, atau aktivitas lapangan yang hasilnya terlihat langsung.",
+          "strengths": ["Terampil praktik & operasional", "Logis terhadap benda/sistem fisik", "Tahan kerja teknis terstruktur"],
+          "tips": ["Ikuti praktik bengkel/lab atau proyek merakit perangkat", "Dokumentasikan langkah teknis untuk mengasah komunikasi"]
+        },
+        {
+          "key": "investigative",
+          "index": 1,
+          "code": "I",
+          "label": "Investigative (Analitis & Riset)",
+          "student_label": "Analitis, Sains & Riset",
+          "pole_0": "Minim eksplorasi riset/teori abstrak",
+          "pole_1": "Tinggi minat menganalisis data, meneliti & memecahkan masalah",
+          "summary": "Gemar mengamati, meneliti, menganalisis data, memahami cara kerja sesuatu secara mendalam, dan memecahkan teka-teki logika.",
+          "strengths": ["Berpikir kritis & analitis", "Rasa ingin tahu intelektual tinggi", "Tekun mencari akar masalah"],
+          "tips": ["Latih proyek eksperimen, logika kode/data, atau karya ilmiah remaja", "Biasakan menyampaikan ide analitis dengan bahasa sederhana"]
+        },
+        {
+          "key": "artistic",
+          "index": 2,
+          "code": "A",
+          "label": "Artistic (Kreatif & Ekspresif)",
+          "student_label": "Kreatif, Desain & Ekspresif",
+          "pole_0": "Cenderung konvensional/baku",
+          "pole_1": "Tinggi minat desain, seni, konten kreatif & gagasan orisinal",
+          "summary": "Menikmati kebebasan berekspresi lewat visual, desain, tulisan, musik, media digital, atau ide-ide baru yang tidak kaku.",
+          "strengths": ["Kreativitas & kepekaan estetika", "Berpikir divergen/orisinal", "Ekspresif dalam bercerita"],
+          "tips": ["Bangun portofolio karya digital/visual sejak SMP/SMA", "Padukan kreativitas dengan ketepatan tenggat waktu"]
+        },
+        {
+          "key": "social",
+          "index": 3,
+          "code": "S",
+          "label": "Social (Peduli & Membimbing)",
+          "student_label": "Sosial, Edukasi & Layanan Manusia",
+          "pole_0": "Lebih nyaman berfokus pada objek/data",
+          "pole_1": "Tinggi minat mengajar, mendampingi, melayani & berempati",
+          "summary": "Bersemangat saat membantu orang lain belajar, pulih, berkembang, atau bekerja sama membangun komunitas yang suportif.",
+          "strengths": ["Empati & komunikasi interpersonal", "Sabar membimbing/melayani", "Kooperatif dalam tim"],
+          "tips": ["Aktif di OSIS, PMR, tutor sebaya, atau kegiatan sosial", "Latih batas diri sehat agar tidak mudah kelelahan emosional"]
+        },
+        {
+          "key": "enterprising",
+          "index": 4,
+          "code": "E",
+          "label": "Enterprising (Kepemimpinan & Usaha)",
+          "student_label": "Kepemimpinan, Bisnis & Persuasi",
+          "pole_0": "Menghindari peran persuasif/komersial",
+          "pole_1": "Tinggi minat memimpin, bernegosiasi, berwirausaha & mengelola proyek",
+          "summary": "Tertarik mengambil inisiatif, menggerakkan tim, meyakinkan orang lain, melihat peluang usaha, dan mengejar target strategis.",
+          "strengths": ["Berani mengambil inisiatif", "Komunikatif & persuasif", "Berorientasi peluang & hasil"],
+          "tips": ["Coba kelola proyek kecil, bazar sekolah, atau kepanitiaan", "Lengkapi semangat bisnis dengan literasi data & ketelitian"]
+        },
+        {
+          "key": "conventional",
+          "index": 5,
+          "code": "C",
+          "label": "Conventional (Teratur & Sistematis)",
+          "student_label": "Teratur, Data, Keuangan & SOP",
+          "pole_0": "Kurang menyukai keteraturan administratif",
+          "pole_1": "Tinggi minat ketelitian data, pembukuan, pengarsipan & prosedur rapi",
+          "summary": "Nyaman bekerja dengan sistem yang jelas, angka yang akurat, pengelolaan data/dokumen rapi, dan alur kerja yang tertib.",
+          "strengths": ["Teliti & akurat pada detail", "Disiplin mengikuti sistem/SOP", "Andal mengelola data dan administrasi"],
+          "tips": ["Kuasai spreadsheet, manajemen dokumen digital, atau dasar akuntansi", "Tetap terbuka saat sistem perlu berinovasi"]
+        }
+      ]
+    },
+    {
+      "key": "trait",
+      "label": "Karakter Kepribadian (Big Five)",
+      "default_weight": 0.28,
+      "metric": "hybrid_prox_centered",
+      "dimensions": [
+        {
+          "key": "openness",
+          "index": 0,
+          "label": "Openness to Experience",
+          "student_label": "Keterbukaan & Rasa Ingin Tahu",
+          "pole_0": "Praktis, terbiasa pola mapan & konkret",
+          "pole_1": "Imajinatif, suka ide baru & eksploratif"
+        },
+        {
+          "key": "conscientiousness",
+          "index": 1,
+          "label": "Conscientiousness",
+          "student_label": "Ketekunan & Tanggung Jawab",
+          "pole_0": "Spontan & fleksibel terhadap rencana",
+          "pole_1": "Terencana, tekun, rapi & disiplin"
+        },
+        {
+          "key": "extraversion",
+          "index": 2,
+          "label": "Extraversion",
+          "student_label": "Energi Sosial & Antusiasme",
+          "pole_0": "Tenang, reflektif & nyaman dalam lingkup kecil",
+          "pole_1": "Ekspresif, aktif berinteraksi & energik di keramaian"
+        },
+        {
+          "key": "agreeableness",
+          "index": 3,
+          "label": "Agreeableness",
+          "student_label": "Kooperatif & Empati",
+          "pole_0": "Kritis, lugas & objektif",
+          "pole_1": "Hangat, suportif & menjaga harmoni"
+        },
+        {
+          "key": "emotional_stability",
+          "index": 4,
+          "label": "Emotional Stability",
+          "student_label": "Ketenangan & Ketangguhan Emosi",
+          "pole_0": "Peka terhadap stres & perubahan situasi",
+          "pole_1": "Tenang, tangguh & stabil di bawah tekanan"
+        }
+      ]
+    },
+    {
+      "key": "work_values",
+      "label": "Nilai Kerja & Motivasi (TWA)",
+      "default_weight": 0.15,
+      "metric": "formal_saw",
+      "dimensions": [
+        {
+          "key": "stabilitas",
+          "index": 0,
+          "label": "Stabilitas & Kepastian",
+          "student_label": "Kepastian & Keamanan Masa Depan",
+          "pole_0": "Siap menghadapi ketidakpastian/risiko tinggi",
+          "pole_1": "Mengutamakan rasa aman, kejelasan aturan & kestabilan"
+        },
+        {
+          "key": "pencapaian",
+          "index": 1,
+          "label": "Pencapaian & Prestasi",
+          "student_label": "Prestasi & Pengembangan Diri",
+          "pole_0": "Mengutamakan ketenangan tanpa tuntutan target tinggi",
+          "pole_1": "Termotivasi oleh target jelas, pengakuan & pertumbuhan"
+        },
+        {
+          "key": "kontribusi_sosial",
+          "index": 2,
+          "label": "Kontribusi Sosial",
+          "student_label": "Kebermanfaatan bagi Masyarakat",
+          "pole_0": "Fokus pada pencapaian tugas individu",
+          "pole_1": "Mengutamakan dampak positif bagi orang lain/masyarakat"
+        },
+        {
+          "key": "otonomi",
+          "index": 3,
+          "label": "Otonomi & Kemandirian",
+          "student_label": "Kemandirian Menentukan Cara Belajar/Kerja",
+          "pole_0": "Lebih nyaman dengan arahan/panduan rinci",
+          "pole_1": "Menghargai ruang inisiatif & kemandirian keputusan"
+        },
+        {
+          "key": "kreativitas",
+          "index": 4,
+          "label": "Kreativitas & Inovasi",
+          "student_label": "Ruang Gagasan Baru & Variasi",
+          "pole_0": "Nyaman dengan rutinitas yang konsisten",
+          "pole_1": "Menikmati variasi, eksperimen & pembaruan ide"
+        },
+        {
+          "key": "keseimbangan_hidup",
+          "index": 5,
+          "label": "Keseimbangan Hidup",
+          "student_label": "Keseimbangan Belajar, Kerja & Pribadi",
+          "pole_0": "Bersedia mengorbankan waktu pribadi demi target intensif",
+          "pole_1": "Menjaga waktu istirahat, kesehatan & kehidupan pribadi"
+        }
+      ]
+    },
+    {
+      "key": "environment",
+      "label": "Preferensi Lingkungan Kerja/Belajar",
+      "default_weight": 0.15,
+      "metric": "symmetric_prox",
+      "dimensions": [
+        {
+          "key": "env_teknis",
+          "index": 0,
+          "label": "Fokus Komunikasi vs Teknis",
+          "student_label": "Komunikasi Manusia <-> Alat/Sistem Teknis",
+          "pole_0": "Komunikasi, persuasi & layanan manusia",
+          "pole_1": "Teknis, perangkat keras, kode & sistem kerja"
+        },
+        {
+          "key": "env_kolaboratif",
+          "index": 1,
+          "label": "Mandiri vs Kolaboratif",
+          "student_label": "Kerja Mandiri <-> Kolaborasi Tim",
+          "pole_0": "Fokus individu/mandiri dengan gangguan minimal",
+          "pole_1": "Kolaborasi tim aktif & koordinasi lintas peran"
+        },
+        {
+          "key": "env_terstruktur",
+          "index": 2,
+          "label": "Dinamis vs Terstruktur",
+          "student_label": "Ritme Dinamis <-> Jadwal & SOP Terstruktur",
+          "pole_0": "Dinamis, fleksibel & cepat berubah",
+          "pole_1": "Terstruktur, SOP jelas & ritme terencana"
+        },
+        {
+          "key": "env_tekanan",
+          "index": 3,
+          "label": "Tenang vs Target Ketat",
+          "student_label": "Suasana Tenang <-> Target/Tenggat Ketat",
+          "pole_0": "Suasana tenang dengan tekanan rendah",
+          "pole_1": "Situasi kompetitif, target cepat & tantangan tinggi"
+        },
+        {
+          "key": "env_formal",
+          "index": 4,
+          "label": "Santai vs Formal",
+          "student_label": "Suasana Santai <-> Lingkungan Formal/Protokoler",
+          "pole_0": "Egaliter, kasual & ekspresif",
+          "pole_1": "Formal, protokoler & tata tertib resmi"
+        },
+        {
+          "key": "env_outdoor",
+          "index": 5,
+          "label": "Indoor vs Outdoor",
+          "student_label": "Dalam Ruangan (Indoor) <-> Lapangan (Outdoor)",
+          "pole_0": "Dalam ruangan / laboratorium / kantor",
+          "pole_1": "Lapangan / mobilitas tinggi / alam terbuka"
+        }
+      ]
+    }
+  ],
+  "academic_group": {
+    "key": "academic_pref",
+    "label": "Orientasi Belajar & Minat Rumpun Keilmuan (Modul Pelajar)",
+    "pathway_weight": 0.22,
+    "metric": "symmetric_prox",
+    "dimensions": [
+      {
+        "key": "acad_vokasi_praktik",
+        "index": 0,
+        "label": "Teoretis vs Vokasi Praktik",
+        "student_label": "Kajian Teori Mendalam <-> Praktik Langsung / Proyek",
+        "pole_0": "Lebih nyaman mendalami teori, konsep, dan analisis akademik panjang",
+        "pole_1": "Lebih nyaman belajar lewat praktik bengkel, lab, dan karya siap pakai"
+      },
+      {
+        "key": "acad_stem_komputasi",
+        "index": 1,
+        "label": "Minat Matematika, Rekayasa & Komputasi",
+        "student_label": "Matematika, Fisika, Logika & Informatika",
+        "pole_0": "Rendah ketertarikan hitung/rekayasa",
+        "pole_1": "Tinggi minat matematika, fisika, teknik & teknologi informasi"
+      },
+      {
+        "key": "acad_sains_hayati",
+        "index": 2,
+        "label": "Minat Hayati, Kesehatan & Alam",
+        "student_label": "Biologi, Kimia, Kesehatan & Agribisnis",
+        "pole_0": "Rendah ketertarikan ilmu hayati/kimia",
+        "pole_1": "Tinggi minat kesehatan, biologi, kimia, pertanian & kelautan"
+      },
+      {
+        "key": "acad_ekonomi_bisnis",
+        "index": 3,
+        "label": "Minat Ekonomi, Akuntansi & Bisnis",
+        "student_label": "Ekonomi, Keuangan, Manajemen & Usaha",
+        "pole_0": "Rendah ketertarikan keuangan/bisnis",
+        "pole_1": "Tinggi minat ekonomi, pembukuan, manajemen & kewirausahaan"
+      },
+      {
+        "key": "acad_sosial_hukum",
+        "index": 4,
+        "label": "Minat Sosial, Hukum & Pendidikan",
+        "student_label": "Sosiologi, Hukum, Edukasi & Layanan Publik",
+        "pole_0": "Rendah ketertarikan ilmu sosial/hukum",
+        "pole_1": "Tinggi minat kemasyarakatan, pendidikan, hukum & pemerintahan"
+      },
+      {
+        "key": "acad_seni_bahasa",
+        "index": 5,
+        "label": "Minat Seni, Desain, Bahasa & Media",
+        "student_label": "Seni Visual, Bahasa, Komunikasi & Pariwisata",
+        "pole_0": "Rendah ketertarikan seni/bahasa",
+        "pole_1": "Tinggi minat desain, komunikasi, media, bahasa & pariwisata"
+      }
+    ]
+  }
+}

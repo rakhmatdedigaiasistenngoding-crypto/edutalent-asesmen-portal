@@ -1,0 +1,119 @@
+{
+  "built_at": "2026-12-07T13:33:17.121677+00:00",
+  "engine_version": "v11.1.0",
+  "ssot_version": "v12.0.0",
+  "builds": [
+    {
+      "type": "lite_app",
+      "profile_id": "kemitraan_uti_smk_budikarya",
+      "profile_file": "kemitraan_uti_smk_budikarya.json",
+      "output_file": "edutalent_lite_smk_budikarya.html",
+      "target_pathway_type": "smp_to_smasmk",
+      "bytes": 736722,
+      "sha256": "b5bb63d0b2fd092f4ac63bdeaa0aa57c57e6c83b2f82d63438de3981232a9ae9",
+      "campus_branding": true,
+      "school_branding": true,
+      "gsheet_enabled": false
+    },
+    {
+      "type": "lite_app",
+      "profile_id": "semua_jenjang_polos",
+      "profile_file": "semua_jenjang_polos.json",
+      "output_file": "edutalent_lite_semua_jenjang.html",
+      "target_pathway_type": "semua_jenjang",
+      "bytes": 698228,
+      "sha256": "ab7f25ba922615b218b87150c73d8b92e8fce2c69a390301c1bb3cba2dfc713e",
+      "campus_branding": false,
+      "school_branding": false,
+      "gsheet_enabled": false
+    },
+    {
+      "type": "lite_app",
+      "profile_id": "sma_ke_kuliah_polos",
+      "profile_file": "sma_ke_kuliah_polos.json",
+      "output_file": "edutalent_lite_kuliah.html",
+      "target_pathway_type": "sma_to_kuliah",
+      "bytes": 698259,
+      "sha256": "13fa89358b2bc3ea58fdf78863be4bf6801d2680d3b839db20cab8167015502a",
+      "campus_branding": false,
+      "school_branding": false,
+      "gsheet_enabled": false
+    },
+    {
+      "type": "lite_app",
+      "profile_id": "smp_smasmk_polos",
+      "profile_file": "smp_smasmk_polos.json",
+      "output_file": "edutalent_lite_smp.html",
+      "target_pathway_type": "smp_to_smasmk",
+      "bytes": 698259,
+      "sha256": "d703a506a1d725820a3c7e96fa6c5365e653164b8e60928299597e4b1edadfd4",
+      "campus_branding": false,
+      "school_branding": false,
+      "gsheet_enabled": false
+    },
+    {
+      "type": "lite_app",
+      "profile_id": "teknokrat_kuliah",
+      "profile_file": "teknokrat_kuliah.json",
+      "output_file": "edutalent_lite_teknokrat.html",
+      "target_pathway_type": "sma_to_kuliah",
+      "bytes": 896369,
+      "sha256": "f869d7f000e4ed4bcd1e6179b011cc3e26f1eda5a0e0392d6b20ea578cc5fa02",
+      "campus_branding": true,
+      "school_branding": false,
+      "gsheet_enabled": false
+    },
+    {
+      "type": "lite_app",
+      "profile_id": "umum_karir_polos",
+      "profile_file": "umum_karir_polos.json",
+      "output_file": "edutalent_lite_umum_karir.html",
+      "target_pathway_type": "umum_karir",
+      "bytes": 698286,
+      "sha256": "db5c36f90febe6a1a61022a3303504dfffea97b48c6a174f5c64d93468d3d830",
+      "campus_branding": false,
+      "school_branding": false,
+      "gsheet_enabled": false
+    },
+    {
+      "type": "studio_generator",
+      "profile_id": "lite_studio_generator",
+      "profile_file": "studio_template.html",
+      "output_file": "edutalent_lite_studio.html",
+      "bytes": 889357,
+      "sha256": "9d26f5da0ebe5dedaf89f8e196ea4444c8c59cf70086f5006769a8a03231952f",
+      "campus_branding": true,
+      "school_branding": true
+    },
+    {
+      "type": "school_dashboard",
+      "profile_id": "school_dashboard",
+      "profile_file": "school_dashboard_template.html",
+      "output_file": "school_dashboard.html",
+      "bytes": 45633,
+      "sha256": "19836acaf9332b69c537d50ec802d23fccc19aaa9285f321b1f85e97ee18642c",
+      "campus_branding": true,
+      "school_branding": true
+    },
+    {
+      "type": "owner_dashboard",
+      "profile_id": "owner_dashboard",
+      "profile_file": "owner_dashboard_template.html",
+      "output_file": "owner_dashboard.html",
+      "bytes": 40514,
+      "sha256": "24bd638ee539daaba42fdc8a8f5717cd6159118334b3ad34501d5363477ef072",
+      "campus_branding": true,
+      "school_branding": true
+    },
+    {
+      "type": "portal_index",
+      "profile_id": "portal_index",
+      "profile_file": "portal_index_template.html",
+      "output_file": "index.html",
+      "bytes": 20457,
+      "sha256": "cd37be57901bd5a7805386353d95cc2dfa1b6640733a75e64a36d08fce0285b2",
+      "campus_branding": true,
+      "school_branding": true
+    }
+  ]
+}

@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel Owner &amp; Audit Eviden &mdash; EduTalent Asesmen Mandiri</title>
+  <style>
+    :root {
+      --primary: #1e3a8a;
+      --secondary: #0284c7;
+      --accent: #d97706;
+      --bg: #f1f5f9;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #cbd5e1;
+      --ok: #065f46;
+      --ok-bg: #ecfdf5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .wrap {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 18px 16px 40px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .topbar {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+      color: #fff;
+      border-radius: 18px;
+      padding: 16px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+    }
+    .topbar h1 { margin: 0; font-size: 19px; font-weight: 800; }
+    .topbar p { margin: 2px 0 0; font-size: 12.5px; color: #cbd5e1; }
+    .dev-pill {
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.25);
+      border-radius: 12px;
+      padding: 8px 12px;
+      font-size: 11.5px;
+      text-align: right;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+      box-shadow: 0 8px 24px -10px rgba(15, 23, 42, 0.1);
+    }
+    .sec-title {
+      font-size: 13px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--primary);
+      margin: 0 0 10px;
+    }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
+    .kpi-box {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--secondary);
+      border-radius: 14px;
+      padding: 12px 14px;
+    }
+    .kpi-val { font-size: 22px; font-weight: 900; color: var(--primary); line-height: 1.2; }
+    .kpi-lbl { font-size: 11.5px; color: var(--muted); font-weight: 600; margin-top: 2px; }
+    .fl { display: block; font-size: 12px; font-weight: 700; margin-bottom: 4px; color: var(--text); }
+    .fc {
+      width: 100%;
+      padding: 9px 11px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 13px;
+      background: #fff;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 9px 14px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 700;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .btn:hover { background: #f8fafc; }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .btn-primary:hover { background: var(--secondary); border-color: var(--secondary); }
+    .btn-accent { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .btn-danger { color: #b91c1c; border-color: #fecaca; background: #fef2f2; }
+    .btn-sm { padding: 7px 11px; font-size: 12px; }
+    .tab-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .tab-btn {
+      padding: 8px 13px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #f8fafc;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .tab-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .tbl-wrap {
+      overflow-x: auto;
+      max-height: 520px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 12px; }
+    thead th {
+      position: sticky;
+      top: 0;
+      background: #1e3a8a;
+      color: #fff;
+      text-align: left;
+      padding: 8px 10px;
+      white-space: nowrap;
+      font-weight: 700;
+      z-index: 2;
+    }
+    tbody td {
+      padding: 7px 10px;
+      border-bottom: 1px solid #e2e8f0;
+      max-width: 320px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    tbody tr:nth-child(even) { background: #f8fafc; }
+    .status-pill {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 10px;
+      font-size: 12px;
+      font-weight: 700;
+      background: #eff6ff;
+      color: #1e3a8a;
+      border: 1px solid #bfdbfe;
+    }
+    .status-pill.ok { background: var(--ok-bg); color: var(--ok); border-color: #a7f3d0; }
+    .status-pill.err { background: #fef2f2; color: #991b1b; border-color: #fecaca; }
+    .hidden { display: none !important; }
+    footer {
+      margin-top: auto;
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <div>
+        <h1>Panel Owner &amp; Audit Eviden Kinerja SPK EduTalent</h1>
+        <p>Akses khusus pemilik untuk melihat, memfilter, &amp; mengunduh kumpulan penilaian user (UX/Face Validity) serta eviden jawaban &amp; vektor 29 dimensi.</p>
+      </div>
+      <div class="dev-pill">
+        <div><strong>Rakhmat Dedi Gunawan &amp; Team</strong></div>
+        <div>Bandar Lampung &bull; Owner Security Gate</div>
+      </div>
+    </header>
+
+    <section class="card">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
+        <div class="sec-title" style="margin:0;">1. Autentikasi Owner &amp; Koneksi Google Sheets Master (Zero Hardcoded Secret)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <a class="btn btn-sm" href="./index.html">&larr; Kembali ke Portal</a>
+          <a class="btn btn-sm" id="btn-open-private-sheet" target="_blank" rel="noopener noreferrer">Buka Google Sheets Pribadi</a>
+          <button type="button" class="btn btn-sm" id="btn-show-owner-gs">Lihat &amp; Salin Skrip Owner (Code.gs)</button>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div>
+          <label class="fl" for="inp-owner-url">URL Web App Master Owner (<code>/exec</code>)</label>
+          <input class="fc" id="inp-owner-url" type="url" placeholder="https://script.google.com/macros/s/.../exec">
+        </div>
+        <div>
+          <label class="fl" for="inp-owner-key">Kunci Akses Owner (<code>OWNER_ADMIN_KEY</code> di Script Properties Google)</label>
+          <input class="fc" id="inp-owner-key" type="password" autocomplete="off" placeholder="Masukkan kunci rahasia Owner Anda...">
+        </div>
+      </div>
+
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-top:12px;">
+        <label style="font-size:12px; display:flex; align-items:center; gap:6px; cursor:pointer;">
+          <input type="checkbox" id="chk-remember-dev">
+          <span>Ingat URL &amp; kunci hanya di browser perangkat ini (<code>localStorage</code>)</span>
+        </label>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button type="button" class="btn btn-sm" id="btn-load-offline-json">Muat File Eviden Offline (.json)</button>
+          <input type="file" id="inp-offline-json" accept="application/json" class="hidden">
+          <button type="button" class="btn btn-danger btn-sm hidden" id="btn-lock-logout">Kunci &amp; Keluar</button>
+          <button type="button" class="btn btn-primary btn-sm" id="btn-fetch-owner">Muat Data Eviden &amp; Penilaian dari Google Sheets</button>
+        </div>
+      </div>
+      <div id="conn-status" class="status-pill" style="margin-top:12px;">Siap terhubung. Masukkan URL Web App Owner dan OWNER_ADMIN_KEY Anda (tidak ada kredensial tersimpan di repositori publik).</div>
+    </section>
+
+    <section class="card hidden" id="dashboard-panel">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:14px;">
+        <div class="sec-title" style="margin:0;">2. Ringkasan KPI Empiris &amp; Unduhan Excel Owner</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button type="button" class="btn btn-accent btn-sm" id="btn-dl-xls-4sheet">Unduh Excel Lengkap 4-Sheet (.xls)</button>
+          <button type="button" class="btn btn-primary btn-sm" id="btn-dl-tab-csv">Unduh Tab Aktif (.csv)</button>
+          <button type="button" class="btn btn-sm" id="btn-dl-research-json">Unduh Paket Eviden Riset (.json)</button>
+        </div>
+      </div>
+
+      <div class="kpi-grid" id="kpi-grid" style="margin-bottom:16px;"></div>
+
+      <div class="grid-3" style="margin-bottom:14px;">
+        <div>
+          <label class="fl" for="flt-jalur">Filter Jalur Asesmen</label>
+          <select class="fc" id="flt-jalur">
+            <option value="ALL">Semua Jalur</option>
+            <option value="smp_to_smasmk">SMP &rarr; SMA/SMK</option>
+            <option value="sma_to_kuliah">SMA/SMK &rarr; Kuliah</option>
+            <option value="semua_jenjang">Semua Jenjang</option>
+            <option value="umum_karir">Umum / Pekerja / ASN</option>
+          </select>
+        </div>
+        <div>
+          <label class="fl" for="flt-valid">Filter Status Validitas</label>
+          <select class="fc" id="flt-valid">
+            <option value="ALL">Semua Status</option>
+            <option value="VALID">VALID</option>
+            <option value="PERINGATAN">PERINGATAN</option>
+            <option value="RENDAH">RENDAH</option>
+          </select>
+        </div>
+        <div>
+          <label class="fl" for="flt-search">Cari Session_ID / Nama / Profesi / Saran</label>
+          <input class="fc" id="flt-search" type="text" placeholder="Ketik kata kunci filter...">
+        </div>
+      </div>
+
+      <div class="tab-bar" id="tab-bar">
+        <button type="button" class="tab-btn active" data-tab="ringkasan">01 Ringkasan Hasil</button>
+        <button type="button" class="tab-btn" data-tab="vektor">02 Vektor 29 Dimensi</button>
+        <button type="button" class="tab-btn" data-tab="jawaban_mentah">03 Eviden Jawaban Mentah</button>
+        <button type="button" class="tab-btn" data-tab="ulasan">04 Penilaian User &amp; UX</button>
+      </div>
+
+      <div id="tab-meta" style="font-size:12px; color:var(--muted); margin-bottom:8px;"></div>
+      <div class="tbl-wrap" id="tbl-wrap"></div>
+    </section>
+
+    <div id="owner-gs-modal" class="hidden" style="position:fixed; inset:0; background:rgba(15,23,42,.65); z-index:99; display:flex; align-items:center; justify-content:center; padding:16px;">
+      <div style="background:#fff; border-radius:16px; max-width:780px; width:100%; max-height:86vh; display:flex; flex-direction:column; overflow:hidden; box-shadow:0 24px 48px rgba(0,0,0,.28);">
+        <div style="padding:14px 18px; border-bottom:1px solid var(--border); display:flex; justify-content:space-between; align-items:center; background:#f8fafc;">
+          <div>
+            <strong style="font-size:15px; color:var(--primary);">Skrip Master Owner 5-Tab + Kunci Admin (<code>Code.gs</code>)</strong>
+            <div style="font-size:12px; color:var(--muted);">Tempel di Google Sheets Master Pribadi &rarr; Setelan Proyek (Script Properties) isi <code>OWNER_ADMIN_KEY</code> &rarr; Deploy Web App.</div>
+          </div>
+          <button type="button" class="btn btn-sm" id="btn-close-owner-gs">Tutup</button>
+        </div>
+        <div style="padding:14px 18px; overflow:auto; flex:1;">
+          <textarea id="owner-gs-box" class="fc" readonly rows="18" style="font-family:ui-monospace,Consolas,monospace; font-size:11.5px; line-height:1.45;"></textarea>
+        </div>
+        <div style="padding:12px 18px; border-top:1px solid var(--border); display:flex; justify-content:flex-end; gap:8px; background:#f8fafc;">
+          <span id="owner-gs-copy-msg" style="font-size:12px; color:#065f46; align-self:center;"></span>
+          <button type="button" class="btn btn-primary btn-sm" id="btn-copy-owner-gs">Salin Kode Master Owner</button>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      Dikembangkan oleh <strong>Rakhmat Dedi Gunawan &amp; Team</strong> &bull; <strong>Bandar Lampung</strong> &bull;
+      Akses Audit Eviden &amp; Evaluasi Owner (Zero-CDN &bull; UU PDP No. 27/2022)
+    </footer>
+  </div>
+
+  <script>
+    const OWNER_GSHEET_SCRIPT = "/**\n * EduTalent Asesmen Mandiri — MASTER OWNER RECEIVER & DASHBOARD API (5 TAB EVIDEN)\n * Dikembangkan oleh Rakhmat Dedi Gunawan & Team • Bandar Lampung\n *\n * PRIVASI & KEAMANAN MUTLAK (OWNER-ONLY):\n * - Endpoint TULIS (doPost): hanya menerima kiriman eviden & penilaian dari aplikasi tanpa bisa membaca data apa pun.\n * - Endpoint BACA (doGet): wajib menyertakan OWNER_ADMIN_KEY yang disimpan secara rahasia di Script Properties Google Anda\n *   (TIDAK PERNAH ditanam di HTML / GitHub Pages publik).\n *\n * Cara Pasang Sekali Jalan (~2 Menit):\n * 1. Buka Spreadsheet Master Pribadi Anda -> Ekstensi -> Apps Script, hapus Code.gs lama, lalu tempel seluruh skrip ini.\n * 2. Buka ikon Gerigi (Project Settings / Setelan Proyek) -> Script Properties -> Add script property:\n *    - Property: OWNER_ADMIN_KEY\n *    - Value   : buat kata sandi/kunci rahasia kuat milik Anda sendiri (jangan dibagikan ke siapa pun)\n * 3. Klik Terapkan (Deploy) -> Deployment Baru -> Jenis: Aplikasi Web (Web App):\n *    - Execute as (Jalankan sebagai): Me (Saya)\n *    - Who has access (Yang memiliki akses): Anyone (Siapa saja — agar kiriman eviden siswa bisa masuk tanpa login Google)\n * 4. Salin URL Web App (/exec) -> masukkan di Studio / Owner Portal Anda untuk sinkronisasi otomatis.\n * 5. Untuk melihat/mengunduh seluruh tab di Owner Portal, buka owner_dashboard.html dan masukkan URL /exec + OWNER_ADMIN_KEY Anda.\n */\n\nvar SHEET_NAMES = {\n  RINGKASAN: '01_Ringkasan_Hasil',\n  VEKTOR: '02_Vektor_29_Dimensi',\n  MENTAH: '03_Eviden_Jawaban_Mentah',\n  ULASAN: '04_Penilaian_User_UX',\n  KUNJUNGAN: '05_Statistik_Kunjungan'\n};\n\nvar HEADERS_RINGKASAN = [\n  'Session_ID', 'Tanggal', 'Waktu', 'Profile_ID', 'Jalur_Asesmen', 'Audience_Wording',\n  'Mode_Tes', 'Total_Soal', 'Nama_Peserta', 'Jenjang_Kelas', 'Asal_Sekolah',\n  'Status_Validitas', 'Flags_Validitas', 'IRV', 'Max_Longstring', 'Avg_Detik_Item',\n  'Inconsistency_Rate', 'Tingkat_Keyakinan', 'Kode_RIASEC', 'SMA_Pct', 'SMK_Pct',\n  'Top_1_Profesi', 'Skor_Top_1', 'Top_2_Profesi', 'Top_3_Profesi',\n  'Top_1_SMK', 'Top_1_SMA_FaseF', 'Top_1_Prodi_SNBP', 'Engine_Version', 'Synced_At_ISO'\n];\n\nvar HEADERS_VEKTOR = [\n  'Session_ID', 'Tanggal', 'Jalur_Asesmen', 'Mode_Tes', 'Status_Validitas',\n  'realistic', 'investigative', 'artistic', 'social', 'enterprising', 'conventional',\n  'openness', 'conscientiousness', 'extraversion', 'agreeableness', 'emotional_stability',\n  'stabilitas', 'pencapaian', 'kontribusi_sosial', 'otonomi', 'kreativitas', 'keseimbangan_hidup',\n  'env_teknis', 'env_kolaboratif', 'env_terstruktur', 'env_tekanan', 'env_formal', 'env_outdoor',\n  'acad_vokasi_praktik', 'acad_stem_komputasi', 'acad_sains_hayati', 'acad_ekonomi_bisnis', 'acad_sosial_hukum', 'acad_seni_bahasa'\n];\n\nvar HEADERS_MENTAH = [\n  'Session_ID', 'Tanggal', 'Profile_ID', 'Jalur_Asesmen', 'Audience_Wording',\n  'Mode_Tes', 'Status_Validitas', 'Total_Terjawab', 'Answers_JSON', 'Timings_MS_JSON', 'Top5_Breakdown_JSON'\n];\n\nvar HEADERS_ULASAN = [\n  'Session_ID', 'Tanggal', 'Waktu', 'Profile_ID', 'Jalur_Asesmen', 'Jenjang_Kelas',\n  'Mode_Tes', 'Kode_RIASEC', 'Top_1_Profesi', 'Status_Validitas',\n  'Sesuai_Profil_1_5', 'Persen_Sesuai_Diri', 'Sesuai_Rekomendasi_1_5',\n  'UX_Kemudahan_1_5', 'UX_Bahasa_1_5', 'UX_Laporan_1_5', 'Saran_Perbaikan',\n  'Timestamp_ISO', 'Synced_At_ISO'\n];\n\nvar HEADERS_KUNJUNGAN = [\n  'Tanggal_WIB', 'Waktu_WIB', 'Page_ID', 'Visitor_ID_Anon', 'Tipe_Kunjungan', 'Referrer_Host', 'Bahasa', 'Synced_At_ISO'\n];\n\nfunction _safeSheetCell(val) {\n  if (val === null || val === undefined) return '';\n  var s = String(val);\n  if (s && /^[=+\\-@\\t\\r]/.test(s)) {\n    return \"'\" + s;\n  }\n  return s;\n}\n\nfunction _safeEqual(a, b) {\n  var sa = String(a || '');\n  var sb = String(b || '');\n  var len = Math.max(sa.length, sb.length);\n  var diff = sa.length ^ sb.length;\n  for (var i = 0; i < len; i++) {\n    var ca = i < sa.length ? sa.charCodeAt(i) : 0;\n    var cb = i < sb.length ? sb.charCodeAt(i) : 0;\n    diff |= (ca ^ cb);\n  }\n  return sa.length > 0 && diff === 0;\n}\n\nfunction _getOrCreateSheet(ss, sheetName, headers) {\n  var sh = ss.getSheetByName(sheetName);\n  if (!sh) {\n    sh = ss.insertSheet(sheetName);\n  }\n  if (sh.getLastRow() === 0) {\n    sh.appendRow(headers);\n    sh.getRange(1, 1, 1, headers.length).setFontWeight('bold');\n    sh.setFrozenRows(1);\n  }\n  return sh;\n}\n\nfunction _readSheetObjects(ss, sheetName, expectedHeaders) {\n  var sh = ss.getSheetByName(sheetName);\n  if (!sh || sh.getLastRow() <= 1) {\n    return { headers: expectedHeaders, rows: [] };\n  }\n  var values = sh.getDataRange().getValues();\n  var hdr = values[0].map(function (h) { return String(h); });\n  var rows = [];\n  for (var i = 1; i < values.length; i++) {\n    var obj = {};\n    for (var c = 0; c < hdr.length; c++) {\n      obj[hdr[c]] = values[i][c];\n    }\n    rows.push(obj);\n  }\n  return { headers: hdr, rows: rows };\n}\n\nfunction _avgField(rows, key) {\n  var sum = 0, cnt = 0;\n  for (var i = 0; i < rows.length; i++) {\n    var n = Number(rows[i][key]);\n    if (!isNaN(n) && rows[i][key] !== '' && rows[i][key] !== null) {\n      sum += n;\n      cnt++;\n    }\n  }\n  return cnt > 0 ? Math.round((sum / cnt) * 100) / 100 : null;\n}\n\nfunction _handlePublicVisit(params) {\n  var lock = LockService.getScriptLock();\n  lock.waitLock(10000);\n  try {\n    var pageId = String(params.page || 'portal_index').replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 48) || 'portal_index';\n    var vid = String(params.vid || '').replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 32);\n    var mode = params.mode === 'read' ? 'read' : 'hit';\n    var isNewP = params.new_p === '1';\n    var isNewT = params.new_t === '1';\n    var refHost = String(params.ref || '').replace(/[^a-zA-Z0-9._-]/g, '').slice(0, 64);\n    var lang = params.lang === 'en' ? 'en' : 'id';\n    var now = new Date();\n    var wibDate = Utilities.formatDate(now, 'Asia/Jakarta', 'yyyy-MM-dd');\n    var wibTime = Utilities.formatDate(now, 'Asia/Jakarta', 'HH:mm:ss');\n    var props = PropertiesService.getScriptProperties();\n    var stats = { total_views: 0, total_unique: 0, today_date: wibDate, today_views: 0, pages: {} };\n    try {\n      var raw = props.getProperty('VISIT_STATS_V1');\n      if (raw) stats = JSON.parse(raw) || stats;\n    } catch (err) {}\n    if (!stats.pages) stats.pages = {};\n    if (!stats.pages[pageId]) stats.pages[pageId] = { views: 0, unique: 0 };\n    if (stats.today_date !== wibDate) {\n      stats.today_date = wibDate;\n      stats.today_views = 0;\n    }\n    if (mode === 'hit') {\n      stats.total_views = (stats.total_views || 0) + 1;\n      stats.today_views = (stats.today_views || 0) + 1;\n      stats.pages[pageId].views = (stats.pages[pageId].views || 0) + 1;\n      if (isNewT) stats.total_unique = (stats.total_unique || 0) + 1;\n      if (isNewP) stats.pages[pageId].unique = (stats.pages[pageId].unique || 0) + 1;\n      props.setProperty('VISIT_STATS_V1', JSON.stringify(stats));\n      var ss = SpreadsheetApp.getActiveSpreadsheet();\n      var kSheet = _getOrCreateSheet(ss, SHEET_NAMES.KUNJUNGAN, HEADERS_KUNJUNGAN);\n      kSheet.appendRow([\n        _safeSheetCell(wibDate), _safeSheetCell(wibTime), _safeSheetCell(pageId), _safeSheetCell(vid),\n        _safeSheetCell(isNewP ? 'Baru' : 'Kembali'), _safeSheetCell(refHost), _safeSheetCell(lang), _safeSheetCell(now.toISOString())\n      ]);\n    }\n    var ps = stats.pages[pageId] || { views: 0, unique: 0 };\n    return ContentService.createTextOutput(JSON.stringify({\n      status: 'ok',\n      scope: 'global',\n      page_id: pageId,\n      page_views: ps.views || 0,\n      page_unique: ps.unique || 0,\n      today_views: stats.today_views || 0,\n      total_views: stats.total_views || 0,\n      total_unique: stats.total_unique || 0\n    })).setMimeType(ContentService.MimeType.JSON);\n  } finally {\n    lock.releaseLock();\n  }\n}\n\nfunction doGet(e) {\n  var params = (e && e.parameter) || {};\n  if (params.action === 'visit') {\n    return _handlePublicVisit(params);\n  }\n  var expectedKey = PropertiesService.getScriptProperties().getProperty('OWNER_ADMIN_KEY');\n  var providedKey = params.admin_key || '';\n\n  if (!expectedKey || !_safeEqual(providedKey, expectedKey)) {\n    return ContentService\n      .createTextOutput(JSON.stringify({\n        status: 'unauthorized',\n        message: 'Akses baca khusus Owner EduTalent. Endpoint tulis tetap aktif.'\n      }))\n      .setMimeType(ContentService.MimeType.JSON);\n  }\n\n  var ss = SpreadsheetApp.getActiveSpreadsheet();\n  var ring = _readSheetObjects(ss, SHEET_NAMES.RINGKASAN, HEADERS_RINGKASAN);\n  var vek = _readSheetObjects(ss, SHEET_NAMES.VEKTOR, HEADERS_VEKTOR);\n  var raw = _readSheetObjects(ss, SHEET_NAMES.MENTAH, HEADERS_MENTAH);\n  var uls = _readSheetObjects(ss, SHEET_NAMES.ULASAN, HEADERS_ULASAN);\n\n  var validCount = 0;\n  for (var i = 0; i < ring.rows.length; i++) {\n    if (String(ring.rows[i].Status_Validitas || '').toUpperCase() === 'VALID') validCount++;\n  }\n\n  var vStats = {};\n  try { vStats = JSON.parse(PropertiesService.getScriptProperties().getProperty('VISIT_STATS_V1') || '{}') || {}; } catch (err) {}\n\n  var kpis = {\n    total_sessions: ring.rows.length,\n    total_reviews: uls.rows.length,\n    total_visits: vStats.total_views || 0,\n    total_unique_visitors: vStats.total_unique || 0,\n    valid_pct: ring.rows.length > 0 ? Math.round((validCount / ring.rows.length) * 1000) / 10 : 0,\n    avg_fit_pct: _avgField(uls.rows, 'Persen_Sesuai_Diri'),\n    avg_fit_profile: _avgField(uls.rows, 'Sesuai_Profil_1_5'),\n    avg_fit_rec: _avgField(uls.rows, 'Sesuai_Rekomendasi_1_5'),\n    avg_ux_ease: _avgField(uls.rows, 'UX_Kemudahan_1_5'),\n    avg_ux_lang: _avgField(uls.rows, 'UX_Bahasa_1_5'),\n    avg_ux_report: _avgField(uls.rows, 'UX_Laporan_1_5')\n  };\n\n  return ContentService\n    .createTextOutput(JSON.stringify({\n      status: 'ok',\n      generated_at: new Date().toISOString(),\n      developer: 'Rakhmat Dedi Gunawan & Team • Bandar Lampung',\n      kpis: kpis,\n      sheets: {\n        ringkasan: ring,\n        vektor: vek,\n        jawaban_mentah: raw,\n        ulasan: uls\n      }\n    }))\n    .setMimeType(ContentService.MimeType.JSON);\n}\n\nfunction doPost(e) {\n  var lock = LockService.getScriptLock();\n  lock.waitLock(15000);\n  try {\n    var rawBody = (e && e.postData && e.postData.contents) ? e.postData.contents : '{}';\n    var payload = JSON.parse(rawBody);\n    var ss = SpreadsheetApp.getActiveSpreadsheet();\n    var action = payload.action || 'evidence_bundle';\n    var nowIso = new Date().toISOString();\n\n    if (action === 'review') {\n      var uSheet = _getOrCreateSheet(ss, SHEET_NAMES.ULASAN, HEADERS_ULASAN);\n      var rd = payload.data || {};\n      var uRow = HEADERS_ULASAN.map(function (col) {\n        if (col === 'Profile_ID') return _safeSheetCell(rd.Profile_ID || payload.profile_id || '');\n        if (col === 'Synced_At_ISO') return _safeSheetCell(nowIso);\n        return _safeSheetCell(rd[col] !== undefined ? rd[col] : '');\n      });\n      uSheet.appendRow(uRow);\n      return ContentService\n        .createTextOutput(JSON.stringify({ status: 'ok', sheet: SHEET_NAMES.ULASAN }))\n        .setMimeType(ContentService.MimeType.JSON);\n    }\n\n    if (action === 'evidence_bundle') {\n      var bundle = payload.data || {};\n      var sum = bundle.summary || {};\n      var vec = bundle.vectors_29 || {};\n      var raw = bundle.raw_evidence || {};\n\n      var sSheet = _getOrCreateSheet(ss, SHEET_NAMES.RINGKASAN, HEADERS_RINGKASAN);\n      var sRow = HEADERS_RINGKASAN.map(function (col) {\n        if (col === 'Profile_ID') return _safeSheetCell(sum.Profile_ID || payload.profile_id || '');\n        if (col === 'Synced_At_ISO') return _safeSheetCell(nowIso);\n        return _safeSheetCell(sum[col] !== undefined ? sum[col] : '');\n      });\n      sSheet.appendRow(sRow);\n\n      var vSheet = _getOrCreateSheet(ss, SHEET_NAMES.VEKTOR, HEADERS_VEKTOR);\n      var vRow = HEADERS_VEKTOR.map(function (col) {\n        return _safeSheetCell(vec[col] !== undefined ? vec[col] : '');\n      });\n      vSheet.appendRow(vRow);\n\n      var mSheet = _getOrCreateSheet(ss, SHEET_NAMES.MENTAH, HEADERS_MENTAH);\n      var mRow = HEADERS_MENTAH.map(function (col) {\n        if (col === 'Profile_ID') return _safeSheetCell(raw.Profile_ID || payload.profile_id || '');\n        return _safeSheetCell(raw[col] !== undefined ? raw[col] : '');\n      });\n      mSheet.appendRow(mRow);\n\n      return ContentService\n        .createTextOutput(JSON.stringify({ status: 'ok', session_id: bundle.session_id || sum.Session_ID || '' }))\n        .setMimeType(ContentService.MimeType.JSON);\n    }\n\n    return ContentService\n      .createTextOutput(JSON.stringify({ status: 'ignored', message: 'Unknown action' }))\n      .setMimeType(ContentService.MimeType.JSON);\n  } catch (err) {\n    return ContentService\n      .createTextOutput(JSON.stringify({ status: 'error', message: String(err) }))\n      .setMimeType(ContentService.MimeType.JSON);\n  } finally {\n    lock.releaseLock();\n  }\n}\n";
+    const OWNER_SHEET_URL = "https://docs.google.com/spreadsheets/d/1KJL_WC2NyZRZpnA8O7OlNYJqt4KoSRjUhPS8YBkK-Q8/edit";
+    const OWNER_DEFAULT_EXEC_URL = "https://script.google.com/macros/s/AKfycbyU1D2z8nW2wtlKiBaRupESpFr_ledOdiNGsGUrdfMRpmhmMUJJQHXpU-t03ajZOf-D/exec";
+  </script>
+  <script>
+    (function (root) {
+      'use strict';
+
+      function escXml(val) {
+        return String(val === null || val === undefined ? '' : val)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&apos;');
+      }
+
+      function sanitizeCell(val) {
+        if (val === null || val === undefined) return '';
+        var s = String(val);
+        var trimmed = s.replace(/^ +/, '');
+        if (trimmed && /^[=+\-@\t\r]/.test(trimmed)) {
+          return "'" + s;
+        }
+        return s;
+      }
+
+      function buildTabCsv(headers, rows) {
+        var csvQuote = function (v) {
+          var s = sanitizeCell(v);
+          return /[;"\r\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
+        };
+        var hdr = (headers || []).map(csvQuote).join(';');
+        var body = (rows || []).map(function (rw) {
+          return (headers || []).map(function (h) { return csvQuote(rw[h]); }).join(';');
+        });
+        return '\uFEFF' + [hdr].concat(body).join('\r\n');
+      }
+
+      function buildMultiSheetExcelXml(sheetsMap) {
+        var order = [
+          { key: 'ringkasan', name: '01_Ringkasan_Hasil' },
+          { key: 'vektor', name: '02_Vektor_29_Dimensi' },
+          { key: 'jawaban_mentah', name: '03_Eviden_Jawaban_Mentah' },
+          { key: 'ulasan', name: '04_Penilaian_User_UX' }
+        ];
+        var wsXml = order.map(function (item) {
+          var sh = (sheetsMap && sheetsMap[item.key]) || { headers: [], rows: [] };
+          var headers = sh.headers || [];
+          var rows = sh.rows || [];
+          var hdrRow = '<Row>' + headers.map(function (h) {
+            return '<Cell ss:StyleID="hdr"><Data ss:Type="String">' + escXml(sanitizeCell(h)) + '</Data></Cell>';
+          }).join('') + '</Row>';
+          var dataRows = rows.map(function (rw) {
+            return '<Row>' + headers.map(function (h) {
+              var raw = rw[h];
+              if (typeof raw === 'number' && !isNaN(raw)) {
+                return '<Cell><Data ss:Type="Number">' + raw + '</Data></Cell>';
+              }
+              return '<Cell><Data ss:Type="String">' + escXml(sanitizeCell(raw)) + '</Data></Cell>';
+            }).join('') + '</Row>';
+          }).join('');
+          return '<Worksheet ss:Name="' + escXml(item.name) + '"><Table>' + hdrRow + dataRows + '</Table></Worksheet>';
+        }).join('');
+
+        return '<?xml version="1.0" encoding="UTF-8"?>\n' +
+          '<?mso-application progid="Excel.Sheet"?>\n' +
+          '<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"\n' +
+          ' xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet">\n' +
+          ' <Styles><Style ss:ID="hdr"><Font ss:Bold="1" ss:Color="#FFFFFF"/><Interior ss:Color="#1E3A8A" ss:Pattern="Solid"/></Style></Styles>\n' +
+          wsXml + '\n</Workbook>';
+      }
+
+      root.OwnerDashboardHelpers = {
+        sanitizeCell: sanitizeCell,
+        buildTabCsv: buildTabCsv,
+        buildMultiSheetExcelXml: buildMultiSheetExcelXml
+      };
+
+      if (typeof document === 'undefined') return;
+
+      var SESSION_URL_KEY = 'edutalent_owner_url';
+      var SESSION_ADMIN_KEY = 'edutalent_owner_key';
+      var activeData = null;
+      var activeTab = 'ringkasan';
+
+      function el(id) { return document.getElementById(id); }
+
+      function escHtml(v) {
+        return String(v === null || v === undefined ? '' : v)
+          .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+      }
+
+      if (OWNER_SHEET_URL) {
+        el('btn-open-private-sheet').href = OWNER_SHEET_URL;
+      } else {
+        el('btn-open-private-sheet').classList.add('hidden');
+      }
+
+      function setStatus(msg, cls) {
+        var box = el('conn-status');
+        box.textContent = msg;
+        box.className = 'status-pill' + (cls ? ' ' + cls : '');
+      }
+
+      function restoreCredentials() {
+        var url = sessionStorage.getItem(SESSION_URL_KEY) || localStorage.getItem(SESSION_URL_KEY) || OWNER_DEFAULT_EXEC_URL || '';
+        var key = sessionStorage.getItem(SESSION_ADMIN_KEY) || localStorage.getItem(SESSION_ADMIN_KEY) || '';
+        el('inp-owner-url').value = url;
+        el('inp-owner-key').value = key;
+        if (localStorage.getItem(SESSION_ADMIN_KEY)) el('chk-remember-dev').checked = true;
+      }
+
+      function saveCredentials(url, key, persistLocal) {
+        sessionStorage.setItem(SESSION_URL_KEY, url);
+        sessionStorage.setItem(SESSION_ADMIN_KEY, key);
+        if (persistLocal) {
+          localStorage.setItem(SESSION_URL_KEY, url);
+          localStorage.setItem(SESSION_ADMIN_KEY, key);
+        } else {
+          localStorage.removeItem(SESSION_URL_KEY);
+          localStorage.removeItem(SESSION_ADMIN_KEY);
+        }
+        el('btn-lock-logout').classList.remove('hidden');
+      }
+
+      function filterRows(tabKey) {
+        if (!activeData || !activeData.sheets || !activeData.sheets[tabKey]) return { headers: [], rows: [] };
+        var sh = activeData.sheets[tabKey];
+        var jFlt = el('flt-jalur').value;
+        var vFlt = el('flt-valid').value;
+        var q = el('flt-search').value.trim().toLowerCase();
+        var filtered = (sh.rows || []).filter(function (rw) {
+          if (jFlt !== 'ALL' && String(rw.Jalur_Asesmen || '') !== jFlt) return false;
+          if (vFlt !== 'ALL' && String(rw.Status_Validitas || '').toUpperCase() !== vFlt) return false;
+          if (q) {
+            var line = Object.values(rw).join(' ').toLowerCase();
+            if (line.indexOf(q) === -1) return false;
+          }
+          return true;
+        });
+        return { headers: sh.headers || [], rows: filtered };
+      }
+
+      function renderKpis(kpis) {
+        var k = kpis || {};
+        var cards = [
+          { val: k.total_sessions || 0, lbl: 'Total Sesi Eviden' },
+          { val: (k.valid_pct !== undefined ? k.valid_pct + '%' : '-'), lbl: 'Pengisian VALID' },
+          { val: k.total_reviews || 0, lbl: 'Total Penilaian User' },
+          { val: (k.avg_fit_pct !== null && k.avg_fit_pct !== undefined) ? k.avg_fit_pct + '%' : '-', lbl: 'Rata-rata % Sesuai Diri' },
+          { val: (k.avg_fit_profile !== null && k.avg_fit_profile !== undefined) ? k.avg_fit_profile + ' / 5' : '-', lbl: 'Skor Profil (1-5)' },
+          { val: (k.avg_ux_ease !== null && k.avg_ux_ease !== undefined) ? k.avg_ux_ease + ' / 5' : '-', lbl: 'UX Kemudahan (1-5)' }
+        ];
+        el('kpi-grid').innerHTML = cards.map(function (c) {
+          return '<div class="kpi-box"><div class="kpi-val">' + escHtml(c.val) + '</div><div class="kpi-lbl">' + escHtml(c.lbl) + '</div></div>';
+        }).join('');
+      }
+
+      function renderActiveTable() {
+        var res = filterRows(activeTab);
+        var headers = res.headers;
+        var rows = res.rows;
+        el('tab-meta').textContent = 'Menampilkan ' + rows.length + ' baris pada tab "' + activeTab + '" (diurutkan sesuai waktu masuk Google Sheets).';
+        if (!headers.length) {
+          el('tbl-wrap').innerHTML = '<div style="padding:16px; color:var(--muted);">Belum ada data pada tab ini.</div>';
+          return;
+        }
+        var ths = headers.map(function (h) { return '<th>' + escHtml(h) + '</th>'; }).join('');
+        var trs = rows.map(function (rw) {
+          return '<tr>' + headers.map(function (h) {
+            var v = rw[h];
+            return '<td title="' + escHtml(v) + '">' + escHtml(v) + '</td>';
+          }).join('') + '</tr>';
+        }).join('');
+        el('tbl-wrap').innerHTML = '<table><thead><tr>' + ths + '</tr></thead><tbody>' + trs + '</tbody></table>';
+      }
+
+      function getFilteredBundle() {
+        return {
+          ringkasan: filterRows('ringkasan'),
+          vektor: filterRows('vektor'),
+          jawaban_mentah: filterRows('jawaban_mentah'),
+          ulasan: filterRows('ulasan')
+        };
+      }
+
+      function triggerDownload(content, mime, filename) {
+        var blob = new Blob([content], { type: mime });
+        var a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = filename;
+        a.click();
+      }
+
+      el('btn-fetch-owner').addEventListener('click', function () {
+        var url = el('inp-owner-url').value.trim();
+        var key = el('inp-owner-key').value.trim();
+        if (!url || !key) {
+          setStatus('Isi URL Web App Master Owner (/exec) dan OWNER_ADMIN_KEY terlebih dahulu.', 'err');
+          return;
+        }
+        setStatus('Memuat eviden dan penilaian dari Google Sheets Owner...', '');
+        var sep = url.indexOf('?') !== -1 ? '&' : '?';
+        fetch(url + sep + 'admin_key=' + encodeURIComponent(key) + '&action=export_all', { method: 'GET' })
+          .then(function (r) { return r.json(); })
+          .then(function (payload) {
+            if (!payload || payload.status !== 'ok') {
+              setStatus((payload && payload.message) || 'Autentikasi gagal atau respons tidak valid.', 'err');
+              return;
+            }
+            saveCredentials(url, key, el('chk-remember-dev').checked);
+            activeData = payload;
+            el('dashboard-panel').classList.remove('hidden');
+            renderKpis(payload.kpis);
+            renderActiveTable();
+            setStatus('Terhubung aman. Sinkron terakhir: ' + (payload.generated_at || new Date().toISOString()), 'ok');
+          })
+          .catch(function (err) {
+            setStatus('Gagal menghubungi Web App Owner (' + err + '). Pastikan sudah Deploy sebagai Anyone & OWNER_ADMIN_KEY diset.', 'err');
+          });
+      });
+
+      el('btn-lock-logout').addEventListener('click', function () {
+        sessionStorage.removeItem(SESSION_URL_KEY);
+        sessionStorage.removeItem(SESSION_ADMIN_KEY);
+        localStorage.removeItem(SESSION_URL_KEY);
+        localStorage.removeItem(SESSION_ADMIN_KEY);
+        activeData = null;
+        el('inp-owner-key').value = '';
+        el('dashboard-panel').classList.add('hidden');
+        el('btn-lock-logout').classList.add('hidden');
+        setStatus('Sesi Owner dikunci & kunci dihapus dari peramban.', '');
+      });
+
+      el('btn-load-offline-json').addEventListener('click', function () { el('inp-offline-json').click(); });
+      el('inp-offline-json').addEventListener('change', function (ev) {
+        var f = ev.target.files && ev.target.files[0];
+        if (!f) return;
+        f.text().then(function (txt) {
+          var parsed = JSON.parse(txt);
+          if (!parsed || !parsed.sheets) {
+            setStatus('Format JSON eviden tidak valid (harus memuat properti sheets).', 'err');
+            return;
+          }
+          activeData = parsed;
+          el('dashboard-panel').classList.remove('hidden');
+          renderKpis(parsed.kpis || {});
+          renderActiveTable();
+          setStatus('Memuat snapshot JSON offline: ' + f.name, 'ok');
+        });
+      });
+
+      document.querySelectorAll('.tab-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('.tab-btn').forEach(function (b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          activeTab = btn.getAttribute('data-tab');
+          renderActiveTable();
+        });
+      });
+
+      ['flt-jalur', 'flt-valid'].forEach(function (id) { el(id).addEventListener('change', renderActiveTable); });
+      el('flt-search').addEventListener('input', renderActiveTable);
+
+      el('btn-dl-xls-4sheet').addEventListener('click', function () {
+        var xml = buildMultiSheetExcelXml(getFilteredBundle());
+        triggerDownload(xml, 'application/vnd.ms-excel;charset=utf-8', 'EduTalent_Master_Eviden_4Sheet_' + new Date().toISOString().slice(0, 10) + '.xls');
+      });
+      el('btn-dl-tab-csv').addEventListener('click', function () {
+        var res = filterRows(activeTab);
+        var csv = buildTabCsv(res.headers, res.rows);
+        triggerDownload(csv, 'text/csv;charset=utf-8', 'EduTalent_' + activeTab + '_' + new Date().toISOString().slice(0, 10) + '.csv');
+      });
+      el('btn-dl-research-json').addEventListener('click', function () {
+        var out = { generated_at: new Date().toISOString(), kpis: activeData ? activeData.kpis : {}, sheets: getFilteredBundle() };
+        triggerDownload(JSON.stringify(out, null, 2), 'application/json', 'EduTalent_Eviden_Riset_' + new Date().toISOString().slice(0, 10) + '.json');
+      });
+
+      el('btn-show-owner-gs').addEventListener('click', function () {
+        el('owner-gs-box').value = typeof OWNER_GSHEET_SCRIPT === 'string' ? OWNER_GSHEET_SCRIPT : '';
+        el('owner-gs-copy-msg').textContent = '';
+        el('owner-gs-modal').classList.remove('hidden');
+      });
+      el('btn-close-owner-gs').addEventListener('click', function () { el('owner-gs-modal').classList.add('hidden'); });
+      el('btn-copy-owner-gs').addEventListener('click', function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(el('owner-gs-box').value).then(function () {
+            el('owner-gs-copy-msg').textContent = 'Kode Master Owner tersalin!';
+          }).catch(function () {});
+        }
+      });
+
+      restoreCredentials();
+    }(typeof globalThis !== 'undefined' ? globalThis : window));
+  </script>
+</body>
+</html>

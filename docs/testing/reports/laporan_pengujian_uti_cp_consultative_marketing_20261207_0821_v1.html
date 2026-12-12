@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Laporan Pengujian & Audit: uti_cp_consultative_marketing</title>
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --primary: #1e3a8a;
+      --ok: #15803d;
+      --ok-bg: #dcfce7;
+      --warn: #b45309;
+      --warn-bg: #fef3c7;
+      --blk: #b91c1c;
+      --blk-bg: #fee2e2;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 24px;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px 32px;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.05);
+    }
+    .switcher {
+      position: fixed;
+      top: 16px;
+      right: 16px;
+      z-index: 999;
+      background: #111827;
+      color: #fff;
+      padding: 8px 10px;
+      border-radius: 10px;
+      display: flex;
+      gap: 6px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+      flex-wrap: wrap;
+    }
+    .switcher button {
+      border: 1px solid rgba(255,255,255,0.2);
+      background: transparent;
+      color: #e5e7eb;
+      padding: 5px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .switcher button.active {
+      background: #2563eb;
+      border-color: #2563eb;
+      color: #fff;
+    }
+    .kop-formal {
+      display: none;
+      border-bottom: 3px double #111827;
+      padding-bottom: 12px;
+      margin-bottom: 18px;
+      text-align: center;
+    }
+    .kop-formal h2 { margin: 0; font-size: 18px; text-transform: uppercase; letter-spacing: 0.5px; }
+    .kop-formal p { margin: 2px 0 0; font-size: 12px; color: var(--muted); }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 16px;
+      margin-bottom: 20px;
+    }
+    .header h1 { margin: 0 0 6px; font-size: 22px; color: var(--primary); }
+    .meta { font-size: 13px; color: var(--muted); }
+    .verdict {
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-weight: 800;
+      font-size: 14px;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .verdict.PASS { background: var(--ok-bg); color: var(--ok); }
+    .verdict.WARNING { background: var(--warn-bg); color: var(--warn); }
+    .verdict.BLOCKER { background: var(--blk-bg); color: var(--blk); }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+    .kpi {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      background: #fafafa;
+    }
+    .kpi .label { font-size: 12px; color: var(--muted); text-transform: uppercase; font-weight: 700; }
+    .kpi .val { font-size: 26px; font-weight: 800; margin-top: 4px; }
+    .kpi.ok .val { color: var(--ok); }
+    .kpi.warn .val { color: var(--warn); }
+    .kpi.blk .val { color: var(--blk); }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 10px; }
+    th, td { border: 1px solid var(--border); padding: 9px 11px; text-align: left; vertical-align: top; }
+    th { background: #f8fafc; font-weight: 700; color: #334155; }
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .badge.OK { background: var(--ok-bg); color: var(--ok); }
+    .badge.WARNING { background: var(--warn-bg); color: var(--warn); }
+    .badge.BLOCKER { background: var(--blk-bg); color: var(--blk); }
+    .ttd-formal {
+      display: none;
+      margin-top: 32px;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      font-size: 13px;
+    }
+    .ttd-box { border-top: 1px solid #9ca3af; padding-top: 8px; margin-top: 48px; text-align: center; }
+    body.mode-formal .kop-formal { display: block; }
+    body.mode-formal .ttd-formal { display: grid; }
+    body.mode-ringkas .detail-col { display: none; }
+    @media print {
+      body { background: #fff; padding: 0; }
+      .container { border: none; box-shadow: none; padding: 0; max-width: 100%; }
+      .switcher { display: none !important; }
+    }
+  </style>
+</head>
+<body class="mode-diskusi">
+  <div class="switcher">
+    <button id="btn-diskusi" class="active" onclick="setMode('diskusi')">Tipe B: Diskusi</button>
+    <button id="btn-formal" onclick="setMode('formal')">Tipe A: Formal (+ TTD)</button>
+    <button id="btn-ringkas" onclick="setMode('ringkas')">Tipe C: Ringkas</button>
+    <button onclick="window.print()">Cetak / PDF</button>
+  </div>
+
+  <div class="container">
+    <div class="kop-formal">
+      <h2>Laporan Audit Mutu &amp; Kepatuhan Sistem</h2>
+      <p>Platform SPK Asesmen Karakter, Minat &amp; Talenta Multi-Sektor (Zero PII — Sintetis / Statis)</p>
+    </div>
+
+    <div class="header">
+      <div>
+        <h1>Laporan Pengujian & Audit: uti_cp_consultative_marketing</h1>
+        <div class="meta">
+          Modul: <strong>uti_cp_consultative_marketing</strong> &bull; Waktu: <strong>2026-12-07 08:21:22</strong> &bull; Mesin QA: <code>asesmen_cli.py v1.1</code>
+        </div>
+      </div>
+      <div class="verdict PASS">PASS</div>
+    </div>
+
+    <div class="kpi-grid">
+      <div class="kpi ok"><div class="label">OK / Pass</div><div class="val">29</div></div>
+      <div class="kpi warn"><div class="label">Warning</div><div class="val">0</div></div>
+      <div class="kpi blk"><div class="label">Blocker</div><div class="val">0</div></div>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th style="width:45px;">#</th>
+          <th style="width:140px;">Kategori</th>
+          <th style="width:95px;">Status</th>
+          <th>Temuan / Deskripsi Deterministik</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>Knowledge Base</td><td><span class='badge OK'>OK</span></td><td>kb_master.json valid JSON.</td></tr>
+        <tr><td>2</td><td>Knowledge Base</td><td><span class='badge OK'>OK</span></td><td>Dokumen KB terverifikasi: 01_TEORI_PSIKOMETRI_DAN_PENELITIAN.md (12248 B)</td></tr>
+        <tr><td>3</td><td>Knowledge Base</td><td><span class='badge OK'>OK</span></td><td>Dokumen KB terverifikasi: 02_METODE_TEKNIK_SPK_DAN_AI.md (9790 B)</td></tr>
+        <tr><td>4</td><td>Knowledge Base</td><td><span class='badge OK'>OK</span></td><td>Dokumen KB terverifikasi: 03_REGULASI_HUKUM_DAN_ETIKA.md (10113 B)</td></tr>
+        <tr><td>5</td><td>Knowledge Base</td><td><span class='badge OK'>OK</span></td><td>Dokumen KB terverifikasi: 04_KEAMANAN_DATA_DAN_PRIVASI.md (6610 B)</td></tr>
+        <tr><td>6</td><td>Knowledge Base</td><td><span class='badge OK'>OK</span></td><td>Dokumen KB terverifikasi: 05_DATA_FAKTA_DAN_KONTEKS_NASIONAL.md (5343 B)</td></tr>
+        <tr><td>7</td><td>Knowledge Base</td><td><span class='badge OK'>OK</span></td><td>Dokumen KB terverifikasi: 06_ARSITEKTUR_MULTI_SEGMEN_DINAMIS.md (8051 B)</td></tr>
+        <tr><td>8</td><td>Knowledge Base</td><td><span class='badge OK'>OK</span></td><td>Dokumen KB terverifikasi: 07_ARSITEKTUR_SKALA_MASIF_DAN_OPERASIONAL.md (4004 B)</td></tr>
+        <tr><td>9</td><td>Knowledge Base</td><td><span class='badge OK'>OK</span></td><td>Dokumen KB terverifikasi: 08_PROFIL_MITRA_DAN_INSTITUSI.md (12853 B)</td></tr>
+        <tr><td>10</td><td>Platform Core &amp; Lite v2</td><td><span class='badge OK'>OK</span></td><td>SSoT JSON valid: platform_core/ssot/dimensions_v12.json</td></tr>
+        <tr><td>11</td><td>Platform Core &amp; Lite v2</td><td><span class='badge OK'>OK</span></td><td>SSoT JSON valid: platform_core/ssot/questions_v12.json</td></tr>
+        <tr><td>12</td><td>Platform Core &amp; Lite v2</td><td><span class='badge OK'>OK</span></td><td>SSoT JSON valid: platform_core/ssot/professions_v12.json</td></tr>
+        <tr><td>13</td><td>Platform Core &amp; Lite v2</td><td><span class='badge OK'>OK</span></td><td>SSoT JSON valid: platform_core/ssot/pathways_national_v12.json</td></tr>
+        <tr><td>14</td><td>Platform Core &amp; Lite v2</td><td><span class='badge OK'>OK</span></td><td>SSoT JSON valid: platform_core/ssot/institutions_kb_v1.json</td></tr>
+        <tr><td>15</td><td>Platform Core &amp; Lite v2</td><td><span class='badge OK'>OK</span></td><td>Jalur Nasional v12 lengkap: 34 SMK (10 Bidang), 6 SMA Fase F, 3 MA/MAK, 38 Prodi SNBP.</td></tr>
+        <tr><td>16</td><td>Platform Core &amp; Lite v2</td><td><span class='badge OK'>OK</span></td><td>Build HTML terverifikasi (edutalent_lite_smk_budikarya.html, 884,979 B, Zero-CDN, JS &amp; sha256 cocok).</td></tr>
+        <tr><td>17</td><td>Platform Core &amp; Lite v2</td><td><span class='badge OK'>OK</span></td><td>Build HTML terverifikasi (edutalent_lite_semua_jenjang.html, 691,285 B, Zero-CDN, JS &amp; sha256 cocok).</td></tr>
+        <tr><td>18</td><td>Platform Core &amp; Lite v2</td><td><span class='badge OK'>OK</span></td><td>Build HTML terverifikasi (edutalent_lite_kuliah.html, 691,316 B, Zero-CDN, JS &amp; sha256 cocok).</td></tr>
+        <tr><td>19</td><td>Platform Core &amp; Lite v2</td><td><span class='badge OK'>OK</span></td><td>Build HTML terverifikasi (edutalent_lite_smp.html, 691,316 B, Zero-CDN, JS &amp; sha256 cocok).</td></tr>
+        <tr><td>20</td><td>Platform Core &amp; Lite v2</td><td><span class='badge OK'>OK</span></td><td>Build HTML terverifikasi (edutalent_lite_teknokrat.html, 1,039,937 B, Zero-CDN, JS &amp; sha256 cocok).</td></tr>
+        <tr><td>21</td><td>Platform Core &amp; Lite v2</td><td><span class='badge OK'>OK</span></td><td>Build HTML terverifikasi (edutalent_lite_umum_karir.html, 691,343 B, Zero-CDN, JS &amp; sha256 cocok).</td></tr>
+        <tr><td>22</td><td>Platform Core &amp; Lite v2</td><td><span class='badge OK'>OK</span></td><td>Build HTML terverifikasi (edutalent_lite_studio.html, 1,029,305 B, Zero-CDN, JS &amp; sha256 cocok).</td></tr>
+        <tr><td>23</td><td>Platform Core &amp; Lite v2</td><td><span class='badge OK'>OK</span></td><td>Build HTML terverifikasi (school_dashboard.html, 45,633 B, Zero-CDN, JS &amp; sha256 cocok).</td></tr>
+        <tr><td>24</td><td>Platform Core &amp; Lite v2</td><td><span class='badge OK'>OK</span></td><td>Build HTML terverifikasi (owner_dashboard.html, 37,322 B, Zero-CDN, JS &amp; sha256 cocok).</td></tr>
+        <tr><td>25</td><td>Platform Core &amp; Lite v2</td><td><span class='badge OK'>OK</span></td><td>Build HTML terverifikasi (index.html, 16,467 B, Zero-CDN, JS &amp; sha256 cocok).</td></tr>
+        <tr><td>26</td><td>Platform Core &amp; Lite v2</td><td><span class='badge OK'>OK</span></td><td>Template Lite menggunakan bobot XAI dinamis &amp; menampilkan 4 modul bar lengkap.</td></tr>
+        <tr><td>27</td><td>Platform Core &amp; Lite v2</td><td><span class='badge OK'>OK</span></td><td>Seluruh 132 profesi SSoT lulus cek koherensi domain SMK Spektrum 244/M/2024.</td></tr>
+        <tr><td>28</td><td>Platform Core &amp; Lite v2</td><td><span class='badge OK'>OK</span></td><td>Platform Core unittest suite lulus penuh (OK).</td></tr>
+        <tr><td>29</td><td>Kebersihan Repo</td><td><span class='badge OK'>OK</span></td><td>Folder ai_asesmen/temp/ bersih &amp; docs/locks/LOCKED_GLOBAL.md dipatuhi.</td></tr>
+      </tbody>
+    </table>
+
+    <div class="ttd-formal">
+      <div>Mengetahui,<div class="ttd-box">Penanggung Jawab Proyek / Pengembang</div></div>
+      <div>Verifikator Independen,<div class="ttd-box">Auditor Mutu &amp; Psikometri</div></div>
+    </div>
+  </div>
+
+  <script>
+    function setMode(mode) {
+      document.body.className = 'mode-' + mode;
+      ['diskusi', 'formal', 'ringkas'].forEach(function (m) {
+        var el = document.getElementById('btn-' + m);
+        if (el) el.classList.toggle('active', m === mode);
+      });
+    }
+  </script>
+</body>
+</html>

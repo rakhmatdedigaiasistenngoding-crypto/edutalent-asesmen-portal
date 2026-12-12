@@ -1,0 +1,76 @@
+{
+  "contract_id": "SPEC-LITE-V2-20261204",
+  "version": "1.0.0",
+  "created_at": "2026-12-04T20:30:00+07:00",
+  "approved_by_user": true,
+  "scope": {
+    "architecture": "1 Core SSoT -> 3 Product Tiers (Lite, Standard, Enterprise)",
+    "current_execution_focus": "Core SSoT v11 + SPK Engine v11 + Edisi Lite Single-File Builder (Pilot Tahap 1: SMP Kelas IX & PPDB SMA/SMK)",
+    "core_directory": "platform_core",
+    "legacy_folders_untouched": [
+      "EdtuTalent SMK Budi Karya Natar",
+      "ShiroPathEdu",
+      "Implementasi Sistem Asesmen Mandiri Karakter"
+    ]
+  },
+  "spk_v11_specification": {
+    "normalization": "Likert [1..5] -> Positif (x-1)/4, Reflektif ((6-x)-1)/4 -> [0.0..1.0]; missing dimension count==0 -> null",
+    "group_weights_default": {
+      "riasec": 0.42,
+      "trait": 0.28,
+      "work_values": 0.15,
+      "environment": 0.15
+    },
+    "group_metrics": {
+      "riasec": "0.60 * WeightedEuclideanProximity + 0.40 * WeightedCosineSimilarity (Continuous Symmetric)",
+      "trait": "0.60 * WeightedEuclideanProximity + 0.40 * WeightedCosineSimilarity (Continuous Symmetric)",
+      "work_values": "Formal Weighted SAW: sum(w_i * (1 - |u_i - t_i|))",
+      "environment": "Continuous Symmetric WeightedEuclideanProximity: 1 - sqrt(sum(w_i * (u_i - t_i)^2))"
+    },
+    "null_handling": "Filter missing dimensions/groups (null), renormalize remaining weights to sum=1.0, compute coverageRatio = measuredDims / 23",
+    "careless_responding": {
+      "speeding_threshold_sec": 1.5,
+      "longstring_limit": "min(12, ceil(0.55 * N))",
+      "irv_min_threshold": 0.35,
+      "reflective_inconsistency_rate_threshold": 0.45
+    },
+    "cross_language_parity_tolerance": 1e-6
+  },
+  "ssot_remediation_map": {
+    "question_167": "Reassign orphan 'Uang/Gaji' -> 'keseimbangan_hidup' (Reflektif) with valid work-life sacrifice statement",
+    "question_170": "Replace facility mismatch text on 'kreativitas' (Reflektif) with routine-vs-novelty statement",
+    "environment_alignment": [
+      "env_teknis (0..1): 0.0=Komunikasi/Orang <-> 1.0=Teknis/Alat/Sistem (fix #129-133, #171)",
+      "env_kolaboratif (0..1): 0.0=Mandiri/Individu <-> 1.0=Kolaboratif/Tim (fix #134-138, #172)",
+      "env_terstruktur (0..1): 0.0=Dinamis/Fleksibel <-> 1.0=Terstruktur/SOP Stabil (#139-143, #173 kept aligned)",
+      "env_tekanan (0..1): 0.0=Tenang/Low Pressure <-> 1.0=Target/High Pressure (fix #144-148, #174)",
+      "env_formal (0..1): 0.0=Santai/Egaliter <-> 1.0=Formal/Protokoler (fix #149-153, #175)",
+      "env_outdoor (0..1): 0.0=Indoor <-> 1.0=Outdoor/Lapangan (#154-158, #176 kept aligned)"
+    ],
+    "stratified_subsets": {
+      "trial": "23 items (1 per each of 23 dimensions, 100% coverage)",
+      "cepat": "46 items (1 Positif + 1 Reflektif per each of 23 dimensions, 100% coverage + consistency check)",
+      "lengkap": "176 items (full calibrated bank)"
+    },
+    "profession_catalog": "120 professions across 12 domains, zero hardcoded UTI/SMK branding, enriched with SMA Fase F, SMK 244/M/2024, & SNBP 345/M/2022 mappings"
+  },
+  "lite_profiles_to_build": [
+    {
+      "profile": "platform_core/lite/profiles/umum_polos.json",
+      "output": "platform_core/dist/edutalent_lite_umum.html",
+      "branding": "No campus/school logo; developer credit visible; all SMK 244/M/2024 & SMA Fase F active; zero UTI/SMK leaks"
+    },
+    {
+      "profile": "platform_core/lite/profiles/kemitraan_uti_smk_budikarya.json",
+      "output": "platform_core/dist/edutalent_lite_smk_budikarya.html",
+      "branding": "Dual-slot embedded Base64 logos (Universitas Teknokrat Indonesia + SMK Budi Karya Natar) + developer credit; 4 SMK Budi Karya Natar majors (TKJ, Pemesinan, TKR, TSM) + UU PDP parental consent"
+    }
+  ],
+  "acceptance_criteria": [
+    "All unittest checks in platform_core/tests pass with 0 failures",
+    "Python vs Node.js SPK v11 parity diff < 1e-6 across 25+ test cases",
+    "Both generated HTML files pass node --check, zero external CDN URLs, total size < 1 MB",
+    "asesmen_cli.py audit-kb, audit-core, audit-bersih return exit code 0",
+    "Independent Living Auditor (asesmen-auditor) returns APPROVE or WARNING-only (0 BLOCKER)"
+  ]
+}

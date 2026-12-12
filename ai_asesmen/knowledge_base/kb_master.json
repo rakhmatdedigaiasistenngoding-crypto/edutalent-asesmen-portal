@@ -1,0 +1,389 @@
+{
+  "meta": {
+    "name": "Dual-Layer Knowledge Base - SPK Asesmen Karakter, Minat & Talenta Multi-Sektor",
+    "version": "1.3.0",
+    "last_updated": "2026-12-07",
+    "architecture_inspiration": "SIM-RSJ-NEW Dual-Layer KB + ISO 10667 + SIOP + UU PDP",
+    "documents": [
+      "01_TEORI_PSIKOMETRI_DAN_PENELITIAN.md",
+      "02_METODE_TEKNIK_SPK_DAN_AI.md",
+      "03_REGULASI_HUKUM_DAN_ETIKA.md",
+      "04_KEAMANAN_DATA_DAN_PRIVASI.md",
+      "05_DATA_FAKTA_DAN_KONTEKS_NASIONAL.md",
+      "06_ARSITEKTUR_MULTI_SEGMEN_DINAMIS.md",
+      "07_ARSITEKTUR_SKALA_MASIF_DAN_OPERASIONAL.md",
+      "08_PROFIL_MITRA_DAN_INSTITUSI.md"
+    ]
+  },
+  "teori_dan_standar_psikometri": [
+    {
+      "kode": "THEORY_BIG_FIVE",
+      "judul": "Five-Factor Model of Personality (Big Five / IPIP)",
+      "tahun": 1992,
+      "ringkasan": "Lima dimensi bipolar kontinu (Openness, Conscientiousness, Extraversion, Agreeableness, Emotional Stability); item bebas hak cipta mengacu struktur IPIP."
+    },
+    {
+      "kode": "THEORY_HOLLAND_RIASEC",
+      "judul": "Holland's Theory of Vocational Personalities and Work Environments (RIASEC)",
+      "tahun": 1997,
+      "ringkasan": "Enam tipe minat vokasional heksagonal (R-I-A-S-E-C) dengan konsep Congruence, Differentiation, dan Consistency."
+    },
+    {
+      "kode": "THEORY_TWA_PE_FIT",
+      "judul": "Theory of Work Adjustment (Dawis & Lofquist) & Multidimensional P-E Fit (Kristof-Brown)",
+      "tahun": 2005,
+      "ringkasan": "Keselarasan Work Values (Needs-Supplies) dan Kemampuan (Demands-Abilities) untuk P-V, P-J, dan P-O Fit."
+    },
+    {
+      "kode": "THEORY_CAREER_DEV",
+      "judul": "Super's Life-Span Theory, Savickas Career Construction & SCCT (Lent, Brown, Hackett)",
+      "tahun": 2013,
+      "ringkasan": "Tahap eksplorasi remaja vs pemantapan pekerja; output sistem wajib menyesuaikan plastisitas usia dan career adaptability."
+    },
+    {
+      "kode": "PSYCH_GRM_IRT",
+      "judul": "Samejima's Graded Response Model (GRM) untuk Skala Likert Politomus",
+      "tahun": 1969,
+      "ringkasan": "Model IRT yang sah untuk item ordinal 5 kategori per sub-dimensi dengan estimasi Bayesian EAP/MAP dan kalibrasi minimal N>=500-1000."
+    },
+    {
+      "kode": "STD_AERA_APA_NCME_2014",
+      "judul": "Standards for Educational and Psychological Testing (AERA, APA, NCME)",
+      "tahun": 2014,
+      "ringkasan": "Wajib bukti validitas konstruk/isi/kriteria, reliabilitas (alpha/omega >= 0.70), SEM, dan fairness sebelum skor dipakai mengambil keputusan."
+    },
+    {
+      "kode": "STD_ITC_CBT_ADAPT",
+      "judul": "ITC Guidelines on Computer-Based Testing (2006) & Test Adaptation (2017)",
+      "tahun": 2017,
+      "ringkasan": "Standar kesetaraan administrasi digital, keamanan bank soal, kesetaraan adaptasi lintas bahasa/budaya, dan audit DIF."
+    },
+    {
+      "kode": "STD_SIOP_2018",
+      "judul": "SIOP Principles for the Validation and Use of Personnel Selection Procedures (5th Ed.)",
+      "tahun": 2018,
+      "ringkasan": "Untuk rekrutmen/penempatan kerja wajib job analysis, bukti validitas terhadap kinerja jabatan, dan evaluasi adverse impact."
+    },
+    {
+      "kode": "STD_ISO_10667_2020",
+      "judul": "ISO 10667-1 & 10667-2: Assessment Service Delivery",
+      "tahun": 2020,
+      "ringkasan": "Tata kelola hak dan kewajiban klien institusi serta penyedia layanan asesmen mulai prasyarat kontrak hingga umpan balik."
+    },
+    {
+      "kode": "RESEARCH_SACKETT_2022",
+      "judul": "Sackett et al. (2022) Revisiting Meta-Analytic Estimates of Validity in Personnel Selection",
+      "tahun": 2022,
+      "ringkasan": "Koreksi range restriction menunjukkan Structured Interview (~0.42), Work Sample/SJT, dan GMA (~0.31) mengungguli kepribadian tunggal; seleksi kerja wajib menggabungkan instrumen kompetensi."
+    },
+    {
+      "kode": "RESEARCH_NYE_2012",
+      "judul": "Nye, Su, Rounds, & Drasgow (2012) Vocational Interests and Performance Meta-Analysis",
+      "tahun": 2012,
+      "ringkasan": "Indeks kongruensi (P-E Fit) minat RIASEC secara signifikan memprediksi kinerja kerja, ketekunan akademik, dan retensi jauh melampaui skor minat tunggal."
+    }
+  ],
+  "metode_dan_teknik_spk": [
+    {
+      "kode": "SPK_PM_CONTINUOUS",
+      "judul": "Profile Matching Kontinu (Symmetric vs Asymmetric Fit)",
+      "tahun": 2026,
+      "ringkasan": "Gunakan symmetric continuous proximity untuk trait bipolar (Big Five/RIASEC/Env) dan asymmetric threshold hanya untuk kompetensi teknis."
+    },
+    {
+      "kode": "SPK_SAW_FORMAL",
+      "judul": "Simple Additive Weighting (SAW) Terbobot Formal",
+      "tahun": 2026,
+      "ringkasan": "Normalisasi benefit/cost disertai vektor bobot w_j eksplisit (sum w_j = 1) serta renormalisasi jika ada dimensi null pada mode singkat."
+    },
+    {
+      "kode": "SPK_TOPSIS_AHP",
+      "judul": "TOPSIS (Multi-Kandidat/Jabatan) & AHP/BWM (Penetapan Bobot Pakar)",
+      "tahun": 2026,
+      "ringkasan": "AHP/BWM digunakan offline oleh panel pakar untuk menetapkan spk_configs; TOPSIS optimal untuk pemeringkatan seleksi & penempatan."
+    },
+    {
+      "kode": "SPK_CARELESS_CHECK",
+      "judul": "Deteksi Careless Responding (Meade & Craig, 2012)",
+      "tahun": 2012,
+      "ringkasan": "Kombinasi Response Time (<1.5-2s/item), Longstring Index, Intra-individual Response Variability (IRV), dan pasangan item reflektif."
+    },
+    {
+      "kode": "SPK_FAIRNESS_4_5",
+      "judul": "Four-Fifths (80%) Adverse Impact Rule & NIST AI RMF 1.0",
+      "tahun": 2023,
+      "ringkasan": "Audit kesetaraan rasio rekomendasi lintas demografi (>=0.80), larangan fitur sensitif masuk model, dan XAI berbasis data deterministik."
+    },
+    {
+      "kode": "SPK_BATCH_ASSIGNMENT",
+      "judul": "Capacitated Linear Sum Assignment (Hungarian / ILP) untuk Penempatan Berkuota",
+      "tahun": 2026,
+      "ringkasan": "Optimasi penempatan N peserta ke M posisi berkuota (HR/ASN/SMK) dengan ambang kelayakan minimum, mencegah penumpukan pada 1 posisi populer."
+    },
+    {
+      "kode": "ARCH_3_TIER_LITE_STD_ENT",
+      "judul": "Arsitektur 3 Tingkatan Produk dari 1 Core SSoT (Lite, Standard, Enterprise)",
+      "tahun": 2026,
+      "ringkasan": "1 Master SSoT & Engine v11 menghasilkan Edisi Lite (1-file HTML statis dual-slot branding via builder), Edisi Standard (Laravel Multi-Tenant DB + XAI deterministik), dan Edisi Enterprise (+ Narasi AI Personal Intimate + Chatbot RAG terkurasi dengan Zero PII)."
+    }
+  ],
+  "regulasi_hukum": [
+    {
+      "kode": "UU_27_2022_PDP",
+      "judul": "Undang-Undang RI No. 27 Tahun 2022 tentang Pelindungan Data Pribadi",
+      "tahun": 2022,
+      "ringkasan": "Data anak (<18 thn) adalah Data Spesifik (wajib consent wali); 8 hak subjek data termasuk Pasal 10 hak keberatan pemrofilan otomatis; DPIA Pasal 34; notifikasi kebocoran 3x24 jam Pasal 46."
+    },
+    {
+      "kode": "UU_23_2022_PLP",
+      "judul": "Undang-Undang RI No. 23 Tahun 2022 tentang Pendidikan dan Layanan Psikologi",
+      "tahun": 2022,
+      "ringkasan": "Praktik asesmen psikologis klinis/resmi dan diagnosis merupakan wewenang Psikolog ber-STR & SILP; platform diposisikan sebagai SPK refleksi diri non-diagnostik kecuali disupervisi psikolog berlisensi."
+    },
+    {
+      "kode": "PERMENDIKBUD_111_2014",
+      "judul": "Permendikbud No. 111 Tahun 2014 tentang Bimbingan dan Konseling + Kebijakan Kurikulum Merdeka",
+      "tahun": 2014,
+      "ringkasan": "Mendukung fungsi penyaluran BK (rasio ideal 1:150), pemilihan Mata Pelajaran Pilihan SMA/MA, dan konsentrasi keahlian SMK."
+    },
+    {
+      "kode": "UU_20_2023_ASN",
+      "judul": "UU No. 20 Tahun 2023 tentang ASN, PermenPANRB No. 19 & 20 Tahun 2025, PerBKN No. 26 Tahun 2019",
+      "tahun": 2025,
+      "ringkasan": "Manajemen talenta ASN berbasis Sistem Merit; platform berperan sebagai pemetaan awal/pendukung pengembangan, bukan pengganti Assessment Center terakreditasi BKN."
+    },
+    {
+      "kode": "UU_13_2003_NAKER",
+      "judul": "UU No. 13 Tahun 2003 tentang Ketenagakerjaan jo. UU No. 6 Tahun 2023 (Pasal 5-6) & Perpres 8/2012 (KKNI)",
+      "tahun": 2023,
+      "ringkasan": "Kesempatan kerja setara tanpa diskriminasi serta keselarasan jenjang kualifikasi KKNI dan SKKNI."
+    },
+    {
+      "kode": "PP_71_2019_BSSN",
+      "judul": "PP No. 71 Tahun 2019 (PSTE), PerBSSN No. 4 Tahun 2021 (SMKI), & EU AI Act 2024/1689 Annex III",
+      "tahun": 2024,
+      "ringkasan": "Kewajiban keamanan & pendaftaran PSE, SMKI ISO 27001, serta tolok ukur global High-Risk AI untuk pendidikan dan rekrutmen."
+    },
+    {
+      "kode": "PERMENDIKBUDRISTEK_12_2024",
+      "judul": "Permendikbudristek No. 12 Tahun 2024 tentang Kurikulum pada PAUD, Dikdas, dan Dikmen",
+      "tahun": 2024,
+      "ringkasan": "Menetapkan Kurikulum Merdeka secara permanen termasuk pemilihan Mata Pelajaran Pilihan Fase F (kelas XI-XII)."
+    },
+    {
+      "kode": "KEPMENDIKBUD_345_2022_SNBP",
+      "judul": "Kepmendikbudristek No. 345/M/2022 tentang Mata Pelajaran Pendukung Program Studi dalam SNBP",
+      "tahun": 2022,
+      "ringkasan": "Acuan resmi keselarasan Mata Pelajaran Pilihan SMA/MA/SMK dengan program studi target PTN jalur SNBP."
+    },
+    {
+      "kode": "KEPMENDIKBUD_244_2024_SMK",
+      "judul": "Kepmendikbudristek No. 244/M/2024 tentang Spektrum Keahlian dan Konversi Spektrum Keahlian SMK/MAK",
+      "tahun": 2024,
+      "ringkasan": "Struktur resmi 3 tingkat SMK: Bidang Keahlian, Program Keahlian (kelas X), dan Konsentrasi Keahlian (kelas XI-XII)."
+    },
+    {
+      "kode": "PERMENPANRB_38_2017_SKJ",
+      "judul": "PermenPANRB No. 38 Tahun 2017 (Standar Kompetensi Jabatan ASN) & SE MenPANRB No. 20 Tahun 2021 (BerAKHLAK)",
+      "tahun": 2021,
+      "ringkasan": "Acuan 8 kompetensi manajerial, 1 kompetensi sosial kultural (level 1-5), serta core values ASN BerAKHLAK."
+    },
+    {
+      "kode": "HIMPSI_KODE_ETIK_2010",
+      "judul": "Kode Etik Psikologi Indonesia (HIMPSI, 2010) — Bab XI Asesmen (Pasal 62-67)",
+      "tahun": 2010,
+      "ringkasan": "Batas penggunaan instrumen asesmen psikologi, kerahasiaan data/hasil, dan kewajiban penyampaian interpretasi yang bertanggung jawab."
+    }
+  ],
+  "data_dan_fakta": [
+    {
+      "kode": "FACT_ICCN_SALAH_JURUSAN",
+      "judul": "Survei Indikatif Salah Jurusan 87% (ICCN 2017 / Irene Guntur IDF)",
+      "tahun": 2017,
+      "ringkasan": "Data populer komunitas karier tentang tingginya ketidaksesuaian jurusan mahasiswa; wajib dikutip dengan catatan metodologis (bukan sensus nasional BPS)."
+    },
+    {
+      "kode": "FACT_BPS_SAKERNAS_TPT",
+      "judul": "Data Tingkat Pengangguran Terbuka (TPT) Sakernas BPS (Lulusan SMK & Universitas)",
+      "tahun": 2025,
+      "ringkasan": "TPT lulusan SMK konsisten tertinggi (~8.6%-9%+) dan lulusan Universitas (~5%-6%), menunjukkan masalah skill mismatch dan over-education."
+    },
+    {
+      "kode": "FACT_WEF_FUTURE_JOBS_2025",
+      "judul": "World Economic Forum (WEF) Future of Jobs Report 2025",
+      "tahun": 2025,
+      "ringkasan": "AI/Big Data & Cybersecurity tumbuh tercepat; Analytical Thinking, Creative Thinking, Resilience/Agility, Curiosity/Lifelong Learning, dan Leadership menjadi kompetensi inti."
+    },
+    {
+      "kode": "TAXONOMY_ONET_KBJI_ISCO",
+      "judul": "Jembatan Taksonomi Jabatan: O*NET, ISCO-08, KBJI, SKKNI & KKNI",
+      "tahun": 2025,
+      "ringkasan": "Katalog 120+ profesi wajib dikalibrasi terhadap data empiris O*NET dan dipetakan ke kode KBJI/SKKNI Indonesia."
+    },
+    {
+      "kode": "INST_UTI_2026",
+      "judul": "Profil Resmi Terverifikasi Universitas Teknokrat Indonesia (UTI)",
+      "tahun": 2026,
+      "ringkasan": "14 prodi resmi (12 S1 + 2 S2), 7 prodi berakreditasi internasional (ACQUIN Jerman Unconditional 4 prodi & IABEE 3 prodi), S2 Ilmu Komputer Unggul LAM INFOKOM 2026, BAN-PT PT SK 600/2026 (2026-2034), ISO 9001:2015, WURI #1 Dunia, AppliedHE #1 ASEAN Riset, 44 wadah kemahasiswaan (4 BEM, 13 HIMA, 22 UKM, 5 Komunitas), serta jalur KIP-Kuliah/Beasiswa Yayasan; sumber SSoT platform_core/ssot/institutions_kb_v1.json."
+    }
+  ],
+  "keamanan_dan_privasi_kontrol": [
+    {
+      "kode": "SEC_ZERO_PII_LLM",
+      "judul": "AI Privacy Firewall (Zero PII ke API LLM Eksternal)",
+      "tahun": 2026,
+      "ringkasan": "Payload ke Gemini API hanya berisi vektor numerik anonim & metadata domain; dilarang mengirim nama, NIS, NIK, NIP, email, WA, atau nama sekolah."
+    },
+    {
+      "kode": "SEC_TENANT_ISOLATION",
+      "judul": "Isolasi Multi-Tenant, RBAC Granular & Proteksi IDOR",
+      "tahun": 2026,
+      "ringkasan": "Setiap data hasil & profil dibatasi tenant_id + owner/session policy; pisahkan login password Admin/Konselor dari sesi peserta."
+    },
+    {
+      "kode": "SEC_CRYPTO_HARDENING",
+      "judul": "TLS Wajib, Enkripsi PII At-Rest, Secret Hygiene & Laravel Cache Readiness",
+      "tahun": 2026,
+      "ringkasan": "Dilarang withoutVerifying(), route mutasi publik, Closure routes, env() di luar config/, dan penyimpanan secret di folder cloud/Git."
+    },
+    {
+      "kode": "SCALE_HIGH_CONCURRENCY_NAT",
+      "judul": "Arsitektur Konkurensi Tinggi: NAT-Aware Rate Limiter, Async LLM Queue & Progressive Autosave",
+      "tahun": 2026,
+      "ringkasan": "Rate limit berbasis session/token (bukan IP-only yang memblokir lab Wi-Fi sekolah), decoupling LLM dari critical path, localStorage+checkpoint autosave, dan MySQL/PostgreSQL."
+    }
+  ],
+  "segmen_pengguna_dinamis": [
+    {
+      "kode": "SEG_SEKOLAH",
+      "nama": "Siswa SMP / SMA / SMK (Negeri & Swasta)",
+      "modul_wajib": ["big_five", "riasec", "work_values", "environment"],
+      "wajib_consent_wali": true,
+      "catatan_kepatuhan": "Non-diagnostik, dilarang label permanen (tahap eksplorasi Super), rasio BK 1:150."
+    },
+    {
+      "kode": "SEG_KAMPUS",
+      "nama": "Mahasiswa PTN / PTS",
+      "modul_wajib": ["big_five", "riasec", "work_values", "environment", "reality_check"],
+      "wajib_consent_wali": false,
+      "catatan_kepatuhan": "Fokus penyelarasan prodi, skill gap, UKM, dan kesiapan transisi kerja."
+    },
+    {
+      "kode": "SEG_UMUM",
+      "nama": "Masyarakat Umum & Career Switcher",
+      "modul_wajib": ["big_five", "riasec", "work_values", "environment"],
+      "wajib_consent_wali": false,
+      "catatan_kepatuhan": "Mendukung mode anonim (0 PII wajib), what-if scenario, dan hak portabilitas data."
+    },
+    {
+      "kode": "SEG_PERUSAHAAN",
+      "nama": "Perusahaan Swasta & BUMN (Rekrutmen & Penempatan)",
+      "modul_wajib": ["big_five", "work_values", "environment", "job_competency_sjt"],
+      "wajib_consent_wali": false,
+      "catatan_kepatuhan": "Wajib job analysis (SIOP 2018), tambah modul kompetensi/SJT, human-in-the-loop, audit 4/5ths rule, & supervisi Psikolog STR/SILP jika berstatus psikotes."
+    },
+    {
+      "kode": "SEG_ASN",
+      "nama": "Instansi Pemerintah & ASN (Manajemen Talenta)",
+      "modul_wajib": ["big_five", "riasec", "work_values", "environment", "asn_competency_sjt"],
+      "wajib_consent_wali": false,
+      "catatan_kepatuhan": "Selaras UU 20/2023 & PermenPANRB 19-20/2025; diposisikan sebagai pemetaan awal/pendukung (bukan pengganti Assessment Center BKN); wajib SMKI BSSN."
+    },
+    {
+      "kode": "SEG_RISET",
+      "nama": "Peneliti & Kalibrasi Psikometrik",
+      "modul_wajib": ["full_176_items", "response_telemetry", "validity_flags"],
+      "wajib_consent_wali": false,
+      "catatan_kepatuhan": "Ekspor wajib 0 PII menggunakan HMAC-SHA256 pseudonym dan filter research_opt_in = true."
+    }
+  ],
+  "aturan_kepatuhan_sistem": [
+    {
+      "kode": "KB-LAW-01",
+      "kategori": "Hukum",
+      "aturan": "Dilarang menghasilkan label diagnosis psikologis klinis/psikiatris tanpa supervisi Psikolog STR/SILP (UU 23/2022)."
+    },
+    {
+      "kode": "KB-LAW-02",
+      "kategori": "Privasi",
+      "aturan": "Pemrosesan data anak (<18 thn) wajib persetujuan wali, serta sistem wajib menyediakan hak akses, hapus, & tinjauan manusia Pasal 10 (UU 27/2022)."
+    },
+    {
+      "kode": "KB-LAW-03",
+      "kategori": "Ketenagakerjaan/ASN",
+      "aturan": "Mode rekrutmen/penempatan/ASN dilarang mengambil keputusan gugur/lulus otomatis dari minat+karakter saja; wajib human-in-the-loop & modul kompetensi jabatan."
+    },
+    {
+      "kode": "KB-PSY-01",
+      "kategori": "Psikometri",
+      "aturan": "Polaritas soal, vektor profesi, label UI, dan prompt AI harus 100% searah; setiap sub-dimensi wajib punya item positif dan reflektif yang valid konstruknya."
+    },
+    {
+      "kode": "KB-PSY-02",
+      "kategori": "Psikometri",
+      "aturan": "Dilarang mengaktifkan IRT 2PL biner 1D pada skala Likert multidimensi; CAT hanya aktif setelah kalibrasi GRM per sub-dimensi dengan N>=500 valid."
+    },
+    {
+      "kode": "KB-SPK-01",
+      "kategori": "SPK",
+      "aturan": "Skor sub-dimensi tak teruji pada mode singkat wajib bernilai null dengan renormalisasi bobot (bukan 0.0), dan skala 0-1 vs 0-100% tidak boleh tertukar."
+    },
+    {
+      "kode": "KB-SPK-02",
+      "kategori": "SPK/XAI",
+      "aturan": "ExplanationService wajib menampilkan bobot aktual Engine; trait bipolar memakai kecocokan simetris kontinu."
+    },
+    {
+      "kode": "KB-SEC-01",
+      "kategori": "Keamanan",
+      "aturan": "Dilarang mengirim PII ke LLM API, dilarang withoutVerifying(), dilarang route mutasi publik, dan wajib guard auth+tenant+session pada seluruh akses hasil."
+    },
+    {
+      "kode": "KB-SCALE-01",
+      "kategori": "Skalabilitas",
+      "aturan": "Dilarang memakai IP-only low rate limit (throttle:10,1) pada endpoint asesmen jaringan NAT sekolah, dilarang memblokir HTTP result page dengan LLM sinkron, dan wajib progressive autosave."
+    },
+    {
+      "kode": "KB-ARCH-02",
+      "kategori": "Arsitektur Multi-Produk",
+      "aturan": "Edisi Lite (JS) dan Core Engine (PHP/Python) wajib bersumber dari 1 Master SSoT dengan paritas skor numerik < 0.01% serta mendukung konfigurasi branding dual-slot (Kampus + Sekolah) atau Umum tanpa logo hardcoded."
+    },
+    {
+      "kode": "KB-MKT-01",
+      "kategori": "Akurasi Profil Institusi & Pemasaran",
+      "aturan": "Seluruh informasi pemasaran, akreditasi, prodi, UKM, peringkat, dan beasiswa institusi mitra (kampus/sekolah/lembaga) wajib bersumber dari platform_core/ssot/institutions_kb_v1.json dengan bukti URL resmi dan tanggal verifikasi; dilarang mengarang klaim atau prodi yang tidak terverifikasi."
+    }
+  ],
+  "institusi_mitra_terverifikasi": {
+    "ssot_file": "platform_core/ssot/institutions_kb_v1.json",
+    "catatan_arsitektur": "Skema relasional multi-tenant tersedia di docs/DB_MIGRATIONS.md (tabel institution_profiles & institution_knowledge_items).",
+    "daftar": [
+      {
+        "institution_id": "uti_teknokrat",
+        "institution_type": "university",
+        "nama": "Universitas Teknokrat Indonesia",
+        "julukan": "Kampus Sang Juara • ASEAN's Best Private University",
+        "jumlah_prodi_resmi": 14,
+        "jumlah_wadah_mahasiswa": 44,
+        "verified_at": "2026-12-07"
+      },
+      {
+        "institution_id": "smk_budi_karya_natar",
+        "institution_type": "school_smk",
+        "nama": "SMK Budi Karya Natar",
+        "jumlah_konsentrasi_keahlian": 4,
+        "verified_at": "2026-12-07"
+      }
+    ]
+  },
+  "missing_documents": [
+    "DATASET_KALIBRASI_EMPIRIS_N500",
+    "EXPERT_JUDGMENT_CVI_PANEL",
+    "NASKAH_PRIVACY_NOTICE_DAN_CONSENT_WALI",
+    "DPIA_DOKUMEN_RESMI",
+    "MOU_PSIKOLOG_STR_SILP",
+    "TABEL_KONVERSI_KBJI_SKKNI_LOCAL",
+    "TABEL_MAPEL_PENDUKUNG_SNBP_345",
+    "TABEL_SPEKTRUM_SMK_244"
+  ]
+}

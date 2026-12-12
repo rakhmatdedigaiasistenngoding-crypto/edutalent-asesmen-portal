@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Sekolah &amp; Guru BK &mdash; EduTalent Asesmen Mandiri</title>
+  <style>
+    :root {
+      --primary: #1e3a8a;
+      --secondary: #0284c7;
+      --accent: #d97706;
+      --bg: #f1f5f9;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #cbd5e1;
+      --ok: #065f46;
+      --ok-bg: #ecfdf5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .wrap {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 18px 16px 40px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .topbar {
+      background: linear-gradient(135deg, #0f766e 0%, #1e3a8a 100%);
+      color: #fff;
+      border-radius: 18px;
+      padding: 16px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+    }
+    .topbar h1 { margin: 0; font-size: 19px; font-weight: 800; }
+    .topbar p { margin: 2px 0 0; font-size: 12.5px; color: #e2e8f0; }
+    .dev-pill {
+      background: rgba(255,255,255,0.14);
+      border: 1px solid rgba(255,255,255,0.28);
+      border-radius: 12px;
+      padding: 8px 12px;
+      font-size: 11.5px;
+      text-align: right;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+      box-shadow: 0 8px 24px -10px rgba(15, 23, 42, 0.1);
+    }
+    .sec-title {
+      font-size: 13px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--primary);
+      margin: 0 0 10px;
+    }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 12px; }
+    .kpi-box {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--secondary);
+      border-radius: 14px;
+      padding: 12px 14px;
+    }
+    .kpi-val { font-size: 20px; font-weight: 900; color: var(--primary); line-height: 1.25; }
+    .kpi-lbl { font-size: 11.5px; color: var(--muted); font-weight: 600; margin-top: 2px; }
+    .fl { display: block; font-size: 12px; font-weight: 700; margin-bottom: 4px; color: var(--text); }
+    .fc {
+      width: 100%;
+      padding: 9px 11px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 13px;
+      background: #fff;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 9px 14px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 700;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .btn:hover { background: #f8fafc; }
+    .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .btn-primary:hover { background: var(--secondary); border-color: var(--secondary); }
+    .btn-accent { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .btn-danger { color: #b91c1c; border-color: #fecaca; background: #fef2f2; }
+    .btn-sm { padding: 7px 11px; font-size: 12px; }
+    .tbl-wrap {
+      overflow-x: auto;
+      max-height: 540px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 12px; }
+    thead th {
+      position: sticky;
+      top: 0;
+      background: #0f766e;
+      color: #fff;
+      text-align: left;
+      padding: 8px 10px;
+      white-space: nowrap;
+      font-weight: 700;
+      z-index: 2;
+    }
+    tbody td {
+      padding: 7px 10px;
+      border-bottom: 1px solid #e2e8f0;
+      white-space: nowrap;
+      max-width: 240px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    tbody tr:nth-child(even) { background: #f8fafc; }
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      background: #e2e8f0;
+      color: #1e293b;
+    }
+    .badge.ok { background: #dcfce7; color: #166534; }
+    .badge.warn { background: #fef3c7; color: #92400e; }
+    .badge.low { background: #fee2e2; color: #991b1b; }
+    .status-pill {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 10px;
+      font-size: 12px;
+      font-weight: 700;
+      background: #eff6ff;
+      color: #1e3a8a;
+      border: 1px solid #bfdbfe;
+    }
+    .status-pill.ok { background: var(--ok-bg); color: var(--ok); border-color: #a7f3d0; }
+    .status-pill.err { background: #fef2f2; color: #991b1b; border-color: #fecaca; }
+    .hidden { display: none !important; }
+    .modal-bg {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, .65);
+      z-index: 99;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal-box {
+      background: #fff;
+      border-radius: 16px;
+      max-width: 780px;
+      width: 100%;
+      max-height: 88vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      box-shadow: 0 24px 48px rgba(0, 0, 0, .28);
+    }
+    .detail-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .detail-item {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 12.5px;
+    }
+    .detail-item small {
+      display: block;
+      font-size: 11px;
+      color: var(--muted);
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+    footer {
+      margin-top: auto;
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+    }
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #fff !important; }
+      .wrap { max-width: 100%; padding: 0; }
+      .card { box-shadow: none !important; border: 1px solid #94a3b8; }
+      .tbl-wrap { max-height: none !important; overflow: visible !important; }
+      body.print-student-only .main-section { display: none !important; }
+      body.print-student-only #student-modal {
+        position: static !important;
+        background: transparent !important;
+        padding: 0 !important;
+      }
+      body.print-student-only #student-modal .modal-box {
+        max-height: none !important;
+        box-shadow: none !important;
+        border: 1px solid #94a3b8;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar no-print">
+      <div>
+        <h1>Dashboard Hasil Asesmen Sekolah &amp; Guru BK</h1>
+        <p>Pantau hasil ujian siswa per sesi, cetak ringkasan individu/kelas (PDF A4), &amp; ekspor rapi ke Excel (terpisah dari data internal pengembang).</p>
+      </div>
+      <div class="dev-pill">
+        <div><strong>Rakhmat Dedi Gunawan &amp; Team</strong></div>
+        <div>Bandar Lampung &bull; Engine v11.1.0 &bull; SSoT v12.0.0</div>
+      </div>
+    </header>
+
+    <section class="card main-section no-print">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
+        <div class="sec-title" style="margin:0;">1. Sumber Data Sekolah (Online Google Sheets atau Offline Lab / CSV)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <a class="btn btn-sm" href="./index.html">&larr; Kembali ke Portal</a>
+          <button type="button" class="btn btn-sm" id="btn-show-school-gs">Lihat &amp; Salin Skrip Sekolah (Code.gs)</button>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div>
+          <label class="fl" for="inp-school-url">URL Web App Google Sheets Sekolah (<code>/exec</code>)</label>
+          <input class="fc" id="inp-school-url" type="url" placeholder="https://script.google.com/macros/s/.../exec">
+        </div>
+        <div>
+          <label class="fl" for="inp-school-key">Kunci Akses Sekolah (<code>SCHOOL_ACCESS_KEY</code>)</label>
+          <input class="fc" id="inp-school-key" type="password" autocomplete="off" placeholder="Masukkan kunci sekolah yang diatur operator...">
+        </div>
+      </div>
+
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-top:12px;">
+        <label style="font-size:12px; display:flex; align-items:center; gap:6px; cursor:pointer;">
+          <input type="checkbox" id="chk-remember-school">
+          <span>Simpan URL &amp; kunci sekolah di peramban perangkat ini</span>
+        </label>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button type="button" class="btn btn-sm" id="btn-load-local-recap">Muat Riwayat Perangkat Ini (Offline)</button>
+          <button type="button" class="btn btn-sm" id="btn-import-csv">Impor File CSV Hasil Sekolah (.csv)</button>
+          <input type="file" id="inp-csv-file" accept=".csv,text/csv" class="hidden">
+          <button type="button" class="btn btn-danger btn-sm hidden" id="btn-school-logout">Kunci &amp; Keluar</button>
+          <button type="button" class="btn btn-primary btn-sm" id="btn-fetch-school">Tarik Data Online Sekolah</button>
+        </div>
+      </div>
+      <div id="school-status" class="status-pill" style="margin-top:12px;">Pilih sumber data: tarik online dari Google Sheets Sekolah, muat riwayat perangkat lab, atau impor file CSV siswa.</div>
+    </section>
+
+    <section class="card main-section hidden" id="school-panel">
+      <div class="no-print" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:14px;">
+        <div class="sec-title" style="margin:0;">2. Rekap Hasil Ujian per Sesi &amp; Ekspor Sekolah</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button type="button" class="btn btn-accent btn-sm" id="btn-export-xls">Export Excel Sesi (.xls)</button>
+          <button type="button" class="btn btn-primary btn-sm" id="btn-export-csv">Unduh CSV Sesi (.csv)</button>
+          <button type="button" class="btn btn-sm" id="btn-print-session">Cetak Rekap Sesi (PDF A4)</button>
+        </div>
+      </div>
+
+      <div class="grid-4 no-print" style="margin-bottom:14px;">
+        <div>
+          <label class="fl" for="flt-session">Pilih Sesi / Tanggal Ujian</label>
+          <select class="fc" id="flt-session"><option value="ALL">Semua Sesi &amp; Tanggal</option></select>
+        </div>
+        <div>
+          <label class="fl" for="flt-grade">Filter Kelas / Jenjang</label>
+          <select class="fc" id="flt-grade"><option value="ALL">Semua Kelas</option></select>
+        </div>
+        <div>
+          <label class="fl" for="flt-valid">Filter Validitas</label>
+          <select class="fc" id="flt-valid">
+            <option value="ALL">Semua Status</option>
+            <option value="VALID">VALID</option>
+            <option value="PERINGATAN">PERINGATAN</option>
+            <option value="RENDAH">RENDAH</option>
+          </select>
+        </div>
+        <div>
+          <label class="fl" for="flt-search">Cari Nama / NISN / Profesi</label>
+          <input class="fc" id="flt-search" type="text" placeholder="Ketik nama siswa, NISN, atau profesi...">
+        </div>
+      </div>
+
+      <div id="print-session-banner" style="margin-bottom:10px; font-size:12.5px; color:var(--muted);"></div>
+      <div class="kpi-grid" id="school-kpi-grid" style="margin-bottom:16px;"></div>
+
+      <div class="tbl-wrap" id="school-tbl-wrap"></div>
+    </section>
+
+    <div id="student-modal" class="modal-bg hidden">
+      <div class="modal-box">
+        <div class="no-print" style="padding:14px 18px; border-bottom:1px solid var(--border); display:flex; justify-content:space-between; align-items:center; background:#f8fafc;">
+          <strong style="font-size:15px; color:var(--primary);">Ringkasan Hasil Ujian &amp; Konseling Siswa</strong>
+          <div style="display:flex; gap:8px;">
+            <button type="button" class="btn btn-primary btn-sm" id="btn-print-student">Cetak / Simpan PDF A4</button>
+            <button type="button" class="btn btn-sm" id="btn-close-student">Tutup</button>
+          </div>
+        </div>
+        <div id="student-modal-body" style="padding:16px 18px; overflow-y:auto; flex:1;"></div>
+      </div>
+    </div>
+
+    <div id="school-gs-modal" class="modal-bg hidden no-print">
+      <div class="modal-box">
+        <div style="padding:14px 18px; border-bottom:1px solid var(--border); display:flex; justify-content:space-between; align-items:center; background:#f8fafc;">
+          <div>
+            <strong style="font-size:15px; color:var(--primary);">Skrip Google Sheets Sekolah (<code>Code.gs</code>)</strong>
+            <div style="font-size:12px; color:var(--muted);">Pasang di Google Sheets sekolah &rarr; Script Properties isi <code>SCHOOL_ACCESS_KEY</code> &rarr; Deploy Web App (Anyone).</div>
+          </div>
+          <button type="button" class="btn btn-sm" id="btn-close-school-gs">Tutup</button>
+        </div>
+        <div style="padding:14px 18px; overflow:auto; flex:1;">
+          <textarea id="school-gs-box" class="fc" readonly rows="18" style="font-family:ui-monospace,Consolas,monospace; font-size:11.5px; line-height:1.45;"></textarea>
+        </div>
+        <div style="padding:12px 18px; border-top:1px solid var(--border); display:flex; justify-content:flex-end; gap:8px; background:#f8fafc;">
+          <span id="school-gs-msg" style="font-size:12px; color:#065f46; align-self:center;"></span>
+          <button type="button" class="btn btn-primary btn-sm" id="btn-copy-school-gs">Salin Kode Apps Script Sekolah</button>
+        </div>
+      </div>
+    </div>
+
+    <footer class="no-print">
+      Dikembangkan oleh <strong>Rakhmat Dedi Gunawan &amp; Team</strong> &bull; <strong>Bandar Lampung</strong> &bull;
+      Dashboard Sekolah &amp; Guru BK (Zero-CDN &bull; UU PLP No. 23/2022 &amp; UU PDP No. 27/2022)
+    </footer>
+  </div>
+
+  <script>
+    const SCHOOL_GSHEET_SCRIPT = "/**\n * EduTalent Asesmen Mandiri — Google Apps Script Receiver & Dashboard API Khusus Sekolah\n * Dikembangkan oleh Rakhmat Dedi Gunawan & Team • Bandar Lampung\n *\n * CATATAN PRIVASI:\n * Skrip sekolah ini HANYA menerima & membaca rekap hasil asesmen siswa (`Hasil_Asesmen`).\n * Evaluasi internal pengembang (Ulasan/UX) tidak dikirim ke spreadsheet sekolah.\n *\n * Cara Pasang (4 Langkah Cepat untuk Guru BK / Operator Sekolah):\n * 1. Buka Google Sheets baru (mis. \"Rekap Asesmen EduTalent Sekolah\") -> Ekstensi -> Apps Script.\n *    Hapus isi Code.gs lama, lalu tempel seluruh kode ini & Simpan.\n * 2. Buka Setelan Proyek (ikon Gerigi) -> Properti Skrip (Script Properties) -> Tambahkan:\n *    - Properti : SCHOOL_ACCESS_KEY\n *    - Nilai    : buat kata sandi sekolah pilihan Anda (dibagikan ke Guru BK saja)\n * 3. Klik Terapkan (Deploy) -> Deployment Baru -> Jenis: Aplikasi Web (Web App):\n *    - Jalankan sebagai (Execute as): Saya (Me)\n *    - Yang memiliki akses (Who has access): Siapa saja (Anyone)\n * 4. Salin URL Web App (/exec):\n *    - Tempel di EduTalent Lite Studio agar aplikasi sekolah otomatis mengirim hasil.\n *    - Gunakan URL (/exec) + SCHOOL_ACCESS_KEY di Dashboard Sekolah & Guru BK untuk melihat hasil per sesi & Export Excel.\n */\n\nvar SHEET_HEADERS = [\n  'Tanggal',\n  'Waktu',\n  'Nama_Peserta',\n  'Jenjang_Kelas',\n  'Asal_Sekolah',\n  'NIS_NISN',\n  'Mode_Tes',\n  'Status_Validitas',\n  'Tingkat_Keyakinan',\n  'Kode_RIASEC',\n  'R_Pct',\n  'I_Pct',\n  'A_Pct',\n  'S_Pct',\n  'E_Pct',\n  'C_Pct',\n  'SMA_Pct',\n  'SMK_Pct',\n  'Top_1_Profesi',\n  'Skor_Top_1',\n  'Top_2_Profesi',\n  'Top_3_Profesi',\n  'Jalur_Utama',\n  'Top_1_SMK',\n  'Top_1_SMA_FaseF',\n  'Top_1_Prodi_SNBP',\n  'Kode_Ringkas_QR',\n  'Profile_ID',\n  'Synced_At_ISO'\n];\n\nfunction _getOrCreateSheet(ss, sheetName, headers) {\n  var sh = ss.getSheetByName(sheetName);\n  if (!sh) {\n    sh = ss.insertSheet(sheetName);\n    sh.appendRow(headers);\n    sh.getRange(1, 1, 1, headers.length).setFontWeight('bold');\n    sh.setFrozenRows(1);\n  } else if (sh.getLastRow() === 0) {\n    sh.appendRow(headers);\n    sh.getRange(1, 1, 1, headers.length).setFontWeight('bold');\n    sh.setFrozenRows(1);\n  }\n  return sh;\n}\n\nfunction _safeSheetCell(val) {\n  var s = val === null || val === undefined ? '' : String(val);\n  if (s && /^[=+\\-@\\t\\r]/.test(s)) {\n    return \"'\" + s;\n  }\n  return s;\n}\n\nfunction _safeEqual(a, b) {\n  var sa = String(a || '');\n  var sb = String(b || '');\n  var len = Math.max(sa.length, sb.length);\n  var diff = sa.length ^ sb.length;\n  for (var i = 0; i < len; i++) {\n    diff |= (sa.charCodeAt(i) || 0) ^ (sb.charCodeAt(i) || 0);\n  }\n  return diff === 0 && sa.length > 0;\n}\n\nfunction _readSheetObjects(ss, sheetName) {\n  var sh = ss.getSheetByName(sheetName);\n  if (!sh || sh.getLastRow() < 2) {\n    return { headers: SHEET_HEADERS, rows: [] };\n  }\n  var values = sh.getDataRange().getValues();\n  var headers = values[0].map(function (h) { return String(h); });\n  var rows = [];\n  for (var r = 1; r < values.length; r++) {\n    var obj = {};\n    for (var c = 0; c < headers.length; c++) {\n      obj[headers[c]] = values[r][c];\n    }\n    rows.push(obj);\n  }\n  return { headers: headers, rows: rows };\n}\n\nfunction doGet(e) {\n  var params = (e && e.parameter) || {};\n  var providedKey = params.key || '';\n  var expectedKey = PropertiesService.getScriptProperties().getProperty('SCHOOL_ACCESS_KEY') || '';\n\n  if (!_safeEqual(providedKey, expectedKey)) {\n    return ContentService\n      .createTextOutput(JSON.stringify({\n        status: 'unauthorized',\n        service: 'EduTalent Dashboard Sekolah Receiver',\n        message: 'Kunci akses sekolah (SCHOOL_ACCESS_KEY) tidak valid atau belum diatur di Script Properties.'\n      }))\n      .setMimeType(ContentService.MimeType.JSON);\n  }\n\n  var ss = SpreadsheetApp.getActiveSpreadsheet();\n  var data = _readSheetObjects(ss, 'Hasil_Asesmen');\n  return ContentService\n    .createTextOutput(JSON.stringify({\n      status: 'ok',\n      service: 'EduTalent Dashboard Sekolah Receiver',\n      developer: 'Rakhmat Dedi Gunawan & Team • Bandar Lampung',\n      sheet_name: 'Hasil_Asesmen',\n      total: data.rows.length,\n      headers: data.headers,\n      rows: data.rows,\n      generated_at: new Date().toISOString()\n    }))\n    .setMimeType(ContentService.MimeType.JSON);\n}\n\nfunction doPost(e) {\n  var lock = LockService.getScriptLock();\n  lock.waitLock(15000);\n  try {\n    var rawBody = (e && e.postData && e.postData.contents) ? e.postData.contents : '{}';\n    var payload = JSON.parse(rawBody);\n    var ss = SpreadsheetApp.getActiveSpreadsheet();\n    var action = payload.action || 'assessment_result';\n\n    if (action === 'review') {\n      return ContentService\n        .createTextOutput(JSON.stringify({\n          status: 'ignored',\n          message: 'Evaluasi pengguna dikelola eksklusif di Master Owner.'\n        }))\n        .setMimeType(ContentService.MimeType.JSON);\n    }\n\n    var aSheet = _getOrCreateSheet(ss, 'Hasil_Asesmen', SHEET_HEADERS);\n    var d = payload.data || {};\n    var row = [\n      _safeSheetCell(d.Tanggal || ''),\n      _safeSheetCell(d.Waktu || ''),\n      _safeSheetCell(d.Nama_Peserta || ''),\n      _safeSheetCell(d.Jenjang_Kelas || ''),\n      _safeSheetCell(d.Asal_Sekolah || ''),\n      _safeSheetCell(d.NIS_NISN || ''),\n      _safeSheetCell(d.Mode_Tes || ''),\n      _safeSheetCell(d.Status_Validitas || ''),\n      _safeSheetCell(d.Tingkat_Keyakinan || ''),\n      _safeSheetCell(d.Kode_RIASEC || ''),\n      _safeSheetCell(d.R_Pct),\n      _safeSheetCell(d.I_Pct),\n      _safeSheetCell(d.A_Pct),\n      _safeSheetCell(d.S_Pct),\n      _safeSheetCell(d.E_Pct),\n      _safeSheetCell(d.C_Pct),\n      _safeSheetCell(d.SMA_Pct),\n      _safeSheetCell(d.SMK_Pct),\n      _safeSheetCell(d.Top_1_Profesi || ''),\n      _safeSheetCell(d.Skor_Top_1),\n      _safeSheetCell(d.Top_2_Profesi || ''),\n      _safeSheetCell(d.Top_3_Profesi || ''),\n      _safeSheetCell(d.Jalur_Utama || ''),\n      _safeSheetCell(d.Top_1_SMK || ''),\n      _safeSheetCell(d.Top_1_SMA_FaseF || ''),\n      _safeSheetCell(d.Top_1_Prodi_SNBP || ''),\n      _safeSheetCell(d.Kode_Ringkas_QR || ''),\n      _safeSheetCell(payload.profile_id || ''),\n      _safeSheetCell(new Date().toISOString())\n    ];\n    aSheet.appendRow(row);\n\n    return ContentService\n      .createTextOutput(JSON.stringify({ status: 'ok', sheet: 'Hasil_Asesmen' }))\n      .setMimeType(ContentService.MimeType.JSON);\n  } catch (err) {\n    return ContentService\n      .createTextOutput(JSON.stringify({ status: 'error', message: String(err) }))\n      .setMimeType(ContentService.MimeType.JSON);\n  } finally {\n    lock.releaseLock();\n  }\n}\n";
+  </script>
+  <script>
+    (function (root) {
+      'use strict';
+
+      var SCHOOL_HEADERS = [
+        'Tanggal', 'Waktu', 'Nama_Peserta', 'Jenjang_Kelas', 'Asal_Sekolah', 'NIS_NISN',
+        'Mode_Tes', 'Status_Validitas', 'Tingkat_Keyakinan', 'Kode_RIASEC',
+        'R_Pct', 'I_Pct', 'A_Pct', 'S_Pct', 'E_Pct', 'C_Pct',
+        'SMA_Pct', 'SMK_Pct', 'Top_1_Profesi', 'Skor_Top_1', 'Top_2_Profesi', 'Top_3_Profesi',
+        'Jalur_Utama', 'Top_1_SMK', 'Top_1_SMA_FaseF', 'Top_1_Prodi_SNBP', 'Kode_Ringkas_QR'
+      ];
+
+      function escXml(val) {
+        return String(val === null || val === undefined ? '' : val)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&apos;');
+      }
+
+      function sanitizeCell(val) {
+        if (val === null || val === undefined) return '';
+        var s = String(val);
+        var trimmed = s.replace(/^ +/, '');
+        if (trimmed && /^[=+\-@\t\r]/.test(trimmed)) {
+          return "'" + s;
+        }
+        return s;
+      }
+
+      function parseCsvLine(line, delim) {
+        var out = [];
+        var cur = '';
+        var inQ = false;
+        for (var i = 0; i < line.length; i++) {
+          var ch = line[i];
+          if (inQ) {
+            if (ch === '"' && line[i + 1] === '"') {
+              cur += '"';
+              i++;
+            } else if (ch === '"') {
+              inQ = false;
+            } else {
+              cur += ch;
+            }
+          } else {
+            if (ch === '"') inQ = true;
+            else if (ch === delim) { out.push(cur); cur = ''; }
+            else cur += ch;
+          }
+        }
+        out.push(cur);
+        return out;
+      }
+
+      function parseCsvText(text) {
+        var clean = String(text || '').replace(/^\uFEFF/, '');
+        var lines = clean.split(/\r?\n/).filter(function (l) { return l.trim().length > 0; });
+        if (lines.length < 2) return [];
+        var hdrLine = lines[0];
+        var semiCount = (hdrLine.match(/;/g) || []).length;
+        var commaCount = (hdrLine.match(/,/g) || []).length;
+        var delim = semiCount >= commaCount ? ';' : ',';
+        var headers = parseCsvLine(hdrLine, delim).map(function (h) { return h.trim(); });
+        var rows = [];
+        for (var r = 1; r < lines.length; r++) {
+          var cols = parseCsvLine(lines[r], delim);
+          var obj = {};
+          for (var c = 0; c < headers.length; c++) {
+            obj[headers[c]] = cols[c] !== undefined ? cols[c] : '';
+          }
+          rows.push(obj);
+        }
+        return rows;
+      }
+
+      function buildSchoolCsv(rows) {
+        var q = function (v) {
+          var s = sanitizeCell(v);
+          return /[;"\r\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
+        };
+        var hdr = SCHOOL_HEADERS.map(q).join(';');
+        var body = (rows || []).map(function (rw) {
+          return SCHOOL_HEADERS.map(function (h) { return q(rw[h]); }).join(';');
+        });
+        return '\uFEFF' + [hdr].concat(body).join('\r\n');
+      }
+
+      function computeSessionStats(rows) {
+        var arr = rows || [];
+        var total = arr.length;
+        var validCnt = 0;
+        var smaSum = 0;
+        var smkSum = 0;
+        var smaN = 0;
+        var riasecMap = {};
+        arr.forEach(function (rw) {
+          if (String(rw.Status_Validitas || '').toUpperCase() === 'VALID') validCnt++;
+          var sma = parseFloat(rw.SMA_Pct);
+          var smk = parseFloat(rw.SMK_Pct);
+          if (!isNaN(sma) && !isNaN(smk)) { smaSum += sma; smkSum += smk; smaN++; }
+          var rk = String(rw.Kode_RIASEC || '').trim();
+          if (rk && rk !== '-') riasecMap[rk] = (riasecMap[rk] || 0) + 1;
+        });
+        var topRiasec = Object.keys(riasecMap).sort(function (a, b) {
+          return riasecMap[b] - riasecMap[a];
+        }).slice(0, 3).map(function (k) { return k + ' (' + riasecMap[k] + ')'; });
+        return {
+          total: total,
+          valid_count: validCnt,
+          valid_pct: total ? Math.round((validCnt / total) * 100) : 0,
+          avg_sma: smaN ? Math.round(smaSum / smaN) : 0,
+          avg_smk: smaN ? Math.round(smkSum / smaN) : 0,
+          top_riasec: topRiasec
+        };
+      }
+
+      function buildSchoolExcelXml(rows, sessionMeta) {
+        var stats = computeSessionStats(rows);
+        var meta = sessionMeta || {};
+        var summaryRows = [
+          ['Laporan Hasil Asesmen EduTalent Sekolah & Guru BK', ''],
+          ['Sesi / Tanggal Terpilih', meta.session_label || 'Semua Sesi'],
+          ['Filter Kelas', meta.grade_label || 'Semua Kelas'],
+          ['Total Siswa pada Sesi', stats.total],
+          ['Pengisian VALID', stats.valid_count + ' (' + stats.valid_pct + '%)'],
+          ['Rata-rata Kecenderungan SMA vs SMK', 'SMA ' + stats.avg_sma + '% / SMK ' + stats.avg_smk + '%'],
+          ['Kode RIASEC Dominan Sesi', stats.top_riasec.join(', ') || '-'],
+          ['Dikembangkan oleh', 'Rakhmat Dedi Gunawan & Team • Bandar Lampung']
+        ];
+        var sumXml = summaryRows.map(function (pair, idx) {
+          var style = idx === 0 ? ' ss:StyleID="hdr"' : '';
+          return '<Row>' +
+            '<Cell' + style + '><Data ss:Type="String">' + escXml(sanitizeCell(pair[0])) + '</Data></Cell>' +
+            '<Cell' + style + '><Data ss:Type="String">' + escXml(sanitizeCell(pair[1])) + '</Data></Cell>' +
+          '</Row>';
+        }).join('');
+
+        var hdrRow = '<Row>' + SCHOOL_HEADERS.map(function (h) {
+          return '<Cell ss:StyleID="hdr"><Data ss:Type="String">' + escXml(sanitizeCell(h)) + '</Data></Cell>';
+        }).join('') + '</Row>';
+
+        var dataRows = (rows || []).map(function (rw) {
+          return '<Row>' + SCHOOL_HEADERS.map(function (h) {
+            var raw = rw[h];
+            if (typeof raw === 'number' && !isNaN(raw)) {
+              return '<Cell><Data ss:Type="Number">' + raw + '</Data></Cell>';
+            }
+            return '<Cell><Data ss:Type="String">' + escXml(sanitizeCell(raw)) + '</Data></Cell>';
+          }).join('') + '</Row>';
+        }).join('');
+
+        return '<?xml version="1.0" encoding="UTF-8"?>\n' +
+          '<?mso-application progid="Excel.Sheet"?>\n' +
+          '<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"\n' +
+          ' xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet">\n' +
+          ' <Styles><Style ss:ID="hdr"><Font ss:Bold="1" ss:Color="#FFFFFF"/><Interior ss:Color="#0F766E" ss:Pattern="Solid"/></Style></Styles>\n' +
+          ' <Worksheet ss:Name="01_Ringkasan_Sesi"><Table>' + sumXml + '</Table></Worksheet>\n' +
+          ' <Worksheet ss:Name="02_Data_Siswa_Sesi"><Table>' + hdrRow + dataRows + '</Table></Worksheet>\n' +
+          '</Workbook>';
+      }
+
+      root.SchoolDashboardHelpers = {
+        SCHOOL_HEADERS: SCHOOL_HEADERS,
+        sanitizeCell: sanitizeCell,
+        parseCsvText: parseCsvText,
+        buildSchoolCsv: buildSchoolCsv,
+        computeSessionStats: computeSessionStats,
+        buildSchoolExcelXml: buildSchoolExcelXml
+      };
+
+      if (typeof document === 'undefined') return;
+
+      var SESSION_URL_KEY = 'edutalent_school_url';
+      var SESSION_PASS_KEY = 'edutalent_school_key';
+      var CLASS_HISTORY_KEY = 'edutalent_lite_class_recap_v1';
+      var allRows = [];
+      var sourceLabel = '-';
+
+      function el(id) { return document.getElementById(id); }
+
+      function escHtml(v) {
+        return String(v === null || v === undefined ? '' : v)
+          .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+      }
+
+      function setStatus(msg, cls) {
+        var box = el('school-status');
+        box.textContent = msg;
+        box.className = 'status-pill' + (cls ? ' ' + cls : '');
+      }
+
+      function sessionKeyOf(rw) {
+        var tgl = String(rw.Tanggal || '-').trim() || '-';
+        var mode = String(rw.Mode_Tes || '-').trim().toUpperCase() || '-';
+        return tgl + ' | ' + mode;
+      }
+
+      function restoreCredentials() {
+        var url = sessionStorage.getItem(SESSION_URL_KEY) || localStorage.getItem(SESSION_URL_KEY) || '';
+        var key = sessionStorage.getItem(SESSION_PASS_KEY) || localStorage.getItem(SESSION_PASS_KEY) || '';
+        el('inp-school-url').value = url;
+        el('inp-school-key').value = key;
+        if (localStorage.getItem(SESSION_PASS_KEY)) el('chk-remember-school').checked = true;
+      }
+
+      function saveCredentials(url, key, persist) {
+        sessionStorage.setItem(SESSION_URL_KEY, url);
+        sessionStorage.setItem(SESSION_PASS_KEY, key);
+        if (persist) {
+          localStorage.setItem(SESSION_URL_KEY, url);
+          localStorage.setItem(SESSION_PASS_KEY, key);
+        } else {
+          localStorage.removeItem(SESSION_URL_KEY);
+          localStorage.removeItem(SESSION_PASS_KEY);
+        }
+        el('btn-school-logout').classList.remove('hidden');
+      }
+
+      function populateFilterOptions() {
+        var sessSet = {};
+        var gradeSet = {};
+        allRows.forEach(function (rw) {
+          var sk = sessionKeyOf(rw);
+          sessSet[sk] = (sessSet[sk] || 0) + 1;
+          var gr = String(rw.Jenjang_Kelas || '-').trim() || '-';
+          gradeSet[gr] = true;
+        });
+
+        var sOpts = ['<option value="ALL">Semua Sesi (' + allRows.length + ' siswa)</option>']
+          .concat(Object.keys(sessSet).map(function (sk) {
+            return '<option value="' + escHtml(sk) + '">' + escHtml(sk) + ' (' + sessSet[sk] + ' siswa)</option>';
+          }));
+        el('flt-session').innerHTML = sOpts.join('');
+
+        var gOpts = ['<option value="ALL">Semua Kelas / Jenjang</option>']
+          .concat(Object.keys(gradeSet).sort().map(function (gr) {
+            return '<option value="' + escHtml(gr) + '">' + escHtml(gr) + '</option>';
+          }));
+        el('flt-grade').innerHTML = gOpts.join('');
+      }
+
+      function getFilteredRows() {
+        var sFlt = el('flt-session').value;
+        var gFlt = el('flt-grade').value;
+        var vFlt = el('flt-valid').value;
+        var q = el('flt-search').value.trim().toLowerCase();
+        return allRows.filter(function (rw) {
+          if (sFlt !== 'ALL' && sessionKeyOf(rw) !== sFlt) return false;
+          if (gFlt !== 'ALL' && (String(rw.Jenjang_Kelas || '-').trim() || '-') !== gFlt) return false;
+          if (vFlt !== 'ALL' && String(rw.Status_Validitas || '').toUpperCase() !== vFlt) return false;
+          if (q) {
+            var line = [
+              rw.Nama_Peserta, rw.NIS_NISN, rw.Jenjang_Kelas, rw.Asal_Sekolah,
+              rw.Kode_RIASEC, rw.Top_1_Profesi, rw.Top_2_Profesi, rw.Top_1_SMK, rw.Top_1_Prodi_SNBP
+            ].join(' ').toLowerCase();
+            if (line.indexOf(q) === -1) return false;
+          }
+          return true;
+        });
+      }
+
+      function badgeClass(valStatus) {
+        var u = String(valStatus || '').toUpperCase();
+        if (u === 'VALID') return 'ok';
+        if (u === 'RENDAH') return 'low';
+        return 'warn';
+      }
+
+      function openStudentModal(rw) {
+        var body = el('student-modal-body');
+        body.innerHTML =
+          '<div style="border-bottom:2px solid var(--primary); padding-bottom:10px; margin-bottom:12px;">' +
+            '<div style="font-size:11px; font-weight:800; color:var(--secondary); text-transform:uppercase;">Kartu Hasil Asesmen &amp; Konseling Siswa &bull; ' + escHtml(rw.Asal_Sekolah || '-') + '</div>' +
+            '<h3 style="margin:2px 0; color:var(--primary);">' + escHtml(rw.Nama_Peserta || '-') + '</h3>' +
+            '<div style="font-size:12.5px; color:var(--muted);">Kelas/Jenjang: <b>' + escHtml(rw.Jenjang_Kelas || '-') + '</b> &bull; NIS/NISN: <b>' + escHtml(rw.NIS_NISN || '-') + '</b> &bull; Sesi: <b>' + escHtml(rw.Tanggal || '-') + ' ' + escHtml(rw.Waktu || '') + '</b></div>' +
+          '</div>' +
+          '<div class="detail-grid">' +
+            '<div class="detail-item"><small>Mode &amp; Validitas</small><b>' + escHtml(rw.Mode_Tes || '-') + '</b> &bull; <span class="badge ' + badgeClass(rw.Status_Validitas) + '">' + escHtml(rw.Status_Validitas || '-') + '</span><br>Keyakinan: ' + escHtml(rw.Tingkat_Keyakinan || '-') + '</div>' +
+            '<div class="detail-item"><small>Profil RIASEC</small><b>' + escHtml(rw.Kode_RIASEC || '-') + '</b><br>R:' + escHtml(rw.R_Pct) + ' I:' + escHtml(rw.I_Pct) + ' A:' + escHtml(rw.A_Pct) + ' S:' + escHtml(rw.S_Pct) + ' E:' + escHtml(rw.E_Pct) + ' C:' + escHtml(rw.C_Pct) + '</div>' +
+            '<div class="detail-item"><small>Kecenderungan Jalur</small><b>' + escHtml(rw.Jalur_Utama || '-') + '</b><br>SMA ' + escHtml(rw.SMA_Pct) + '% vs SMK ' + escHtml(rw.SMK_Pct) + '%</div>' +
+          '</div>' +
+          '<div class="detail-item" style="margin-bottom:10px;">' +
+            '<small>Top 3 Rekomendasi Profesi</small>' +
+            '1. <b>' + escHtml(rw.Top_1_Profesi || '-') + '</b> (' + escHtml(rw.Skor_Top_1 || '-') + '%)<br>' +
+            '2. ' + escHtml(rw.Top_2_Profesi || '-') + '<br>' +
+            '3. ' + escHtml(rw.Top_3_Profesi || '-') +
+          '</div>' +
+          '<div class="detail-grid">' +
+            '<div class="detail-item"><small>Top SMK Nasional</small><b>' + escHtml(rw.Top_1_SMK || '-') + '</b></div>' +
+            '<div class="detail-item"><small>Top SMA Fase F</small><b>' + escHtml(rw.Top_1_SMA_FaseF || '-') + '</b></div>' +
+            '<div class="detail-item"><small>Top Prodi SNBP</small><b>' + escHtml(rw.Top_1_Prodi_SNBP || '-') + '</b></div>' +
+          '</div>' +
+          '<div style="font-size:11.5px; color:var(--muted); margin-top:8px;"><b>Kode Ringkas:</b> <code>' + escHtml(rw.Kode_Ringkas_QR || '-') + '</code></div>' +
+          '<div style="font-size:11.5px; color:var(--muted); margin-top:10px; border-top:1px dashed var(--border); padding-top:8px;">Catatan Guru BK / Orang Tua (Human-in-the-Loop UU PLP 23/2022 &amp; UU PDP Pasal 10): _______________________________________________</div>';
+        el('student-modal').classList.remove('hidden');
+      }
+
+      function renderDashboard() {
+        var rows = getFilteredRows();
+        var stats = computeSessionStats(rows);
+        var sLabel = el('flt-session').value === 'ALL' ? 'Semua Sesi' : el('flt-session').value;
+
+        el('print-session-banner').innerHTML =
+          'Sumber: <b>' + escHtml(sourceLabel) + '</b> &bull; Sesi Aktif: <b>' + escHtml(sLabel) + '</b> &bull; Menampilkan <b>' + rows.length + '</b> dari <b>' + allRows.length + '</b> peserta.';
+
+        var kpiCards = [
+          { val: stats.total, lbl: 'Peserta pada Sesi' },
+          { val: stats.valid_pct + '% (' + stats.valid_count + ')', lbl: 'Pengisian VALID' },
+          { val: 'SMA ' + stats.avg_sma + '% / SMK ' + stats.avg_smk + '%', lbl: 'Rata-rata Arah Jalur' },
+          { val: stats.top_riasec.join(', ') || '-', lbl: 'RIASEC Dominan Sesi' }
+        ];
+        el('school-kpi-grid').innerHTML = kpiCards.map(function (c) {
+          return '<div class="kpi-box"><div class="kpi-val">' + escHtml(c.val) + '</div><div class="kpi-lbl">' + escHtml(c.lbl) + '</div></div>';
+        }).join('');
+
+        if (!rows.length) {
+          el('school-tbl-wrap').innerHTML = '<div style="padding:18px; color:var(--muted);">Belum ada data peserta untuk filter sesi ini.</div>';
+          return;
+        }
+
+        var trs = rows.map(function (rw, idx) {
+          return '<tr>' +
+            '<td>' + (idx + 1) + '</td>' +
+            '<td>' + escHtml(rw.Tanggal) + ' ' + escHtml(rw.Waktu) + '</td>' +
+            '<td><b>' + escHtml(rw.Nama_Peserta) + '</b></td>' +
+            '<td>' + escHtml(rw.Jenjang_Kelas) + '</td>' +
+            '<td>' + escHtml(rw.NIS_NISN || '-') + '</td>' +
+            '<td>' + escHtml(rw.Mode_Tes) + '</td>' +
+            '<td><span class="badge ' + badgeClass(rw.Status_Validitas) + '">' + escHtml(rw.Status_Validitas) + '</span></td>' +
+            '<td><b>' + escHtml(rw.Kode_RIASEC) + '</b></td>' +
+            '<td>SMA ' + escHtml(rw.SMA_Pct) + '% / SMK ' + escHtml(rw.SMK_Pct) + '%</td>' +
+            '<td>' + escHtml(rw.Top_1_Profesi) + ' (' + escHtml(rw.Skor_Top_1) + '%)</td>' +
+            '<td>' + escHtml(rw.Top_1_SMK || rw.Top_1_Prodi_SNBP || '-') + '</td>' +
+            '<td class="no-print"><button type="button" class="btn btn-sm btn-view-stu" data-idx="' + idx + '">Lihat &amp; Cetak</button></td>' +
+          '</tr>';
+        }).join('');
+
+        el('school-tbl-wrap').innerHTML =
+          '<table><thead><tr>' +
+            '<th>#</th><th>Sesi / Waktu</th><th>Nama Peserta</th><th>Kelas</th><th>NIS/NISN</th>' +
+            '<th>Mode</th><th>Validitas</th><th>RIASEC</th><th>SMA/SMK</th><th>Top Profesi</th>' +
+            '<th>Top Jalur</th><th class="no-print">Aksi</th>' +
+          '</tr></thead><tbody>' + trs + '</tbody></table>';
+
+        document.querySelectorAll('.btn-view-stu').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var i = Number(this.getAttribute('data-idx'));
+            if (rows[i]) openStudentModal(rows[i]);
+          });
+        });
+      }
+
+      function activateData(rows, label) {
+        allRows = Array.isArray(rows) ? rows : [];
+        sourceLabel = label;
+        populateFilterOptions();
+        el('school-panel').classList.remove('hidden');
+        renderDashboard();
+      }
+
+      function downloadBlob(content, mime, filename) {
+        var blob = new Blob([content], { type: mime });
+        var a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = filename;
+        a.click();
+      }
+
+      function fetchOnlineSchool() {
+        var url = el('inp-school-url').value.trim();
+        var key = el('inp-school-key').value.trim();
+        if (!url || !key) {
+          setStatus('Isi URL Web App Sekolah (/exec) dan SCHOOL_ACCESS_KEY terlebih dahulu.', 'err');
+          return;
+        }
+        setStatus('Menarik data hasil asesmen dari Google Sheets Sekolah...', '');
+        var sep = url.indexOf('?') === -1 ? '?' : '&';
+        fetch(url + sep + 'key=' + encodeURIComponent(key), { method: 'GET', redirect: 'follow' })
+          .then(function (r) { return r.json(); })
+          .then(function (json) {
+            if (json.status !== 'ok') {
+              setStatus('Ditolak: ' + (json.message || 'SCHOOL_ACCESS_KEY tidak valid.'), 'err');
+              return;
+            }
+            saveCredentials(url, key, !!el('chk-remember-school').checked);
+            activateData(json.rows || [], 'Google Sheets Online Sekolah');
+            setStatus('Terhubung online. Memuat ' + allRows.length + ' hasil siswa.', 'ok');
+          })
+          .catch(function (err) {
+            setStatus('Gagal menghubungi Google Sheets Sekolah: ' + err.message, 'err');
+          });
+      }
+
+      el('btn-fetch-school').addEventListener('click', fetchOnlineSchool);
+
+      el('btn-load-local-recap').addEventListener('click', function () {
+        try {
+          var raw = localStorage.getItem(CLASS_HISTORY_KEY);
+          var arr = raw ? JSON.parse(raw) : [];
+          if (!Array.isArray(arr) || !arr.length) {
+            setStatus('Belum ada riwayat hasil asesmen di peramban perangkat ini.', 'err');
+            return;
+          }
+          activateData(arr, 'Riwayat Perangkat Lokal (Lab)');
+          setStatus('Berhasil memuat ' + arr.length + ' hasil asesmen dari peramban lokal.', 'ok');
+        } catch (err) {
+          setStatus('Gagal membaca penyimpanan lokal: ' + err.message, 'err');
+        }
+      });
+
+      el('btn-import-csv').addEventListener('click', function () { el('inp-csv-file').click(); });
+      el('inp-csv-file').addEventListener('change', function (ev) {
+        var f = ev.target.files && ev.target.files[0];
+        if (!f) return;
+        f.text().then(function (txt) {
+          var rows = parseCsvText(txt);
+          activateData(rows, 'Impor CSV: ' + f.name);
+          setStatus('Berhasil mengimpor ' + rows.length + ' baris siswa dari ' + f.name + '.', 'ok');
+        }).catch(function (err) {
+          setStatus('File CSV gagal dibaca: ' + err.message, 'err');
+        });
+      });
+
+      el('btn-school-logout').addEventListener('click', function () {
+        sessionStorage.removeItem(SESSION_PASS_KEY);
+        localStorage.removeItem(SESSION_PASS_KEY);
+        el('inp-school-key').value = '';
+        allRows = [];
+        el('school-panel').classList.add('hidden');
+        el('btn-school-logout').classList.add('hidden');
+        setStatus('Kunci akses sekolah dihapus dari sesi browser.', '');
+      });
+
+      ['flt-session', 'flt-grade', 'flt-valid'].forEach(function (id) {
+        el(id).addEventListener('change', renderDashboard);
+      });
+      el('flt-search').addEventListener('input', renderDashboard);
+
+      el('btn-export-xls').addEventListener('click', function () {
+        var rows = getFilteredRows();
+        var sLabel = el('flt-session').value === 'ALL' ? 'Semua_Sesi' : el('flt-session').value.replace(/[^A-Za-z0-9_-]+/g, '_');
+        var xml = buildSchoolExcelXml(rows, {
+          session_label: el('flt-session').value === 'ALL' ? 'Semua Sesi' : el('flt-session').value,
+          grade_label: el('flt-grade').value === 'ALL' ? 'Semua Kelas' : el('flt-grade').value
+        });
+        var stamp = new Date().toISOString().slice(0, 10);
+        downloadBlob(xml, 'application/vnd.ms-excel;charset=utf-8;', 'Rekap_Sekolah_' + sLabel + '_' + stamp + '.xls');
+      });
+
+      el('btn-export-csv').addEventListener('click', function () {
+        var rows = getFilteredRows();
+        var csv = buildSchoolCsv(rows);
+        var stamp = new Date().toISOString().slice(0, 10);
+        downloadBlob(csv, 'text/csv;charset=utf-8;', 'Rekap_Sekolah_Sesi_' + stamp + '.csv');
+      });
+
+      el('btn-print-session').addEventListener('click', function () {
+        document.body.classList.remove('print-student-only');
+        window.print();
+      });
+
+      el('btn-close-student').addEventListener('click', function () {
+        document.body.classList.remove('print-student-only');
+        el('student-modal').classList.add('hidden');
+      });
+      el('btn-print-student').addEventListener('click', function () {
+        document.body.classList.add('print-student-only');
+        window.print();
+        document.body.classList.remove('print-student-only');
+      });
+
+      el('btn-show-school-gs').addEventListener('click', function () {
+        el('school-gs-box').value = typeof SCHOOL_GSHEET_SCRIPT === 'string' ? SCHOOL_GSHEET_SCRIPT : '';
+        el('school-gs-msg').textContent = '';
+        el('school-gs-modal').classList.remove('hidden');
+      });
+      el('btn-close-school-gs').addEventListener('click', function () {
+        el('school-gs-modal').classList.add('hidden');
+      });
+      el('btn-copy-school-gs').addEventListener('click', function () {
+        var txt = el('school-gs-box').value;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(txt).then(function () {
+            el('school-gs-msg').textContent = 'Kode Apps Script Sekolah tersalin!';
+          }).catch(function () {});
+        }
+      });
+
+      restoreCredentials();
+    }(typeof globalThis !== 'undefined' ? globalThis : window));
+  </script>
+</body>
+</html>
